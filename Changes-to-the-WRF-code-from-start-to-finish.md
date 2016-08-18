@@ -63,4 +63,22 @@ Since the problem was solved, there was no need for more commits, and so I pushe
      * [new branch]      KPP_github_fix -> KPP_github_fix                
     Branch KPP_github_fix set up to track remote branch KPP_github_fix from origin.
 
+## Phase 4: Open a pull request!
 
+Everything that I needed to do from the command line was now done. The changes were on a branch in the main repository, so I could now submit a "pull request", which was my official proposal to get those changes back to the master (the main WRF code). I went to the main repository page (https://github.com/wrf-model/WRF) and clicked "Branch:master" just above the repository file/directory list to pull up a list of branches. Using the search box, I narrowed down the selection to find my "KPP_github_fix" branch.
+
+![Select branch from dropdown menu](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/select_branch.png)
+
+After selecting my branch, I can see a similar screen to the main repository page, only this is the page for the branch I just created. One main difference I saw was a notice near the top that "This branch is 1 commit ahead of master." This means that I had made one commit to this branch that was not on the master.
+
+To get this change on the master, I had to open a pull request. There is a prominent button near the branch dropdown menu labelled "New pull request", I clicked that button.
+
+![Open a pull request](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/on_branch.png)
+
+The new pull request page allows me to enter a title and a description. For the title, I entered the brief "Purpose" of the commit, and for the rest of the description I added the rest of the standard log message (Type, Keywords, Source, etc) as we have used in the past for Subversion commit messages.
+
+I also noticed that at the top of the page there was a notice that "These branches can be automatically merged". This indicated that there were no conflicts between my changes and other changes to the master branch since my branch diverged from it. Since there had been no changes to the master since I created my branch, this was obviously going to be the case, but in more complicated commits over a longer period of time this check will be more important.
+
+![Enter the pull request message](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/pull_request.png)
+
+Finally, satisfied that my proposal message was complete and descriptive, I clicked "Create pull request". This sent a notification to everyone watching the WRF repository that a pull request had been opened, and they can now view the changes and comment if necessary.
