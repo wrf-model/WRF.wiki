@@ -165,3 +165,51 @@ Satisfied that I have permanently solved all typos in the WRFDA code, I pushed m
     Branch typo_fixes set up to track remote branch typo_fixes from origin.
 
 And since my changes were ready for wider scrutiny by the developers, I opened a pull request from this new branch. Remember, I did all this on my Github fork of the repository (https://github.com/mkavulich/WRF) rather than in the main repository (https://github.com/wrf-model/WRF). However, the pull request procedure is the same regardless.
+
+## Phase 4: Ammending a pull request with new commits
+
+Since a pull request is tied to a specific branch, if you need to update the pull request after it is opened, this is very easy: just make more commits on the same branch!
+
+In this case, I got some helpful comments after opening the pull request that there were actually some more typos that I missed! I made these changes on my local machine in the same copy of the code I had been working on (making sure I was on the same branch named "typo fixes"), committed them, and pushed them back to the origin.
+
+    vpn33.ucar.edu:/Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF>git status
+    On branch typo_fixes
+    Your branch is up-to-date with 'origin/typo_fixes'.
+    Changes not staged for commit:
+      (use "git add <file>..." to update what will be committed)
+      (use "git checkout -- <file>..." to discard changes in working directory)
+
+    	modified:   var/da/da_buoy/da_get_innov_vector_buoy.inc
+    	modified:   var/da/da_buoy/da_transform_xtoy_buoy.inc
+    	modified:   var/da/da_metar/da_transform_xtoy_metar.inc
+    	modified:   var/da/da_minimisation/da_write_diagnostics.inc
+    	modified:   var/da/da_physics/da_transform_xtopsfc.inc
+    	modified:   var/da/da_ships/da_get_innov_vector_ships.inc
+    	modified:   var/da/da_ships/da_transform_xtoy_ships.inc
+    	modified:   var/da/da_synop/da_get_innov_vector_synop.inc
+    	modified:   var/da/da_tools/da_intpsfc_tem.inc
+    	modified:   var/da/da_transfer_model/da_transfer_wrftoxb.inc
+    	modified:   var/da/da_transfer_model/da_transfer_wrftoxb_lite.inc
+
+    no changes added to commit (use "git add" and/or "git commit -a")
+
+Notice for a moment that last printout from git (use "git add" and/or "git commit -a"). Since I have a large number of files changed, and I am 100% confident that no unwanted changes are contained here, I will just use git commit -a to commit *all* changes, rather than adding each file individually. **This is a powerful but dangerous command, as you can accidentally commit things you didn't want to commit! Use it wisely!**
+
+    vpn33.ucar.edu:/Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF>git commit -a
+    [typo_fixes 6aff1b7] Based on pull request comments, fixing persistent typo in several files (assmiilation -> assimilation). Found a few more typos along the way as well.
+     11 files changed, 16 insertions(+), 16 deletions(-)
+
+Now I push the changes back to the origin, same as before:
+
+    vpn33.ucar.edu:/Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF>git push -u origin
+    Counting objects: 23, done.
+    Delta compression using up to 8 threads.
+    Compressing objects: 100% (23/23), done.
+    Writing objects: 100% (23/23), 1.75 KiB | 0 bytes/s, done.
+    Total 23 (delta 22), reused 0 (delta 0)
+    remote: Resolving deltas: 100% (22/22), completed with 22 local objects.
+    To https://github.com/mkavulich/WRF
+       04d0151..6aff1b7  typo_fixes -> typo_fixes
+    Branch typo_fixes set up to track remote branch typo_fixes from origin.
+
+When I go to the pull request on the Github website, I will now see that the pull request has been updated!
