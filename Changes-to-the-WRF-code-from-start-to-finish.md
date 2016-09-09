@@ -122,7 +122,11 @@ I made some changes to fix some long-standing typos in the WRFDA code. I added t
     /Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF/var/da/da_main>git add da_solve.inc  da_update_firstguess.inc da_wrfvar_main.f90
     /Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF/var/da/da_main>git commit
 
-This time I didn't specify a commit message, so git opened a text editor for me (in my case, vim). I entered a commit message there, saved the file, and exited, finalizing the commit:
+This time I didn't specify a commit message, so git opened a text editor for me (in my case, vim). 
+
+![Entering a commit message in vim](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/vim_commit_message.png)
+
+I entered a commit message there, saved the file, and exited, finalizing the commit:
 
     /Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF/var/da/da_main>git commit
     [typo_fixes 1d22441] Fixing some typos in WRFDA code
@@ -164,7 +168,23 @@ Satisfied that I have permanently solved all typos in the WRFDA code, I pushed m
      * [new branch]      typo_fixes -> typo_fixes
     Branch typo_fixes set up to track remote branch typo_fixes from origin.
 
-And since my changes were ready for wider scrutiny by the developers, I opened a pull request from this new branch. Remember, I did all this on my Github fork of the repository (https://github.com/mkavulich/WRF) rather than in the main repository (https://github.com/wrf-model/WRF). However, the pull request procedure is the same regardless.
+And since my changes were ready for wider scrutiny by the developers, I opened a pull request from this new branch. Remember, I did all this on my Github fork of the repository (https://github.com/mkavulich/WRF) rather than in the main repository (https://github.com/wrf-model/WRF). However, the pull request procedure is the same regardless:
+
+First, go to the Github website to see the repository of interest (in this case, it was my fork https://github.com/mkavulich/WRF of the main repository)
+
+![Click New pull request](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/open_new_pull_request_from_fork.png)
+![Nothing to commit??](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/no_changes_select_branch.png)
+
+At first, it shows that there is nothing to commit! This is because we are opening a pull request from a fork, and we haven't yet specified which branch on our fork we want to pull from. I selected the "typo fixes" branch, and *voila*, saw the changes I expected!
+
+
+![The changes we expect to see are now there](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/create_new_pull_request.png)
+
+Now all we have to do is enter the standard commit message, and we're ready to open the pull request!
+
+![Enter a pull request message](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/create_new_pull_request_message.png)
+
+![All done!](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/pull_request_opened.png)
 
 ## Phase 4: Amending a pull request with new commits
 
@@ -213,3 +233,5 @@ Now I push the changes back to the origin, same as before:
     Branch typo_fixes set up to track remote branch typo_fixes from origin.
 
 When I go to the pull request on the Github website, I will now see that the pull request has been updated!
+
+![The pull request has been updated](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/pull_request_updated.png)
