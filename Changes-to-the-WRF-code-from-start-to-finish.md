@@ -235,3 +235,4 @@ Now I push the changes back to the origin, same as before:
 When I go to the pull request on the Github website, I will now see that the pull request has been updated!
 
 ![The pull request has been updated](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/pull_request_updated.png)
+
