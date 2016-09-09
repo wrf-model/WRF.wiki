@@ -1,5 +1,10 @@
 In my opinion, the easiest way to learn something is just to see it done in the real world. This page will host some neat workflow examples from real-life changes to the code.
 
+# Table of Contents
+* [Making a change on a fresh repository clone](#making-a-change-on-a-fresh-repository-clone)
+* [Making a change in multiple commits](#making-a-change-in-multiple-commits)
+
+
 # Making a change on a fresh repository clone
 
 Right after the transition over to Github, initial testing indicated that there was a problem with WRF-CHEM KPP builds. This is the full account of me making and committing a change to the code to solve that problem.
@@ -82,3 +87,11 @@ I also noticed that at the top of the page there was a notice that "These branch
 ![Enter the pull request message](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/pull_request.png)
 
 Finally, satisfied that my proposal message was complete and descriptive, I clicked "Create pull request". This sent a notification to everyone watching the WRF repository that a pull request had been opened, and they can now view the changes and comment if necessary.
+
+# Making a change in multiple commits
+
+Often, we make complicated changes to the code. One major benefit of Git over Subversion is that commits can be made locally: we do not need to bother with committing our changes to the "main" repository as we did with Subversion.
+
+## Phase 1: Create a branch
+
+The first stage in making changes should *always* be to create a new branch. I already have a clone of the repository on my local machine, so I don't have to make a new one: I can just create a new branch from my existing repository clone! (making sure I'm on the master first)
