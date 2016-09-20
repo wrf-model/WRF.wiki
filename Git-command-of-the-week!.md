@@ -11,7 +11,11 @@ git diff --name-status [hash/branch] [hash/branch]
 
 Shows the SVN-style list of changed files between two hashes and/or branches.
  - *If given no arguments*, it will return a list of changed files that have NOT been staged for commit
- - *If given two arguments*, it will show the difference between the FIRST branch/hash given and the second. Note that the order is important: If you do this command with two arguments, it will always compare the second argument to the first argument. So if I have a branch "new_branch" where I added a file "new_file", the command to see the difference between that branch and the master should look like this:
+ - *If given two arguments*, it will show the difference between the first branch/hash given and the second. Note that the order is important: If you do this command with two arguments, it will always compare the second argument to the first argument. So if I have a branch "new_branch" where I added a file "new_file", the command to see the difference between that branch and the master should look like this:
+
+
+
+
 
     > git diff --name-status master new_branch
     A       README_NEW
