@@ -17,18 +17,18 @@ Shows the SVN-style list of changed files between two hashes and/or branches.
 
 
 
-    > git diff --name-status master new_branch
-    A       README_NEW
+        > git diff --name-status master new_branch
+        A       README_NEW
 
 If I do it backwards, it gives a (perhaps) unexpected result:
 
-    >git diff --name-status new_branch master
-    D       README_NEW
+        >git diff --name-status new_branch master
+        D       README_NEW
 
 This is because it always assumes that the second argument is the branch/hash that you're interested in. So compared to that other branch, README_NEW is "deleted" in the master.
 
 - *If given one argument*, it works exactly like above, and git assumes the second argument is your currently-checked-out code plus all staged changes. So in the above example, if I have staged a file named "README_2" with git add, but have not yet committed it, I will see this:
 
-    >git diff --name-status new_branch
+        >git diff --name-status new_branch
     A       README_2
     D       README_NEW
