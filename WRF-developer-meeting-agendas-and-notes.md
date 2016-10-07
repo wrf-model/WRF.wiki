@@ -1,0 +1,7 @@
+# 2016
+## September
+* [Friday, September 23](https://github.com/wrf-model/WRF/wiki/2016-09-23-meeting-notes)
+
+## October
+* [Friday, October 7](https://github.com/wrf-model/WRF/wiki/2016-10-07-meeting-notes)
+
