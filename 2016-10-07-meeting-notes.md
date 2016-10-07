@@ -1,3 +1,5 @@
+# Agenda
+
 WRF Dev meeting
 
 7 October 2016
@@ -19,9 +21,9 @@ Google hangouts (screen-share and audio):
 https://hangouts.google.com/hangouts/_/ucar.edu/wrfdev-kavulich
 
 
-# Pull requests:
+## Pull requests:
 
-## Kelly
+### Kelly
 
 Fixed restart problem for tmn_update option
 
@@ -48,11 +50,11 @@ M external/RSL_LITE/module_dm.F
 TESTS CONDUCTED: Ran a simple test with a real*8 compile to verify this corrects the problem. Ran tests to verify that when using WPS data without VAR_SSO, with the topo_wind option, I get a fatal error specifying the reason. Regression test submitted, and results to come.
 
 
-# Notes:
+## Notes:
 
 - I still expect to have a new version of WTF fairly soon. When it is ready I will send out information in an email.
 
-# [Git command of the week](https://github.com/wrf-model/WRF/wiki/Git-command-of-the-week):
+## [Git command of the week](https://github.com/wrf-model/WRF/wiki/Git-command-of-the-week):
 
 git show [hash]
 
