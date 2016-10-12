@@ -13,6 +13,8 @@ Right after the transition over to Github, initial testing indicated that there 
 
 The first thing I did was get a fresh copy of the repository with "git clone":
 
+**NOTE: You should `git clone` from your individual fork, not the main repository as shown here. For example, to get my fork I would use the command `git clone https://mkavulich@github.com/mkavulich/WRF`**
+
     > git clone https://mkavulich@github.com/wrf-model/WRF
     Initialized empty Git repository in /glade/p/work/kavulich/REGTEST/WRF/.git/
     Password:
@@ -70,7 +72,7 @@ Since the problem was solved, there was no need for more commits, and so I pushe
 
 ## Phase 4: Open a pull request!
 
-Everything that I needed to do from the command line was now done. The changes were on a branch in the main repository, so I could now submit a "pull request", which was my official proposal to get those changes back to the master (the main WRF code). I went to the main repository page (https://github.com/wrf-model/WRF) and clicked "Branch:master" just above the repository file/directory list to pull up a list of branches. Using the search box, I narrowed down the selection to find my "KPP_github_fix" branch.
+Everything that I needed to do from the command line was now done. The changes were on a branch in the main repository, so I could now submit a "pull request", which was my official proposal to get those changes back to the master (the main WRF code). ~~I went to the main repository page (https://github.com/wrf-model/WRF) and clicked "Branch:master" just above the repository file/directory list to pull up a list of branches.~~ **For our workflow, you should be working on your fork, so you should go to https://github.com/your_username/WRF.** Using the search box, I narrowed down the selection to find my "KPP_github_fix" branch.
 
 ![Select branch from dropdown menu](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/select_branch.png)
 
