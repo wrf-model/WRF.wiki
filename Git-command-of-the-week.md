@@ -7,7 +7,7 @@ This is a page to keep a list of helpful git commands. Every week that there is 
  * To easily make a change to the last commit
 * **[git var -l](#git-var--l)**
  * To see information about the current repository and git settings
-* **[git show hash](#git-show-hash)**
+* **[git show \[hash\]](#git-show-hash)**
  * To see information about the current repository and git settings
 * **[git diff --name-status](#git-diff---name-status)**
  * To see an SVN-style list of changed files
