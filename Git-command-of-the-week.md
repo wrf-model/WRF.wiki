@@ -1,12 +1,30 @@
 This is a page to keep a list of helpful git commands. Every week that there is a developers meeting, for as long as is sustainable, I'll add another command to this list
 
 # Table of Contents
+* **[git log --since](#git-log---since)**
+ * See the log of changes since a certain date or commit
 * **[git commit --amend](#git-commit---amend)**
  * To easily make a change to the last commit
-* **[git diff --name-status](#git-diff---name-status)**
- * To see an SVN-style list of changed files
 * **[git var -l](#git-var--l)**
  * To see information about the current repository and git settings
+* **[git show hash](#git-show-hash)**
+ * To see information about the current repository and git settings
+* **[git diff --name-status](#git-diff---name-status)**
+ * To see an SVN-style list of changed files
+
+## git log --since
+
+A lot of times we just want to see the log since a certain time or commit. This is easy to do with the "since" option in git log:
+
+    git log --since=YYYY-MM-DD
+
+If you don't specify a time, git defaults to the last second of the day (so the list of commits it gives you will generally start *after* that day). If you'd rather get a different behavior, you can also specify the time:
+
+    git log --since="YYYY-MM-DD hh:mm:ss"
+
+In addition, if you know a commit hash, you can specify that hash to see all the commits that have happened since then:
+
+    git log --since=abcd1234
 
 
 ## git commit --amend
@@ -88,6 +106,46 @@ List all the git "variables", including information about where your repository 
     GIT_AUTHOR_IDENT=Michael Kavulich <kavulich@ucar.edu> 1476414213 -0600
     GIT_EDITOR=vim
     GIT_PAGER=less
+
+## git show [hash]
+
+Shows the log message and the text diff for a given commit.
+
+    >git show e005cab
+    commit e005cab00e829f842def74b9f8812b63809e3a02
+    Author: kkeene44 <kkeene@ucar.edu>
+    Date:   Fri Sep 23 14:16:39 2016 -0600
+
+        Fixed restart problem for tmn_update option
+
+        TYPE: bug fix - posted
+
+        KEYWORDS: tmn_update, restart, Registry, Registry.EM_COMMON, regional climate
+
+        SOURCE: Heimo Truhetz of University of Graz, Austria
+
+        DESCRIPTION OF CHANGES:
+        Added a "r" in the registry line for TLAG to add variable to restart files. Since TLAG was left out of the restart file, any restart using the tmn_update option started with 0 K as the lower boundary condition for the land model. When running long simulations (i.e, regional climate runs), this caused the soil temperature to cool gradually, eventually affecting the skin and atmospheric temperature. This change corrects the problem.
+
+        This has been an issue since Version 3.7.
+
+        LIST OF MODIFIED FILES : Registry/Registry.EM_COMMON
+
+        TESTS CONDUCTED : Tests conducted to ensure problem is corrected. Regression test passed.
+
+    diff --git a/Registry/Registry.EM_COMMON b/Registry/Registry.EM_COMMON
+    index 1ecc596..710627c 100644
+    --- a/Registry/Registry.EM_COMMON
+    +++ b/Registry/Registry.EM_COMMON
+    @@ -1674,7 +1674,7 @@ state    real  TMN              ij      misc        1         -     i012rhd=(int
+     state    real  TYR              ij      misc        1         -     rd=(interp_mask_field:lu_index,iswater)u=(copy_fcnm)     "TYR"        "ANNUAL MEAN SFC TEMPERATURE"           "K"
+     state    real  TYRA             ij      misc        1         -     rd=(interp_mask_field:lu_index,iswater)u=(copy_fcnm)     "TYRA"   "ACCUMULATED YEARLY SFC TEMPERATURE FOR CURRENT YEAR"  "K"
+     state    real  TDLY             ij      misc        1         -     rd=(interp_mask_field:lu_index,iswater)u=(copy_fcnm)     "TDLY"     "ACCUMULATED DAILY SFC TEMPERATURE FOR CURRENT DAY"  "K"
+    -state    real  TLAG             i&j     misc        1         -     d=(interp_mask_field:lu_index,iswater)u=(copy_fcnm)     "TLAG"         "DAILY MEAN SFC TEMPERATURE OF PRIOR DAYS"       "K"
+    +state    real  TLAG             i&j     misc        1         -     rd=(interp_mask_field:lu_index,iswater)u=(copy_fcnm)     "TLAG"         "DAILY MEAN SFC TEMPERATURE OF PRIOR DAYS"       "K"
+     state    integer NYEAR          -       misc        1         -     r        "NYEAR"                  "ACCUM DAYS IN A YEAR"                         ""
+     state    real    NDAY           -       misc        1         -     r        "NDAY"                  "ACCUM TIMESTEPS IN A DAY"                      ""
+     state    real  XLAND            ij      misc        1         -     i02rhd=(interp_fcnm_imask)u=(copy_fcnm)       "XLAND"                 "LAND MASK (1 FOR LAND, 2 FOR WATER)"          ""
 
 
 
