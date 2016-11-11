@@ -1,6 +1,10 @@
 This is a page to keep a list of helpful git commands. Every week that there is a developers meeting, for as long as is sustainable, I'll add another command to this list
 
+**NOTE: Many of these options can be used in combination!** If you note two different options for `git log`, for example, it's likely they can be used together. In addition, flags for different commands might be compatible if they achieve similar things: for example, many flags which are valid for `git diff` and `git log` can also be used with `git show`.
+
 # Table of Contents
+* **[git diff -w](#git-diff--w)**
+ * Ignore whitespace changes when looking at a diff
 * **[git log --since](#git-log---since)**
  * See the log of changes since a certain date or commit
 * **[git commit --amend](#git-commit---amend)**
@@ -11,6 +15,18 @@ This is a page to keep a list of helpful git commands. Every week that there is 
  * To see information about the current repository and git settings
 * **[git diff --name-status](#git-diff---name-status)**
  * To see an SVN-style list of changed files
+
+## git diff -w
+
+Often (for me, at least), people make whitespace changes to files. For example, when fixing the indenting of some old code, or changing tabs (*ugh*) to spaces as is standard in the WRF code. However, when this is in combination with other, actually important changes, sometimes we just want to see code that changed when looking at a diff. You can achieve this with the "-w" flag:
+
+    git diff -w master
+
+This flag can also be used with `git show`!
+
+    git show -w
+
+Note that not all whitespace changes will be ignored: if you insert or delete a new line that consists entirely of whitespace, or combine two lines that used to be separate, those changes will still appear
 
 ## git log --since
 
