@@ -7,3 +7,4 @@
 
 ## November
 * [Friday, November 11](https://github.com/wrf-model/WRF/wiki/2016-11-11-meeting-notes)
+* [Friday, November 18](https://github.com/wrf-model/WRF/wiki/2016-11-18-meeting-notes)
