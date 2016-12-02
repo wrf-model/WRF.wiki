@@ -3,7 +3,7 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
 **NOTE: Many of these options can be used in combination!** If you note two different options for `git log`, for example, it's likely they can be used together. In addition, flags for different commands might be compatible if they achieve similar things: for example, many flags which are valid for `git diff` and `git log` can also be used with `git show`.
 
 # Table of Contents
-* **[Setting up an SSH key](#)**
+* **[Setting up an SSH key](#setting-up-an-ssh-key)**
  * Ignore whitespace changes when looking at a diff
 * **[git diff -w](#git-diff--w)**
  * Ignore whitespace changes when looking at a diff
