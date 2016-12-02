@@ -4,7 +4,7 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
 
 # Table of Contents
 * **[Setting up an SSH key](#setting-up-an-ssh-key)**
- * Ignore whitespace changes when looking at a diff
+ * Avoid having to type your password every time you clone, push, or pull
 * **[git diff -w](#git-diff--w)**
  * Ignore whitespace changes when looking at a diff
 * **[git log --since](#git-log---since)**
