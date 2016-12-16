@@ -23,8 +23,71 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
 ## git stash
 One of the big conveniences of git is the ease with which you can create and switch between different branches. However, it's not always convenient to check out a branch while you're currently working on changes in another branch. While you could commit those changes, you might not always want to if they are in an incomplete state. This is where git stash comes in!
 
-(rest of description available soon)
+Say you have made some changes to a couple files while on a branch:
 
+    $ git status
+    On branch more_git_updates
+    Your branch is up-to-date with 'origin/more_git_updates'.
+    Changes not staged for commit:
+      (use "git add <file>..." to update what will be committed)
+      (use "git checkout -- <file>..." to discard changes in working directory)
+
+    	modified:   Registry/Registry.EM_COMMON
+
+In the middle of your changes, you want to view the state of the master branch. You could commit your changes to this branch and then switch to the master, but if your changes are incomplete and won't compile, that's often not desirable. To temporarily stash your changes away, use `git stash`:
+
+    $ git stash
+    Saved working directory and index state WIP on more_git_updates: 41430b3 Per feedback from Negin Sobhani, reducing the number of .gitignore files by adding *.f90 rule to top-level .gitignore, then adding exceptions in external/.gitignore and var/.gitignore.
+    HEAD is now at 41430b3 Per feedback from Negin Sobhani, reducing the number of .gitignore files by adding *.f90 rule to top-level .gitignore, then adding exceptions in external/.gitignore and var/.gitignore.
+
+Now running `git status` will no longer show your changes:
+
+    $ git status
+    On branch more_git_updates
+    Your branch is up-to-date with 'origin/more_git_updates'.
+    nothing to commit, working tree clean
+
+You can now check out a different branch, see what you need to see, and come back. 
+
+    $ git checkout master
+    Switched to branch 'master'
+    Your branch is up-to-date with 'origin/master'.
+    $ git status
+    On branch master
+    Your branch is up-to-date with 'origin/master'.
+    nothing to commit, working tree clean
+    ...
+    ...
+    $ git checkout more_git_updates
+    Switched to branch 'more_git_updates'
+    Your branch is up-to-date with 'origin/more_git_updates'.
+
+To see a list of stashed changes, use `git stash list`
+
+    git stash list
+    stash@{0}: WIP on more_git_updates: 41430b3 Per feedback from Negin Sobhani, reducing the number of .gitignore files by adding *.f90 rule to top-level .gitignore, then adding exceptions in external/.gitignore and var/.gitignore.
+
+If you have stashed more than one change, more than one line will be listed here. In this case, there is only one, so `git stash apply` will give us back our changes, and will automatically show us a `git status` output to show us what our working directory now looks like:
+
+    $ git stash apply
+    On branch more_git_updates
+    Your branch is up-to-date with 'origin/more_git_updates'.
+    Changes not staged for commit:
+      (use "git add <file>..." to update what will be committed)
+      (use "git checkout -- <file>..." to discard changes in working directory)
+
+    	modified:   Registry/Registry.EM_COMMON
+
+    no changes added to commit (use "git add" and/or "git commit -a")
+
+Since the changes were successfully applied, it's a good idea to delete the old stash before continuing your work:
+
+    $ git stash drop
+    Dropped refs/stash@{0} (e7a3e42a42bcfbd4d2f050ee03c156149d45e085)
+
+You can now get back to work on your changes as normal. 
+
+There are other situations where `git stash` might be useful, but I'd recommend using it sparingly and cautiously, as the stashed work *does not* become a permanent part of your repository: you can't push it or pull it anywhere, and it doesn't show up in logs or diffs. For more info, see the git documentation page: https://git-scm.com/docs/git-stash
 
 ## Setting up an SSH key
 Setting up an SSH key with your Github account allows you to clone, push, and pull code without having to enter your password every time. This can be very convenient, especially if you do github functions with scripts. It is machine-specific, so you must set up a different SSH key for every different machine you plan to work on.
