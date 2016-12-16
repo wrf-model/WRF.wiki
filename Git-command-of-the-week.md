@@ -3,6 +3,8 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
 **NOTE: Many of these options can be used in combination!** If you note two different options for `git log`, for example, it's likely they can be used together. In addition, flags for different commands might be compatible if they achieve similar things: for example, many flags which are valid for `git diff` and `git log` can also be used with `git show`.
 
 # Table of Contents
+* **[git stash](#git-stash)**
+ * Temporarily "stash away" your changes for later recovery
 * **[Setting up an SSH key](#setting-up-an-ssh-key)**
  * Avoid having to type your password every time you clone, push, or pull
 * **[git diff -w](#git-diff--w)**
@@ -17,6 +19,12 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
  * To see information about the current repository and git settings
 * **[git diff --name-status](#git-diff---name-status)**
  * To see an SVN-style list of changed files
+
+## git stash
+One of the big conveniences of git is the ease with which you can create and switch between different branches. However, it's not always convenient to check out a branch while you're currently working on changes in another branch. While you could commit those changes, you might not always want to if they are in an incomplete state. This is where git stash comes in!
+
+(rest of description available soon)
+
 
 ## Setting up an SSH key
 Setting up an SSH key with your Github account allows you to clone, push, and pull code without having to enter your password every time. This can be very convenient, especially if you do github functions with scripts. It is machine-specific, so you must set up a different SSH key for every different machine you plan to work on.
