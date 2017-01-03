@@ -13,9 +13,9 @@ Right after the transition over to Github, initial testing indicated that there 
 
 The first thing I did was get a fresh copy of the repository with "git clone":
 
-**NOTE: You should `git clone` from your individual fork, not the main repository as shown here. For example, to get my fork I would use the command `git clone https://mkavulich@github.com/mkavulich/WRF`**
+**NOTE: You should `git clone` from your individual fork, not the main repository as was originally shown here. For example, to get my fork I would use the command `git clone https://mkavulich@github.com/mkavulich/WRF`**
 
-    > git clone https://mkavulich@github.com/wrf-model/WRF
+    > git clone https://mkavulich@github.com/mkavulich/WRF
     Initialized empty Git repository in /glade/p/work/kavulich/REGTEST/WRF/.git/
     Password:
     remote: Counting objects: 60627, done.
@@ -66,7 +66,7 @@ Since the problem was solved, there was no need for more commits, and so I pushe
     Writing objects: 100% (5/5), 560 bytes, done.               
     Total 5 (delta 4), reused 0 (delta 0)                       
     remote: Resolving deltas: 100% (4/4), completed with 4 local objects.
-    To https://mkavulich@github.com/wrf-model/WRF                        
+    To https://mkavulich@github.com/mkavulich/WRF                        
      * [new branch]      KPP_github_fix -> KPP_github_fix                
     Branch KPP_github_fix set up to track remote branch KPP_github_fix from origin.
 
