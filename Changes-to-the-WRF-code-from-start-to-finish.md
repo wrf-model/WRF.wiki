@@ -7,3 +7,5 @@ In my opinion, the easiest way to learn something is just to see it done in the 
   * Making changes to the code in multiple commits and opening a pull request
 * [[Getting a pull request approved and merging it to the master]]
   * Instructions on what to do after you've opened a pull request, and how to get it approved and merged
+* [[Resolving a merge conflict]]
+  * What to do if your pull request page tells you that you have a merge conflict
