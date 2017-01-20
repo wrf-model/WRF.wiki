@@ -6,4 +6,4 @@ While you should not share the repository, the WRF release code (cut away from t
 
 Contributions to the master branch must be executed via pull requests, and approved by the WRF Developer's committee (and the Physics Review Committee, if the contribution is a new physics scheme). There may be required tests for any changes to the master, including the WRF Testing Framework (WTF).
 
-If you agree to the above, please reply to this e-mail with your github username and the email address associated with your email account.
+If you agree to the above, please reply to this e-mail with your github username and the email address associated with your Github account.
