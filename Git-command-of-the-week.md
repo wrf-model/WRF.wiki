@@ -92,17 +92,17 @@ There are other situations where `git stash` might be useful, but I'd recommend 
 ## Setting up an SSH key
 Setting up an SSH key with your Github account allows you to clone, push, and pull code without having to enter your password every time. This can be very convenient, especially if you do github functions with scripts. It is machine-specific, so you must set up a different SSH key for every different machine you plan to work on.
 
-###Step 1: [Check if you already have an SSH key](https://help.github.com/articles/checking-for-existing-ssh-keys/)
+### Step 1: [Check if you already have an SSH key](https://help.github.com/articles/checking-for-existing-ssh-keys/)
 
 To check if you already have an SSH key set up on your machine, issue the command `ls ~/.ssh/id*pub`. If there are files with this naming convention found, you probably already have an SSH key set up!
 
 If you already have an SSH key set up on your machine, you can skip to step 3! Otherwise, go to step 2 to set one up.
 
-###Step 2: Create an SSH key on your machine
+### Step 2: Create an SSH key on your machine
 
 There are good instructions on creating an SSH key [at this page](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). No need for me to copy it!
 
-###Step 3: Add the SSH key to your account
+### Step 3: Add the SSH key to your account
 
 Again, Github already has some good instructions on doing this [at this page](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). 
 
