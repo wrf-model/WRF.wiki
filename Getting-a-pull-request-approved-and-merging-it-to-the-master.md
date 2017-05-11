@@ -1,8 +1,8 @@
-#Get approval from the WRF Developer's committee
+# Get approval from the WRF Developer's committee
 
-The WRF Developer's committee typically meets weekly on Friday mornings at 10AM Mountain Time. If you have proposed a change, be prepared to introduce this change to the committee at that time, either in person or by phone/google hangout. Details for attending the meeting remotely will be sent out in a weekly agenda email to the wrf-developers@ucar.edu mailing list.
+The WRF Developer's committee typically meets weekly on Friday mornings at 10AM Mountain Time. If you have proposed a change, be prepared to introduce this change to the committee at that time, either in person or by phone/google hangout. Details for attending the meeting remotely will be sent out in a weekly agenda email to the wrf-developers@ucar.edu mailing list. If you are not on this list, you should sign up at this page: http://mailman.ucar.edu/mailman/listinfo/wrf-developers
 
-#After approval, go to the pull request page
+# After approval, go to the pull request page
 
 The pull request page can be reached from https://github.com/wrf-model/WRF/pulls; click on your pull request and scroll to the bottom. 
 
