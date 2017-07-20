@@ -13,3 +13,4 @@
 - Add headers to columns in statistics and diagnostics files
 - Change CV3 scaling factors in namelist to be consistent with other BE options?
 - Change "global" and "local" observation categories to less confusing names?
+- Rename "parame.in" to "namelist.updatebc"
