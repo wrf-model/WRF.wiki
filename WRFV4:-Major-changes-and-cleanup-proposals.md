@@ -8,9 +8,11 @@
 
 # WRFDA
 - Rename AO, OI to OMA, OMB appropriately
-- Change namelist sections to be descriptive? Would be easy to make a script to convert old namelists too.
 - Make analysis_type = “3D-VAR” into "ASSIMILATION" or something similar...currently you need to use analysis_type = “3D-VAR” even for 4DVAR and hybrid.
 - Add headers to columns in statistics and diagnostics files
 - Change CV3 scaling factors in namelist to be consistent with other BE options?
 - Change "global" and "local" observation categories to less confusing names?
 - Rename "parame.in" to "namelist.updatebc"
+## Less urgent updates, but still desired:
+- Change namelist sections to be descriptive? Would be easy to make a script to convert old namelists too.
+- Change OBSPROC's IPROJ to be consistent with WPS
