@@ -7,6 +7,7 @@
    - Perhaps ditch/combine some other config options as well? Linux options are out of control still
 - Rename top-level directory to "WRF". Will need corresponding change in WPS for default WRF directory name.
 - Allow native support of separate netcdf C and Fortran library locations
+- Add an identifying flag value to output files: e.g. wrfout, wrfinput, restart, etc. (see [PR #269](https://github.com/wrf-model/WRF/pull/269))
 
 # WRFDA
 - Rename AO, OI to OMA, OMB appropriately
