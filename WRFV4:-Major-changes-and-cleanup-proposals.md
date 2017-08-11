@@ -1,10 +1,12 @@
 # WRF
 - Ditch old configure system
 - Ditch MPIV1 support (20 years old!)
+- Make OpenMPI work by default
 - Ditch old compiler back-compatibility (Fortran 2003 compatibility checks, for example)
 - pgf90/gcc combo. Combining two different compiler types is asking for trouble.
    - Perhaps ditch/combine some other config options as well? Linux options are out of control still
 - Rename top-level directory to "WRF". Will need corresponding change in WPS for default WRF directory name.
+- Allow native support of separate netcdf C and Fortran library locations
 
 # WRFDA
 - Rename AO, OI to OMA, OMB appropriately
