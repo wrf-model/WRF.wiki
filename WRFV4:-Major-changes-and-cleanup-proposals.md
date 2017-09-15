@@ -7,10 +7,12 @@
    - Perhaps make settable by an environment variable? We want to discourage use of older compilers.
 - pgf90/gcc combo. Combining two different compiler types is asking for trouble.
    - Perhaps ditch/combine some other config options as well? Linux options are out of control still
-   - Any other ideas? Pathscale? SGI-MPT?
+   - Any other ideas? 
+     - Pathscale, SGI-MPT
 - Remove architecture-specific configure logic
 - Allow configure to accept command line arguments and/or environment variables
-- DON'T TRY TO FIX PEOPLE'S MISTAKES (esp missing libraries) -Mike
+- DON'T TRY TO FIX PEOPLE'S MISTAKES -Mike
+   - For example, do not attempt to find NETCDF if it is not specified; fail instead
 - Rename top-level directory to "WRF". Will need corresponding change in WPS for default WRF directory name.
 - Allow native support of separate netcdf C and Fortran library locations
 - Add an identifying flag value to output files: e.g. wrfout, wrfinput, restart, etc. (see [PR #269](https://github.com/wrf-model/WRF/pull/269))
