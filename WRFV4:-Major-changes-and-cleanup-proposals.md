@@ -1,4 +1,5 @@
 # WRF
+- Remove NUP utility -Mike
 - Ditch old configure system -Mike
 - Ditch MPIV1 support (20 years old!) -Mike
 - Make OpenMPI work by default
