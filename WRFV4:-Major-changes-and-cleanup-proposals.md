@@ -13,6 +13,7 @@
 - Rename top-level directory to "WRF". Will need corresponding change in WPS for default WRF directory name.
 - Allow native support of separate netcdf C and Fortran library locations
 - Add an identifying flag value to output files: e.g. wrfout, wrfinput, restart, etc. (see [PR #269](https://github.com/wrf-model/WRF/pull/269))
+- Remove extra time level from restart files (unless NMM needs it? For leapfrog time integration?)
 
 # WRFDA
 - Rename AO, OI to OMA, OMB appropriately
