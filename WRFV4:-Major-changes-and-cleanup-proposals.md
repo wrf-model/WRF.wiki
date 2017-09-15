@@ -1,6 +1,6 @@
 # WRF
-- Ditch old configure system
-- Ditch MPIV1 support (20 years old!)
+- Ditch old configure system -Mike
+- Ditch MPIV1 support (20 years old!) -Mike
 - Make OpenMPI work by default
 - Ditch old compiler back-compatibility (Fortran 2003 compatibility checks, for example)
    - Perhaps make settable by an environment variable? We want to discourage use of older compilers.
@@ -9,7 +9,7 @@
    - Any other ideas? Pathscale? SGI-MPT?
 - Remove architecture-specific configure logic
 - Allow configure to accept command line arguments and/or environment variables
-- DON'T TRY TO FIX PEOPLE'S MISTAKES (esp missing libraries)
+- DON'T TRY TO FIX PEOPLE'S MISTAKES (esp missing libraries) -Mike
 - Rename top-level directory to "WRF". Will need corresponding change in WPS for default WRF directory name.
 - Allow native support of separate netcdf C and Fortran library locations
 - Add an identifying flag value to output files: e.g. wrfout, wrfinput, restart, etc. (see [PR #269](https://github.com/wrf-model/WRF/pull/269))
