@@ -16,6 +16,9 @@
    - Maybe just restart and boundary files?
 - Remove extra time level from restart files (unless NMM needs it? For leapfrog time integration?)
 
+# WRF/WRFDA
+- Move update_bc to WRF instead of WRFDA
+
 # WRFDA
 - Rename AO, OI to OMA, OMB appropriately
 - Make analysis_type = “3D-VAR” into "ASSIMILATION" or something similar...currently you need to use analysis_type = “3D-VAR” even for 4DVAR and hybrid.
