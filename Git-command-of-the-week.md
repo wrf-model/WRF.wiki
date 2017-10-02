@@ -16,7 +16,7 @@ This is a page to keep a list of helpful git commands and git-related tips. Ever
 * **[git var -l](#git-var--l)**
  * To see information about the current repository and git settings
 * **[git show \[hash\]](#git-show-hash)**
- * To see information about the current repository and git settings
+ * To show the log message and the text diff for a given commit.
 * **[git diff --name-status](#git-diff---name-status)**
  * To see an SVN-style list of changed files
 
