@@ -1,8 +1,7 @@
 # WRF
-- Remove NUP utility -Mike
-- Ditch old configure system -Mike
-- Ditch MPIV1 support (20 years old!) -Mike
-- Make OpenMPI work by default
+- ~~Remove NUP utility~~ [Done](https://github.com/wrf-model/WRF/pull/309)
+- ~~Ditch old configure system~~ [Done](https://github.com/wrf-model/WRF/pull/308)
+- ~~Ditch MPIV1 support (20 years old!)~~ [Done](https://github.com/wrf-model/WRF/pull/311)
 - Ditch old compiler back-compatibility (Fortran 2003 compatibility checks, for example)
    - Perhaps make settable by an environment variable? We want to discourage use of older compilers.
 - pgf90/gcc combo. Combining two different compiler types is asking for trouble.
