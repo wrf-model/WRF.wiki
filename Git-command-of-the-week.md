@@ -282,6 +282,6 @@ This is because it always assumes that the second argument is the branch/hash th
 - *If given one argument*, it works exactly like above, and git assumes the second argument is your currently-checked-out code plus all staged changes. So in the above example, if I have staged a file named "README_2" with git add, but have not yet committed it, I will see this:
 
         >git diff --name-status new_branch
-    A       README_2
-    D       README_NEW
+        A       README_2
+        D       README_NEW
 
