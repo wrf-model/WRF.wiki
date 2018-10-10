@@ -1,4 +1,4 @@
-# These are the specific instructions for WRF repository members to carry-out a WRF release.
+# These are the specific instructions for WRF repository members to conduct a WRF release.
 
 There are 2 types of releases:
 1) Major release (e.g. V4.0, V4.1): These releases include all new/approved development, along with bug fixes.
