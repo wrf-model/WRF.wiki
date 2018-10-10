@@ -6,7 +6,17 @@ There are 2 types of releases:
 
 ## Creating a release branch
 
-1. Create the release branch locally from the correct branch.
+1. Clone the main wrf-model/WRF repository. Even if you already have a clone of this, for the purpose of cleanliness, consistency, and completeness, re-clone it to a new directory (you can delete after the release is finalized).
+* * `git clone git@github.com:wrf-model/WRF.git WRF_RELEASE_BRANCH`
+
+Inside your new clone, origin should point to the wrf-model/WRF top-level repository, but check just to make sure:
+* * `git remote -v`
+
+You should see: 
+* * origin   `git@github.com:wrf-model/WRF.git (fetch)`
+* * origin   `git@github.com:wrf-model/WRF.git (push)`
+
+2. Create the release branch locally from the correct branch.
 > **Major Release**<br>
 > The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1). Ensure that the develop branch is updated to contain the state of the code intended for release.  <br>
 > * Locally, create a release branch from the develop branch
@@ -17,9 +27,9 @@ There are 2 types of releases:
 > * Locally, check out the master branch and ensure that the state of the code is from that of the intended tag.
 > * * `git checkout -b release-v4.0.1 wrf-model/WRF/master`
 
-2. Update the WRF version number in the inc/version_decl file, and in the top-level README file. Commit these changes as the first commit on the release branch.
+3. Update the WRF version number in the inc/version_decl file, and in the top-level README file. Commit these changes as the first commit on the release branch.
 
-3. Push the release branch to wrf-model/WRF.
+4. Push the release branch to wrf-model/WRF.
 
 Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
 
@@ -27,17 +37,26 @@ Once the release branch is created, the only modifications should be bug fixes. 
 ## Creating the release
 
 When all testing is complete and the release committee agrees, the release can be finalized.
+1. Once again, re-clone the main wrf-model/WRF repository as a new directory.
+* * `git clone git@github.com:wrf-model/WRF.git WRF_RELEASE_PREP`
 
-1. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
+Ensure that origin points to the main wrf-model/WRF repository:
+* * `git remote -v`
+
+You should see: 
+* * origin   `git@github.com:wrf-model/WRF.git (fetch)`
+* * origin   `git@github.com:wrf-model/WRF.git (push)`
+
+2. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
 * * `git checkout master`
 * * `git reset --hard wrf-model/WRF/master`
 * * `git merge wrf-model/WRF/release-v4.1`
 
-2. Tag the release on master as an annotated tag
+3. Tag the release on master as an annotated tag
 * * `git tag -a v4.1`
 * The tag annotation should be formatted like WRF Version 4.0.1. Optionally, you can add release notes to the annotation. 
 
-3. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:
+4. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:
 > `commit f729619f0dac9312d4853b8cc56817c75ad49eba (HEAD -> master, tag: v4.0.1, upstream/release-v4.0.2, upstream/master, release-v4.0.2)`<br>
 >`Merge: a41f34e4 07f50a40`<br>
 >`Author: Kelly Werner <kkeene@ucar.edu>`<br>
@@ -47,19 +66,19 @@ When all testing is complete and the release committee agrees, the release can b
 >    <br>
 >   ` Finalize WRFV4.0.1 by merging bug fixes from release-v4.0.1 branch onto master. See the annotation of the v4.0.1 tag for full release notes (git show v4.0.1).`<br>
 
-4. Push master and the release tag to wrf-model/WRF
+5. Push master and the release tag to wrf-model/WRF
 * * `git push wrf-model/WRF master v4.1`
 
-5. Delete release branch
-* * `git push wrf-model/WRF :release-v4.1`
+6. Delete release branch
+* * `git push --tags wrf-model/WRF :release-v4.1`
 
-6. Merge master into develop
+7. Merge master into develop
 * * `git checkout develop`
 * * `git reset --hard wrf-model/WRF/develop`
 * * `git merge wrf-model/WRF/master`
 * * `git push wrf-model/WRF develop`
 
-7. Draft and save the release description at: https://github.com/wrf-model/WRF/releases
+8. Draft and save the release description at: https://github.com/wrf-model/WRF/releases
 
 
 
