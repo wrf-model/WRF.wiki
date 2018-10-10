@@ -49,12 +49,11 @@ You should see:
 
 2. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
 * * `git checkout master`
-* * `git reset --hard wrf-model/WRF/master`
 * * `git merge wrf-model/WRF/release-v4.1`
 
 3. Tag the release on master as an annotated tag
 * * `git tag -a v4.1`
-* The tag annotation should be formatted like WRF Version 4.0.1. Optionally, you can add release notes to the annotation. 
+* The tag annotation should be in the format of `WRF Version 4.1`. Optionally, you can add release notes to the annotation. 
 
 4. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:
 > `commit f729619f0dac9312d4853b8cc56817c75ad49eba (HEAD -> master, tag: v4.0.1, upstream/release-v4.0.2, upstream/master, release-v4.0.2)`<br>
@@ -74,7 +73,6 @@ You should see:
 
 7. Merge master into develop
 * * `git checkout develop`
-* * `git reset --hard wrf-model/WRF/develop`
 * * `git merge wrf-model/WRF/master`
 * * `git push wrf-model/WRF develop`
 
