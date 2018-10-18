@@ -6,8 +6,11 @@ There are 2 types of releases:
 
 ## Creating a release branch
 
-1. Clone the main wrf-model/WRF repository. Even if you already have a clone of this, for the purpose of cleanliness, consistency, and completeness, re-clone it to a new directory (you can delete after the release is finalized).
+1. Clone the main wrf-model/WRF repository. Even if you already have a clone of this, for the purpose of cleanliness, consistency, and completeness, re-clone it to a new directory (you can delete after the release is finalized). Here we have named our new directory 'WRF_RELEASE_BRANCH' but you can name this whatever you'd like.
 * * `git clone git@github.com:wrf-model/WRF.git WRF_RELEASE_BRANCH`
+
+<strong>NOTE:</strong>If you don't have your ssh keys set up for GitHub, you will need to use this syntax:
+* * `git clone https://github.com:/wrf-model/WRF.git WRF_RELEASE_BRANCH`
 
 Inside your new clone, origin should point to the wrf-model/WRF top-level repository, but check just to make sure:
 * * `git remote -v`
@@ -18,13 +21,15 @@ You should see:
 
 2. Create the release branch locally from the correct branch.
 > **Major Release**<br>
-> The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1). Ensure that the develop branch is updated to contain the state of the code intended for release.  <br>
+> The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1). Ensure that you are starting from the develop branch and that the develop branch is updated to contain the state of the code intended for release.   <br>
 > * Locally, create a release branch from the develop branch:
-> * * `git checkout -b release-v4.1 wrf-model/WRF/develop`
+> * * `git checkout develop`
+> * * `git checkout -b release-v4.1`
 
 > **Minor Release**<br>
 > The release branch should be branched off of the most recent (or relevant) 'master' branch (which should only contain released/tagged code), and named appropriately (e.g., release-v4.0.1). Ensure that the last update to the master branch was the previous (or relevant) release. <br>
-> * Locally, check out the master branch and ensure that the state of the code is from that of the intended tag, and then create a release branch from the master branch:
+> * Locally, you should already be on the master branch (use `git branch` to determine). If not, check out the master branch and ensure that the state of the code is from that of the intended tag, and then create a release branch from the master branch:
+> * * `git checkout master`
 > * * `git checkout -b release-v4.0.1`
 
 3. Update the WRF version number in the inc/version_decl file, and in the top-level README file. Commit these changes as the first commit on the release branch.
@@ -77,6 +82,5 @@ You should see:
 * * `git push wrf-model/WRF develop`
 
 8. Draft and save the release description at: https://github.com/wrf-model/WRF/releases
-
 
 
