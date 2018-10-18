@@ -19,12 +19,12 @@ You should see:
 2. Create the release branch locally from the correct branch.
 > **Major Release**<br>
 > The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1). Ensure that the develop branch is updated to contain the state of the code intended for release.  <br>
-> * Locally, create a release branch from the develop branch
+> * Locally, create a release branch from the develop branch:
 > * * `git checkout -b release-v4.1 wrf-model/WRF/develop`
 
 > **Minor Release**<br>
 > The release branch should be branched off of the most recent (or relevant) 'master' branch (which should only contain released/tagged code), and named appropriately (e.g., release-v4.0.1). Ensure that the last update to the master branch was the previous (or relevant) release. <br>
-> * Locally, check out the master branch and ensure that the state of the code is from that of the intended tag.
+> * Locally, check out the master branch and ensure that the state of the code is from that of the intended tag, and then create a release branch from the master branch:
 > * * `git checkout -b release-v4.0.1 wrf-model/WRF/master`
 
 3. Update the WRF version number in the inc/version_decl file, and in the top-level README file. Commit these changes as the first commit on the release branch.
