@@ -1,7 +1,7 @@
 Depending on the type of modification you are making, your workflow can vary. Following these instructions will help to guide you through the process, without errors. There are 2 types of workflows: 1) bug-fix, 2)development. If you are doing modifications for a bug-fix, you will want to do this from the the upcoming release branch, which uses the naming convention release-vX.X.X (e.g., release-v4.0.1). If you are doing developmental work, or anything that is not a bug fix, you will do this from the 'develop' branch. Both types are described below (scroll down further for instructions for developmental modifications).
 
 # <u>Preliminary Steps</u>
-In order to be able to make changes on your local machine, you will need to first go to the <a href="github.com/wrf-model/WRF">WRF Github home page</a> and create your own fork from the wrf-model fork. At the top right-hand corner of the page, click 'Fork' and then fork it to your own account. Once that is done, you are ready to start making modifications.
+In order to be able to make changes on your local machine, you will need to first go to the [wrf-model/WRF GitHub home page](github.com/wrf-model/WRF) and create your own fork from the wrf-model fork. At the top right-hand corner of the page, click 'Fork' and then fork it to your own account. Once that is done, you are ready to start making modifications.
 
 # <u>Bug Fix Modifications</u>
 1. Obtain your fork from the GitHub web interface and put it on your local machine:<br>
@@ -48,7 +48,7 @@ A txt window will pop up - enter a short 1-line description of the modifications
 12. Push those changes up to your fork on the GitHub web interface:<br>
  `git push origin <my_bug_fix>`
 
-13. Go to the <a href="github.com/wrf-model/WRF">wrf-model/WRF home page</a> and issue a new pull request. A commit message template will automatically be in the pull request text box. Fill it out appropriately. At the top of the pull request edit page, you will see something like:
+13. Go to the [wrf-model/WRF GitHub home page](github.com/wrf-model/WRF) and issue a new pull request. A commit message template will automatically be in the pull request text box. Fill it out appropriately. At the top of the pull request edit page, you will see something like:
  <your GitHub user name> wants to merge 1 commit into <base:master> from <your GitHub user name:my_bug_fix>
 Using the drop-down box, you will need to modify the 'base' in that sentence to the newest release branch (e.g., base:release-v4.0.1)
 
