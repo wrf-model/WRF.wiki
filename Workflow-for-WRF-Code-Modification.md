@@ -15,7 +15,7 @@ In order to be able to make changes on your local machine, you will need to firs
 3. Set your 'upstream' to the wrf-model fork, which is later used to ensure that your code is up-to-date:<br>
  `git remote add upstream https://github.com/wrf-model/WRF`
 
-4. Check that your 'origin' points to your fork (your_user_name/WRF) and that 'upstream' points to the wrf-model fork
+4. Check that your 'origin' points to your fork (<your GitHub ID>/WRF) and that 'upstream' points to the wrf-model fork
  `git remote -v`
 
 5. If you have never made changes in your local copy of your fork, by default you are on the master branch. If interested, you can verify this:<br>
@@ -49,10 +49,10 @@ A text window will pop up - enter a short 1-line description of the modification
  `git push origin <my_bug_fix>`
 
 13. Go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create a new pull request. A commit message template will automatically be in the pull request text box. Fill it out appropriately. At the top of the pull request edit page, you will see something like:
- <your GitHub user name> wants to merge 1 commit into <base:master> from <your GitHub user name:my_bug_fix>
+ <your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub ID:my_bug_fix>
 Using the drop-down box, you will need to modify the 'base' in that sentence to the newest release branch (e.g., base:release-v4.0.1)
 
-<br>
+
 # <u>Modifications for Enhancements or a New Feature</u>
 
 1. Obtain your fork from the GitHub web interface and put it on your local machine:<br>
@@ -66,7 +66,7 @@ Using the drop-down box, you will need to modify the 'base' in that sentence to 
 3. Set your 'upstream' to the wrf-model fork, which is later used to ensure that your code is up-to-date:<br>
  `git remote add upstream https://github.com/wrf-model/WRF`
 
-4. Check that your 'origin' points to your fork (your_user_name/WRF) and that 'upstream' points to the wrf-model fork
+4. Check that your 'origin' points to your fork (<your GitHub ID>/WRF) and that 'upstream' points to the wrf-model fork
  `git remote -v`
 
 5. If you have never made changes in your local copy of your fork, by default you are on the master branch. If interested, you can verify this:<br>
@@ -100,5 +100,5 @@ A text window will pop up - enter a short 1-line description of the modification
  `git push origin <my_mods>`
 
 13. Go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create a new pull request. A commit message template will automatically be in the pull request text box. Fill it out appropriately. At the top of the pull request edit page, you will see something like:
- <your GitHub user name> wants to merge 1 commit into <base:master> from <your GitHub user name:my_mods>
+ <your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub IDe:my_mods>
 Using the drop-down box, you will need to modify the 'base' in that sentence to the develop branch (e.g., base:develop)
