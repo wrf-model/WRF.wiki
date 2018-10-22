@@ -1,4 +1,4 @@
-This is a page to keep a list of helpful git commands and git-related tips. Every week that there is a developers meeting, for as long as is sustainable, I'll add another command to this list
+This is a page to keep a list of helpful git commands and git-related tips. 
 
 **NOTE: Many of these options can be used in combination!** If you note two different options for `git log`, for example, it's likely they can be used together. In addition, flags for different commands might be compatible if they achieve similar things: for example, many flags which are valid for `git diff` and `git log` can also be used with `git show`.
 
