@@ -13,9 +13,13 @@ SOURCE: Either "developer's name (affiliation)" .XOR. "internal" for a WRF Dev c
 
 DESCRIPTION OF CHANGES: One or more paragraphs describing problem, solution, and required changes.
 
+ISSUE: If this modification addresses an "issue" then it should be referenced here. This will let GitHub know that it can mark the issue as complete. (e.g., "This issue was referenced in  wrf-model/WRF#631," where 631 is the issue number).
+
 LIST OF MODIFIED FILES: list of changed files (use `git diff --name-status master` to get formatted list)
 
 TESTS CONDUCTED: Explicitly state if a WTF and or other tests were run, or are pending. For more complicated changes please be explicit!
+
+RELEASE NOTE: If relevant, you may type here the important information that should go out to users in the code release notes. This should be brief, but descriptive. 
 ```
 
 It's a bit descriptive, but it might not tell you everything you need to know. Below we will go over what should be listed in each section, and give an example from previous "good" pull requests.
