@@ -1,21 +1,20 @@
-Depending on the type of modification you are making, your workflow can vary. Following these instructions will help to guide you through the process without errors. There are 2 types of workflows: 1) bug-fix, 2)development. If you are doing modifications for a bug-fix, you will want to do this from the the upcoming release branch, which uses the naming convention release-vX.0.X (e.g., release-v4.0.1). If you are doing developmental work, or anything that is not a bug fix, you will do this from the 'develop' branch. Both types are described below (scroll down further for instructions for developmental modifications).
+Depending on the type of modification you are making, your workflow will vary. Following these instructions will help to guide you through the process without errors. There are 2 types of workflows: 1) bug-fix, 2) development. If you are doing modifications for a bug-fix, you will want to do this from the the upcoming release branch, which uses the naming convention release-vX.0.X (e.g., release-v4.0.1). If you are doing developmental work, or anything that is not a bug fix, you will do this from the 'develop' branch. Both types are described below (scroll down further for instructions for developmental modifications).
 
-# <u>Preliminary Steps</u>
-In order to be able to make changes on your local machine, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the wrf-model fork. At the top right-hand corner of the page, click 'Fork' and then fork it to your own account. Once that is done, you are ready to start making modifications.
+# <u>Preliminary Step: Creating a Fork</u>
+In order to be able to make changes on your local machine, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click 'Fork,' which will allow GitHub to create a copy of the original repository, and then fork it to your own account This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. Once that is done, you are ready to start making modifications.
 
 # <u>Bug Fix Modifications</u>
 1. Obtain your fork from the GitHub web interface and put it on your local machine:<br>
- `git clone https://github.com/<your GitHub ID>/WRF WRF_LOCAL`
-
-*Note: WRF_LOCAL is a generic name. The `git clone` command will simply copy your fork from the web interface to your machine and place it inside the directory name you give. You can name it something other than WRF_LOCAL if you'd like.
+ `git clone https://github.com/<your GitHub ID>/WRF`<br>
+or, to copy the 'WRF' directory to a different name of your choice, use:<br>
+ `git clone https://github.com/<your GitHub ID>/WRF WRF_NAME_OF_YOUR_CHOICE`
 
 2. Go into your local directory:<br>
- `cd WRF_LOCAL`
+ `cd WRF_NAME_OF_YOUR_CHOICE`
 
-3. Set your 'upstream' to the wrf-model fork, which is later used to ensure that your code is up-to-date:<br>
- `git remote add upstream https://github.com/wrf-model/WRF`
-
-4. Check that your 'origin' points to your fork (<your GitHub ID>/WRF) and that 'upstream' points to the wrf-model fork
+3. When you cloned your fork, the command set up an alias named 'origin.' The origin points to the remote repository that you cloned (<your GitHub ID/WRF). You also need to set your 'upstream' to the main wrf-model repository, which is later used to ensure that your code is up-to-date:<br>
+ `git remote add upstream https://github.com/wrf-model/WRF`<br>
+You can check that these point to the correct locations with:<br>
  `git remote -v`
 
 5. If you have never made changes in your local copy of your fork, by default you are on the master branch. If interested, you can verify this:<br>
@@ -63,10 +62,9 @@ Using the drop-down box, you will need to modify the 'base' in that sentence to 
 2. Go into your local directory:<br>
  `cd WRF_LOCAL`
 
-3. Set your 'upstream' to the wrf-model fork, which is later used to ensure that your code is up-to-date:<br>
- `git remote add upstream https://github.com/wrf-model/WRF`
-
-4. Check that your 'origin' points to your fork (<your GitHub ID>/WRF) and that 'upstream' points to the wrf-model fork
+3. When you cloned your fork, the command set up an alias named 'origin.' The origin points to the remote repository that you cloned (<your GitHub ID/WRF). You also need to set your 'upstream' to the main wrf-model repository, which is later used to ensure that your code is up-to-date:<br>
+ `git remote add upstream https://github.com/wrf-model/WRF`<br>
+You can check that these point to the correct locations with:<br>
  `git remote -v`
 
 5. If you have never made changes in your local copy of your fork, by default you are on the master branch. If interested, you can verify this:<br>
@@ -74,8 +72,7 @@ Using the drop-down box, you will need to modify the 'base' in that sentence to 
 This will list your branches, with a "*" beside the branch you are currently on. 
 
 6. Any developmental modifications must be made from the 'develop' branch. Use the following command to ensure that you have that branch, and that it's up-to-date:<br>
- `git pull upstream develop`
-
+ `git pull upstream develop`<br>
 You should now be able to see the develop branch if you issue `git branch -a`
 
 7. Checkout the develop branch:<br>
