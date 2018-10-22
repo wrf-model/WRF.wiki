@@ -2,5 +2,6 @@ Welcome to the WRF wiki! Here we will keep information relevant to the WRF repos
 
 * [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
 * Other helpful material:
- * [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Git-command-of-the-week)
- * [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
+> * [WRF Branch Flow](https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow)
+> * [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Git-command-of-the-week)
+> * [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
