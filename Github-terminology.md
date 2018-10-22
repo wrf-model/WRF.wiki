@@ -1,4 +1,4 @@
-If at any point you become confused as to what the heck I'm talking about with repositories and clones and branches and forks and merges and commits and pulls and pushes, here's an easy guide to remember what all the Git and Github terms mean, and how they're all related. For information on the technicalities *HOW* to do these things, see this page: https://wiki.ucar.edu/display/~kavulich/SVN+to+Git+guide+for+WRF+developers
+GitHub terminology can be complicated, and learning to maneuver the commands comes with a learning curve. here's an easy guide to remember what all the Git and Github terms mean, and how they're all related. 
 
 **Git** is version control software which allows us to track and make changes to the WRF model code.
 
