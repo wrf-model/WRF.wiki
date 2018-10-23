@@ -13,7 +13,9 @@ This will give you a new directory called “WRF” that will contain everything
 Go into your local directory of WRF. When you cloned your fork, the `clone` command set up an alias named “origin.” Origin points to the remote repository that you cloned (<your GitHub ID/WRF). You also need to set your “upstream” to the main wrf-model repository, which is later used to ensure that your code is up-to-date:<br>
  `git remote add upstream https://github.com/wrf-model/WRF`<br><br>
 You can check that these point to the correct locations with:<br>
- `git remote -v`
+ `git remote -v`<br><br>
+If this is not your first time using this local fork, you will want to issue this to ensure everything is up-to-date:<br>
+ `git pull upstream`
 
 # <u>Creating a Branch</u>
 If you have not previously made any changes in your local WRF repository, by default you are on the “master” branch. If interested, you can verify this:<br>
@@ -21,15 +23,16 @@ If you have not previously made any changes in your local WRF repository, by def
 This will list your working branches, with a " * " beside the branch you are currently on. When you choose your new working branch names, **it is important to create descriptive and useful branch names**, so that when other developers need to find related projects they can easily do so. It is also important to branch off of the correct place. 
 
 ## Creating a Branch for Bug Fix Modifications
-Bug fix modifications must be made from the “release-vX.0.X” branch. You will need to determine the current bug fix branch name. For example, if the most recent official WRF release was V4.0.1, then the bug-fix branch you will need will be called "release-v4.0.2" or “release-v4.1” (dependent upon whether the next release is another bug-fix release, or a major release). 
-1. Use the following command to ensure that you have the current (upcoming) release branch, and that it's up-to-date:<br>
- `git pull upstream <most_recent_release_bug_fix_branch>`<br><br>
-You should now be able to see the release branch if you issue `git branch -a`
+Bug fix modifications must ultimately be merged into a “release-vX.0.X” branch. The development team will make the next release branch when it is determined we will need to have a bug fix release. So at the time that you are ready to make a bug fix modification, the bug fix release branch may not exist yet. You will need to determine whether there exists a current bug fix branch. For example, if the most recent official WRF release was V4.0.1, then the bug-fix branch you will need will be called "release-v4.0.2" or “release-v4.1” (dependent upon whether the next release is another bug-fix release, or a major release). 
+1. Use the following command to determine whether the appropriate release branch exists:<br>
+ `git branch -r`<br><br>
+which will list all the available branches on the remote.<br>
+ If you see the appropriate release branch, check it out:<br>
+ `git branch checkout <most_recent_release_bug_fix_branch>`<br><br>
 
-2. Checkout the new release branch:<br>
-`git checkout <most_recent_release_bug_fix_branch>`
+If you don't see one, then you'll create your new branch from "master", and later when you create a pull request, the development team will create the bug fix branch and make sure your modifications get targeted to it. If this is the case, and you aren't currently on the "master" branch, check it out now: `git checkout master`
 
-3. From the current branch (<most_recent_release_bug_fix_branch>), you can now create your new branch name, to which you will begin making modifications:<br>
+2. From the current branch, you can now create your new branch name, to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`
 
 You will now automatically be on the new branch (<my_branch>, or whatever you’ve named it). Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing to your working branch. 
@@ -67,7 +70,9 @@ The next step will be to push the changes from your current local branch to the 
 
 #<u>Creating a Pull Request</u>
 Now that you have pushed your changes to your remote fork, you will need to go to the remote site and create a pull request (PR). This is a request to ask permission for your modifications to be merged into the main repository (either the WRF release branch, or the develop branch), that will eventually be included in the next minor/major release.
+
 1. Go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and at the top there will be a highlighted box that asks if you want to create a new pull request. Click it to do so.
+
 2.  A commit message template will automatically be in the PR text box. Fill it out appropriately. At the top of the PR edit page, you will see something like:<br>
- <your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub ID>:my_branch><br>
-Using the drop-down box, you will need to modify the 'base' in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR, or to the “develop” branch if you are submitting a development PR. Once the development committee has approved the pull request, it will either be merged into the code by a member, or you will get a message that says that it’s ready to be merged. At that point, you can follow the link to the page, from your email, and click on the green ‘merge’ button.
+ "<your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub ID>:my_branch>"<br><br>
+Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR (if it does not exist yet, you can leave the base as "master" for now, and the development team will create a new branch and correct the target), or to the “develop” branch if you are submitting a development PR. Once the development committee has approved the pull request, it will either be merged into the code by a member, or you will get a message that says that it’s ready to be merged. At that point, you can follow the link to the page, from your email, and click on the green "merge" button.
