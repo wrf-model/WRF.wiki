@@ -54,11 +54,21 @@ You should see:
 
 2. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
 * * `git checkout master`
-* * `git merge wrf-model/WRF/release-v4.1`
+* * `git merge --no-ff wrf-model/WRF/release-v4.1`
 
 3. Tag the release on master as an annotated tag
 * * `git tag -a v4.1`
-* The tag annotation should be in the format of `WRF Version 4.1`. Optionally, you can add release notes to the annotation. 
+* The tag annotation should be in the format of `WRF Version 4.1`. Optionally, you can add release notes to the annotation. Use the following command to see what this should look like (example below):
+* * `git show`
+>`commit a9017c2de1e8430a02e5a798b756892846ac30c0 (HEAD -> master, upstream/master)<br>
+Merge: f729619f ca52c60c<br>
+Author: Ming Chen <chenming@ucar.edu><br>
+Date:   Fri Nov 9 16:55:46 2018 -0700<br>
+<br><br>
+    Merge branch 'release-v4.0.2'<br>
+    <br><br>
+    Finalize WRFV4.0.2 by merging bug fixes from release-v4.0.2 branch onto master.<br>
+    See the annotation of the v4.0.2 tag for full release notes (git show v4.0.2).`<br>
 
 4. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:
 > `commit f729619f0dac9312d4853b8cc56817c75ad49eba (HEAD -> master, tag: v4.0.1, upstream/release-v4.0.2, upstream/master, release-v4.0.2)`<br>
@@ -70,17 +80,19 @@ You should see:
 >    <br>
 >   ` Finalize WRFV4.0.1 by merging bug fixes from release-v4.0.1 branch onto master. See the annotation of the v4.0.1 tag for full release notes (git show v4.0.1).`<br>
 
-5. Push master and the release tag to wrf-model/WRF
+5. Push master (which includes the release tag) to wrf-model/WRF. You will need to modify permissions on GitHub. To do so, follow these steps:
+>a) go to GitHub.com/wrf-model/WRF<br>
+>b) click on settings -> branches -> 'edit' master
+> remove protections from all checked boxes
+> save
 * * `git push wrf-model/WRF master v4.1`
 
-6. Delete release branch
-* * `git push --tags wrf-model/WRF :release-v4.1`
+6. Delete release branch (DON'T DO THIS STEP FOR NOW - IT'S DEBATABLE WHETHER WE WANT THIS!!)
+* * `git push --tags wrf-model/WRF :release-v4.1`4
 
 7. Merge master into develop
 * * `git checkout develop`
-* * `git merge wrf-model/WRF/master`
+* * `git merge --no-ff wrf-model/WRF/master`
 * * `git push wrf-model/WRF develop`
 
 8. Draft and save the release description at: https://github.com/wrf-model/WRF/releases
-
-
