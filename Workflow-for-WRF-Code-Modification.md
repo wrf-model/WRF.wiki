@@ -24,11 +24,14 @@ This will list your working branches, with a " * " beside the branch you are cur
 Bug fix modifications must ultimately be merged into a “release-vX.0.X” branch. The development team will make the next release branch when it is determined we will need to have a bug fix release. So at the time that you are ready to make a bug fix modification, the bug fix release branch may not exist yet. You will need to determine whether there exists a current bug fix branch. For example, if the most recent official WRF release was V4.0.1, then the bug-fix branch you will need will be called "release-v4.0.2" or “release-v4.1” (dependent upon whether the next release is another bug-fix release, or a major release). 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
  `git branch -a`<br><br>
-which will list all the available branches on the remote.<br>
+which will list all the available branches on the remote.<br> 
  If you see the appropriate release branch, check it out:<br>
- `git checkout <most_recent_release_bug_fix_branch>`<br><br>
+ `git checkout <most_recent_release_bug_fix_branch>`<br>
+ If not, issue the following:
+ `git pull upstream`<br>
+ and then check again with a `git branch -a`. You can then check it out with `git checkout <most_recent_release_bug_fix_branch>`<br><br>
 
-If you don't see one, then you'll create your new branch from "master", and later when you create a pull request, the development team will create the bug fix branch and make sure your modifications get targeted to it. If this is the case, and you aren't currently on the "master" branch, check it out now: `git checkout master`
+If you are still having troubles with the above step, then you'll create your new branch from "master", and later when you create a pull request, the development team will create the bug fix branch and make sure your modifications get targeted to it. If this is the case, and you aren't currently on the "master" branch, check it out now: `git checkout master`
 
 2. From the current branch, you can now create your new branch name, to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`
