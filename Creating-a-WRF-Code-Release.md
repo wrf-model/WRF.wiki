@@ -29,18 +29,18 @@ You should see (**This is important, or below commands will not work**):
 * `origin   git@github.com:wrf-model/WRF.git (fetch)`
 * `origin   git@github.com:wrf-model/WRF.git (push)`
 
-2. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
+3. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
 * `git checkout master`
 * `git merge --no-ff origin/release-v4.1`
 
-3. Tag the release on master as an annotated tag
+4. Tag the release on master as an annotated tag
 * `git tag -a v4.1`<br>
 The tag annotation should be in the below format (optionally, you can add release notes to the annotation):<br>
 
     `Finalize WRFV4.1 by merging bug fixes from release-v4.1 branch onto master.`<br>
     `See the annotation of the v4.1 tag for full release notes (git show v4.1).`<br>
 
-4. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:<br>
+5. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.0.1 bug fix release:<br>
 `commit f729619f0dac9312d4853b8cc56817c75ad49eba (HEAD -> master, tag: v4.0.1, upstream/release-v4.0.2, upstream/master, release-v4.0.2)`<br>
 `Merge: a41f34e4 07f50a40`<br>
 `Author: Kelly Werner <kkeene@ucar.edu>`<br>
@@ -48,7 +48,7 @@ The tag annotation should be in the below format (optionally, you can add releas
 <br>` Merge pull request #651 from wrf-model/release-v4.0.1`<br>
     <br>` Finalize WRFV4.0.1 by merging bug fixes from release-v4.0.1 branch onto master. See the annotation of the v4.0.1 tag for full release notes (git show v4.0.1).`<br>
 
-5. Push master (which includes the release tag) to wrf-model/WRF. You will need to modify permissions for the master branch on GitHub. To do so, follow these steps:
+6. Push master (which includes the release tag) to wrf-model/WRF. You will need to modify permissions for the master branch on GitHub. To do so, follow these steps:
 a) go to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF)<br>
 b) click on settings -> branches -> 'edit' master<br>
 c) remove protections from all checked boxes<br>
@@ -78,7 +78,7 @@ d) save<br>
 
 ## After the release is complete, create a new release branch for the next possible release version.
 
-2. Create the release branch locally from the correct branch.<br><br>
+1. Create the release branch locally from the correct branch.<br><br>
 **Major Release**<br>
 The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1). Ensure that you are starting from the develop branch and that the develop branch is updated to contain the state of the code intended for release.   <br>
 * Locally, create a release branch from the develop branch:
@@ -91,7 +91,7 @@ The release branch should be branched off of the most recent (or relevant) 'mast
 * ensure that the state of the code is from that of the intended tag (e.g., the new release you just created) 
 * `git checkout -b release-v4.0.1`<br>
 
-4. Push the release branch to origin.
+2. Push the release branch to origin.
 * `git push origin release-v4.0.1`
 
 Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
