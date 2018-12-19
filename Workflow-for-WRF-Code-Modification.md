@@ -14,8 +14,6 @@ Go into your local directory of WRF. When you cloned your fork, the `clone` comm
  `git remote add upstream https://github.com/wrf-model/WRF`<br><br>
 You can check that these point to the correct locations with:<br>
  `git remote -v`<br><br>
-If this is not your first time using this local fork, you will want to issue this to ensure everything is up-to-date:<br>
- `git pull upstream`
 
 # <u>Creating a Branch</u>
 If you have not previously made any changes in your local WRF repository, by default you are on the “master” branch. If interested, you can verify this:<br>
@@ -25,10 +23,10 @@ This will list your working branches, with a " * " beside the branch you are cur
 ## Creating a Branch for Bug Fix Modifications
 Bug fix modifications must ultimately be merged into a “release-vX.0.X” branch. The development team will make the next release branch when it is determined we will need to have a bug fix release. So at the time that you are ready to make a bug fix modification, the bug fix release branch may not exist yet. You will need to determine whether there exists a current bug fix branch. For example, if the most recent official WRF release was V4.0.1, then the bug-fix branch you will need will be called "release-v4.0.2" or “release-v4.1” (dependent upon whether the next release is another bug-fix release, or a major release). 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
- `git branch -r`<br><br>
+ `git branch -a`<br><br>
 which will list all the available branches on the remote.<br>
  If you see the appropriate release branch, check it out:<br>
- `git branch checkout <most_recent_release_bug_fix_branch>`<br><br>
+ `git checkout <most_recent_release_bug_fix_branch>`<br><br>
 
 If you don't see one, then you'll create your new branch from "master", and later when you create a pull request, the development team will create the bug fix branch and make sure your modifications get targeted to it. If this is the case, and you aren't currently on the "master" branch, check it out now: `git checkout master`
 
