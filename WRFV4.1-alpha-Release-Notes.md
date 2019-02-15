@@ -65,6 +65,7 @@ Wang, Y., Z. Liu, S. Yang, J. Min, L. Chen, Y. Chen, and T. Zhang, 2018: Added v
 * Operational 2018 HWRF updates to the WRF model, including:
     (i) RRTMG cloud overlap options
     (ii) Ensemble perturbations to PBL scheme (GFSEDMF)
+* * Note: The active HWRF developers are using a fork in the NCAR organization (gitHub.com/NCAR/HWRFdev). Anyone interested in HWRF development should contact hwrf-help at ucar dot edu.
 
 ## WRF-Hydro
 * Updated WRF-Hydro code to v5.0.3 - associated WRF-Hydro release notes can be found here:https://github.com/NCAR/wrf_hydro_nwm_public/blob/bugfix-5.0.x/NEWS.md
