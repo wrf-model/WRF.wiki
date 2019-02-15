@@ -1,6 +1,6 @@
-WRF Model Version 4.1-alpha (testing mode): UPDATES
+WRF Model Version 4.1-alpha (pre-release): UPDATES
 
-The WRF Model has been updated to Version 4.1-alpha on February 15, 2019. This release is for testing purposes in preparation for the V4.1 release and should not be used for actual research/forecasting applications. We encourage users to participate in testing out various applications and to provide feedback here:
+The WRF Model has been updated to Version 4.1-alpha on February 15, 2019. This is a pre-release version for testing purposes in preparation for the final V4.1 release and should not be used for actual research/forecasting applications. We encourage users to participate in testing out various applications and to provide feedback here:
 https://github.com/wrf-model/WRF/issues/783
 
 The WRF Pre-Processing System (WPS) has been updated to Version 4.1-alpha.
