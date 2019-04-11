@@ -8,6 +8,7 @@
 * [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
 * [Making a Change in Multiple Commits](https://github.com/wrf-model/WRF/wiki/Making-a-change-in-multiple-commits)
 * [Making a Good Pull Request Message](https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message)
+* [Resolving a Merge Conflict](https://github.com/wrf-model/WRF/wiki/Resolving-a-merge-conflict)
 
 ### WRF Version Specific Documentation:
 * [WRF Code Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
