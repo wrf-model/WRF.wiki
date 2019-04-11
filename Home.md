@@ -12,3 +12,11 @@
 
 ### WRF Version Specific Documentation:
 * [WRF Code Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
+
+### Additional WRF Model Documentation and Helpful Tools
+* [WRF Users' Home Page](http://www2.mmm.ucar.edu/wrf/users/)
+* [WRF Online Tutorial](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/index.php)
+* [How to Compile WRF](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/compilation_tutorial.php)
+* [WRF/WPS Best Practices](http://www2.mmm.ucar.edu/wrf/users/best_practices.html)
+* [WRF Users' Guide](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_v4/contents.html)
+
