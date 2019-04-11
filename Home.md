@@ -7,6 +7,7 @@
 * [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Useful-Git-Commands)
 * [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
 * [Making a Change in Multiple Commits](https://github.com/wrf-model/WRF/wiki/Making-a-change-in-multiple-commits)
+* [Making a Good Pull Request Message](https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message)
 
 ### WRF Version Specific Documentation:
 * [WRF Code Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
