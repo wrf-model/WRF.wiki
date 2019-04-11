@@ -1,4 +1,4 @@
-Welcome to the WRF wiki! Here we will keep information relevant to the WRF repository, including:
+# Welcome to the WRF wiki! Here we will keep information relevant to the WRF repository, including:
 
 * [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
 
