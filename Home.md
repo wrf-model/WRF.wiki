@@ -12,6 +12,7 @@
 
 ### WRF Version Specific Documentation:
 * [WRF Code Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
+* [WRF Testing Information](https://github.com/wrf-model/WRF/wiki/WRF-Release-Testing-Information)
 
 ### Additional WRF Model Documentation and Helpful Tools
 * [WRF Users' Home Page](http://www2.mmm.ucar.edu/wrf/users/)
