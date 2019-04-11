@@ -19,4 +19,5 @@
 * [How to Compile WRF](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/compilation_tutorial.php)
 * [WRF/WPS Best Practices](http://www2.mmm.ucar.edu/wrf/users/best_practices.html)
 * [WRF Users' Guide](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_v4/contents.html)
+* [WRF Tutorial Lectures](http://www2.mmm.ucar.edu/wrf/users/supports/tutorial.html)
 
