@@ -1,25 +1,25 @@
-# Welcome to the WRF wiki! Here we will keep information relevant to the WRF repository, including:
+# Welcome to the WRF wiki! Here we will keep information relevant to the WRF model for Users and for contributing code developers.
 
-* [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
-* [WRF Branch Flow](https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow)
-
-### Other helpful Git material:
-
-* [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Useful-Git-Commands)
-* [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
-* [Making a Change in Multiple Commits](https://github.com/wrf-model/WRF/wiki/Making-a-change-in-multiple-commits)
-* [Making a Good Pull Request Message](https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message)
-* [Resolving a Merge Conflict](https://github.com/wrf-model/WRF/wiki/Resolving-a-merge-conflict)
-
-### WRF Version Specific Documentation:
+### WRF User Documentation
 * [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
 * [WRF Testing Information](https://github.com/wrf-model/WRF/wiki/WRF-Release-Testing-Information)
-
-### Additional WRF Model Documentation and Helpful Tools
 * [WRF Users' Home Page](http://www2.mmm.ucar.edu/wrf/users/)
 * [WRF Online Tutorial](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/index.php)
 * [How to Compile WRF](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/compilation_tutorial.php)
 * [WRF/WPS Best Practices](http://www2.mmm.ucar.edu/wrf/users/best_practices.html)
 * [WRF Users' Guide](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_v4/contents.html)
 * [WRF Tutorial Lectures](http://www2.mmm.ucar.edu/wrf/users/supports/tutorial.html)
+
+### Git Information for Code Contributors
+* [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
+* [WRF Branch Flow](https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow)
+
+### Additional Helpful Git Material
+* [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Useful-Git-Commands)
+* [Github terminology help-page](https://github.com/wrf-model/WRF/wiki/Github-terminology)
+* [Making a Change in Multiple Commits](https://github.com/wrf-model/WRF/wiki/Making-a-change-in-multiple-commits)
+* [Making a Good Pull Request Message](https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message)
+* [Resolving a Merge Conflict](https://github.com/wrf-model/WRF/wiki/Resolving-a-merge-conflict)
+
+
 
