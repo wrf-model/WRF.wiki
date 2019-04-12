@@ -66,7 +66,7 @@ d) save<br>
 
 8. Draft and save the release description at: <a href="https://github.com/wrf-model/WRF/releases" target="_blank">https://github.com/wrf-model/WRF/releases</a>.
 
-9. Change permissions back to 'protected' for the release, master, and develop branches.
+9. Change permissions back to 'protected' for the master and develop branches.
 * go to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF)<br>
 * click on settings -> branches -> 'edit' develop<br>
 * Click (to turn on) the following boxes:<br>
@@ -74,7 +74,7 @@ d) save<br>
 * * Include administrators
 * * Restrict who can push to matching branches<br>
 * save
-* repeat for other 2 branches
+* repeat for master branch
 
 ## After the release is complete, create a new release branch for the next possible release version.
 
