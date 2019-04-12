@@ -12,7 +12,7 @@
 * [Resolving a Merge Conflict](https://github.com/wrf-model/WRF/wiki/Resolving-a-merge-conflict)
 
 ### WRF Version Specific Documentation:
-* [WRF Code Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
+* [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
 * [WRF Testing Information](https://github.com/wrf-model/WRF/wiki/WRF-Release-Testing-Information)
 
 ### Additional WRF Model Documentation and Helpful Tools
