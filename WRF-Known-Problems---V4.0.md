@@ -33,3 +33,25 @@ There is a known error in the wrf.exe program, noticeable in the pressure field,
 ### Solution
 Download this [modified start_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/start_em.F_theta_m_pressure_fix.tar) file. Unpack it in the WRF/dyn_em/ directory and then recompile the code. Since there is no change to the registry, it is not necessary to clean or reconfigure. Simply recompile.
 
+
+# Problem with half versus full 1d coefficients for hybrid vertical coordinate
+(Posted April 17, 2019)
+
+### Problem
+Beginning with the original implementation of the hybrid vertical coordinate (v3.9), there are several locations in the small_step routine where the "mu" array with the "t_2" field was incorrectly assigned to full levels.
+The differences one may see are typical of a small perturbation in an initial condition. The differences do not look unphysical.
+
+### Solution
+In three statements where the half-level t_2 array is used, the half-level c1h and c2h 1d arrays replace the incorrect full-level 1d arrays c1f and c2f to correct the problem. See [this PR#620](https://github.com/wrf-model/WRF/pull/620) for more explanation, and specifics of the file modifications. You can also download the modified file here: [Modified module_small_step_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/module_small_step_em_fix_pr620.F.tar)<br>
+You will need to place the modified file in your dyn_em/ directory and then recompile the code. There is no need to issue a 'clean -a' or to reconfigure prior to recompiling.<br>
+This same functionality of modification for v4.0 would need to go into v3.9, v3.9.1, and
+v3.9.1.1. 
+
+# Problem with pressure field when 'use_theta_m' is turned on (set to 1, which is the default)
+
+### Problem
+Upon initialization of WRF, there is an initial error in pressure that is introduced - 3000 Pa. The imbalance quickly decays, but the perturbations are enough to change the larger scale solution, which leads to pressure differences around 3000 Pa.
+
+### Solution
+An if-test is introduced in the dyn_em/start_em.F file. The if-test is based on the namelist option use_theta_m, and tests whether or not to assign the factor qvf as either 1 or ( 1 + Rv/Rd Qv ). For more explicit details and specifics of the code modifications, see [this PR#621](https://github.com/wrf-model/WRF/pull/621). You can also download the modified file here: [Modified start_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/start_em_fix_pr621.F.tar)<br>
+You will need to place the modified file in your dyn_em/ directory and then recompile the code. There is no need to issue a 'clean -a' or to reconfigure prior to recompiling.<br>
