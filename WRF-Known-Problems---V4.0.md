@@ -42,7 +42,7 @@ Beginning with the original implementation of the hybrid vertical coordinate (v3
 The differences one may see are typical of a small perturbation in an initial condition. The differences do not look unphysical.
 
 ### Solution
-In three statements where the half-level t_2 array is used, the half-level c1h and c2h 1d arrays replace the incorrect full-level 1d arrays c1f and c2f to correct the problem. See [this PR#620](https://github.com/wrf-model/WRF/pull/620) for more explanation, and specifics of the file modifications. You can also download the modified file here: [Modified module_small_step_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/module_small_step_em_fix_pr620.F.tar)<br>
+In three statements where the half-level t_2 array is used, the half-level c1h and c2h 1d arrays replace the incorrect full-level 1d arrays c1f and c2f to correct the problem. See the [GitHub commit here](https://github.com/wrf-model/WRF/commit/50722a68ec989321d6aee1e419c0cb1678faa565) for more explanation, and specifics of the file modifications. You can also download the modified file here: [Modified module_small_step_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/module_small_step_em_fix_pr620.F.tar)<br>
 You will need to place the modified file in your dyn_em/ directory and then recompile the code. There is no need to issue a 'clean -a' or to reconfigure prior to recompiling.<br>
 This same functionality of modification for v4.0 would need to go into v3.9, v3.9.1, and
 v3.9.1.1. 
@@ -53,7 +53,7 @@ v3.9.1.1.
 Upon initialization of WRF, there is an initial error in pressure that is introduced - 3000 Pa. The imbalance quickly decays, but the perturbations are enough to change the larger scale solution, which leads to pressure differences around 3000 Pa.
 
 ### Solution
-An if-test is introduced in the dyn_em/start_em.F file. The if-test is based on the namelist option use_theta_m, and tests whether or not to assign the factor qvf as either 1 or ( 1 + Rv/Rd Qv ). For more explicit details and specifics of the code modifications, see [this PR#621](https://github.com/wrf-model/WRF/pull/621). You can also download the modified file here: [Modified start_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/start_em_fix_pr621.F.tar)<br>
+An if-test is introduced in the dyn_em/start_em.F file. The if-test is based on the namelist option use_theta_m, and tests whether or not to assign the factor qvf as either 1 or ( 1 + Rv/Rd Qv ). For more explicit details and specifics of the code modifications, see the [GitHub commit here](https://github.com/wrf-model/WRF/commit/4ce90fc5589dc8832644677de9e25ac82a93e2b2). You can also download the modified file here: [Modified start_em.F](http://www2.mmm.ucar.edu/wrf/src/fix/start_em_fix_pr621.F.tar)<br>
 You will need to place the modified file in your dyn_em/ directory and then recompile the code. There is no need to issue a 'clean -a' or to reconfigure prior to recompiling.<br>
 
 # Bug in RRTMG with o3input=2 option
@@ -62,7 +62,7 @@ You will need to place the modified file in your dyn_em/ directory and then reco
 When RRTMG is turned on with CAM ozone as input (o3input=2), the variable ozmixm has 13 elements in time dimension, and monthly ozone data is stored in the 2nd to 13th elements, corresponding to 1-12 month. In the subroutine "ozn_time_int", however, the time dimension for "ozmixm" is not specified accordingly. This causes the interpolation to be off by 1 month, giving an incorrect zero-value.
 
 ### Solution
-The above problem is corrected in the phys/module_radiation_driver.F file. See [this PR#776](https://github.com/wrf-model/WRF/pull/776) for additional details and specific code modifications. You can also download the corrected file here:[Modified module_radiation_driver.F](http://www2.mmm.ucar.edu/wrf/src/fix/module_radiation_driver_fix_pr776.F.tar)<br>
+The above problem is corrected in the phys/module_radiation_driver.F file. See the [GitHub commit here](https://github.com/wrf-model/WRF/commit/214e3606bacf61e59245e469c9e83efcfff3ef11) for additional details and specific code modifications. You can also download the corrected file here:[Modified module_radiation_driver.F](http://www2.mmm.ucar.edu/wrf/src/fix/module_radiation_driver_fix_pr776.F.tar)<br>
 You will need to place the modified file in your phys/ directory and then recompile the code. There is no need to issue a 'clean -a' or to reconfigure prior to recompiling.<br>
 
 # mismatch_landmask_ivgtyp Error
