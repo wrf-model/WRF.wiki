@@ -1,7 +1,7 @@
 # Welcome to the WRF wiki for model users, and for contributing code developers.
 
 ### WRF User Documentation
-* [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems)
+* [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems-&-Solutions)
 * [WRF Testing Information](https://github.com/wrf-model/WRF/wiki/WRF-Release-Testing-Information)
 * [WRF Users' Home Page](http://www2.mmm.ucar.edu/wrf/users/)
 * [WRF Online Tutorial](http://www2.mmm.ucar.edu/wrf/OnLineTutorial/index.php)
