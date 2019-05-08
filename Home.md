@@ -9,6 +9,7 @@
 * [WRF/WPS Best Practices](http://www2.mmm.ucar.edu/wrf/users/best_practices.html)
 * [WRF Users' Guide](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_v4/contents.html)
 * [WRF Tutorial Lectures](http://www2.mmm.ucar.edu/wrf/users/supports/tutorial.html)
+* [WRF Technical Note](http://www2.mmm.ucar.edu/wrf/users/docs/technote/contents.html)
 
 ### Git Information for Code Contributors
 * [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
