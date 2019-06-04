@@ -8,4 +8,4 @@ For a bug fix release, the branch should be created from the last official tagge
 
 Once the release branch is finalized, the release branch is merged onto master, tagged as a release, and then merged onto development so that those doing developmental work can incorporate the corrected code in their changes.
 
-![](http://www2.mmm.ucar.edu/wrf/users/github_files/branch_flow_new.png)
+![](http://www2.mmm.ucar.edu/wrf/users/github_files/new_branch_flow.png)
