@@ -7,13 +7,13 @@ The first line should be a single-line "purpose" for this change
 
 TYPE: choose one of [bug fix, enhancement, new feature, feature removed, no impact, text only]
 
-KEYWORDS: 5 to 10 words related to commit, separated by commas
+KEYWORDS: approximately 3 to 6 words (more is always better) related to commit, separated by commas
 
 SOURCE: Either "developer's name ( and affiliation)" .XOR. "internal" for a WRF Dev committee member
 
 DESCRIPTION OF CHANGES: One or more paragraphs describing problem, solution, and required changes.
 
-ISSUE: If this modification addresses an "issue" then it should be referenced here. This will let GitHub know that it can mark the issue as complete. (e.g., "This issue was referenced in  wrf-model/WRF#631," where 631 is the issue number).
+ISSUE: If this modification addresses an "issue" then it should be referenced here. This will let GitHub know that it can mark the issue as complete. (e.g., "This issue fixes #123," where 123 is the issue number).
 
 LIST OF MODIFIED FILES: list of changed files (use `git diff --name-status master` to get formatted list)
 
@@ -50,7 +50,7 @@ The "type" of pull request you are opening is a descriptor of the general impact
 
 - **bug fix**
 
-Fixing a demonstrably incorrect portion of code
+Fixing a demonstrably incorrect portion of code (this is the only type that should be committed to the bug fix release branches, e.g., release-v4.1.1)
 
 - **enhancement**
 
@@ -71,3 +71,24 @@ For display changes such as changing the "version_decl", changing variable names
 - **text only**
 
 For README and comments, changing quoted Registry elements, white space alignment, or other changes which have no impact on program output or log files.  Ultimately, any change which does not impact the compiled code in any way should fall under this category.
+
+# KEYWORDS:
+See description in the template at the top of this page.
+
+# SOURCE:
+See description in the template at the top of this page.
+
+# DESCRIPTION OF CHANGES:
+One or more paragraphs that clearly state the problem and effects it invoked, the solution, and the required changes, or if this is an enhancement or new code, describe the purpose and why it's necessary. It may be useful to include plots.
+
+# ISSUE:
+See description in the template at the top of this page.
+
+# LIST OF MODIFIED FILES:
+See description in the template at the top of this page.
+
+# TESTS CONDUCTED:
+See description in the template at the top of this page.
+
+# RELEASE NOTE:
+See description in the template at the top of this page.
