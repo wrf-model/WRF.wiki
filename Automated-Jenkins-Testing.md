@@ -59,6 +59,15 @@ The complete set of namelists options are available via wget or curl: [tar file 
 
 ### SUCCESS vs FAIL
 
+A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on the stage of the automated testing.
+
+1. Build
+   * SUCCESS = both wrf.exe and the associated pre-processor exist and have executable privilege
+
+2. Individual Simulation Run
+   * SUCCESS = 
+      a. Pre-processor output has SUCCESS message
+
 
 
 
