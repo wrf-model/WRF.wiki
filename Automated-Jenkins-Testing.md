@@ -145,5 +145,65 @@ All have status = 0, so NONE have a nonzero status:
 grep -a " = STATUS" * | grep -v "0 = STATUS" | wc -l
        1
 ```
-### YIKES FIX THAT!
+### YIKES FIX THAT NESTS!
 
+### Structure of Each Output File
+
+1. The top part of each output file contains the print out related to creating the Docker container. This
+starts with:
+```
+Sending build context to Docker daemon  289.3kB^M^M
+Step 1/6 : FROM davegill/wrf-coop:fifthtry
+fifthtry: Pulling from davegill/wrf-coop
+```
+and ends with:
+```
+Step 6/6 : CMD ["/bin/tcsh"]
+ ---> Running in e911e10a911a
+Removing intermediate container e911e10a911a
+ ---> b1233e0731e8
+Successfully built b1233e0731e8
+```
+2. The second part of each file is the output of the real / ideal program and the WRF model, for each of the namelist choices, for each of the parallel build types. The parallel build sections begin with:
+```
+==============================================================
+==============================================================
+                         SERIAL START
+==============================================================
+```
+or
+```
+==============================================================
+==============================================================
+                         OPENMP START
+==============================================================
+```
+or
+```
+==============================================================
+==============================================================
+                         MPI START
+==============================================================
+```
+Within each of these larger sections, the namelists are looped over (32 is the serial build for GNU):
+```
+grep "32" output_1 | grep "NML = "
+RUN WRF test_001s for em_real 32 em_real, NML = 03FD
+RUN WRF test_001s for em_real 32 em_real, NML = 10
+RUN WRF test_001s for em_real 32 em_real, NML = 11
+RUN WRF test_001s for em_real 32 em_real, NML = 20NE
+```
+
+3. The third and final section is provided only for tests that support multiple parallel build types (for example, serial and mpi). The third section details the comparisons between the different parallel build, and those comparisons should always be bit-wise identical.
+```
+tail output_1
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_03FD vs SUCCESS_RUN_WRF_d01_em_real_33_em_real_03FD status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_03FD vs SUCCESS_RUN_WRF_d01_em_real_34_em_real_03FD status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_10 vs SUCCESS_RUN_WRF_d01_em_real_33_em_real_10 status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_10 vs SUCCESS_RUN_WRF_d01_em_real_34_em_real_10 status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_11 vs SUCCESS_RUN_WRF_d01_em_real_33_em_real_11 status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_11 vs SUCCESS_RUN_WRF_d01_em_real_34_em_real_11 status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_20NE vs SUCCESS_RUN_WRF_d01_em_real_33_em_real_20NE status = 0
+SUCCESS_RUN_WRF_d01_em_real_32_em_real_20NE vs SUCCESS_RUN_WRF_d01_em_real_34_em_real_20NE status = 0
+Fri Dec 13 01:57:35 UTC 2019
+```
