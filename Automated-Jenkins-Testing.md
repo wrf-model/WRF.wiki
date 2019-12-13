@@ -1,12 +1,16 @@
-### Overview
+## Overview
 
 The WRF repository is linked to a [Jenkins](https://jenkins.io/) server that runs on [AWS](https://aws.amazon.com/). Whenever a pull request (PR) is made or when a commit to an existing PR is made, a suite of tests are conducted. Those tests take less than an hour to complete. The purpose of this page is to fully describe the tests that are conducted and to assist the user in interpreting the test results.
 
 The Jenkins server was developed and is maintained by [ScalaComputing](https://corp.scalacomputing.com/).
 
-### Description of Tests
+## Description of Tests
+
+### What is NOT Tested
 
 The automated tests are referred to as _regression_ tests. A successful completion of the testing indicates that the source code modification has no side effects that break other WRF options. The testing _does not_ specifically verify the proposed modification. The developer is responsible for demonstrating that the new code performs as expected.
+
+### What is Tested
 
 The following table lists the broad test areas (currently 10), and the associated 24 parallel build types across those 10 broad test areas.
 
@@ -30,7 +34,11 @@ Type refers to the requested parallel option:
 
 The regression tests are short. For each of the 24 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
 
+### How is the WRF Model Test Implemented
+
 The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 24 builds).
+
+### Specifics of Each Test
 
 The simulation choices for each of the 24 builds are controlled by a script that assigns namelists. 
 
@@ -48,6 +56,8 @@ The simulation choices for each of the 24 builds are controlled by a script that
 | em_hill2d_x    | 01 |
 
 The complete set of namelists options are available via wget or curl: [tar file of WRF namelists used in the regression tests](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
+
+### SUCCESS vs FAIL
 
 
 
