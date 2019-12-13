@@ -80,8 +80,10 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
 
 ### Notification of Test Results
 
-After approximately an hour from the time of the PR or commit, an email arrives.
+After approximately an hour from the time of the PR or commit, an email arrives. The user is _jenkins_, and due to the contents, many email servers identify the message as SPAM.
 
 ![Jenkins email notification](https://www2.mmm.ucar.edu/wrf/dave/email.png)
+
+
 
 
