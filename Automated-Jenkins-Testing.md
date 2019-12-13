@@ -65,6 +65,7 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
    * Both wrf.exe and the associated pre-processor exist and have executable privilege
 
 2. Individual Simulation Run SUCCESS
+
    a. Pre-processor print output has SUCCESS message
    b. Pre-processor netCDF output exists
    c. WRF model print output has SUCCESS message
@@ -73,6 +74,7 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
    f. No occurrence of "NaN" in any WRF model netCDF output file
 
 3. Parallel Comparison SUCCESS (assuming same namelist configuration)
+
    a. If Serial and OpenMP types exist, compare bit-wise identical results
    b. If Serial and MPI types exist, compare bit-wise identical results
 
