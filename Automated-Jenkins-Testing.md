@@ -47,7 +47,7 @@ The simulation choices for each of the 24 builds are controlled by a script that
 | em_fire        | 01 | 
 | em_hill2d_x    | 01 |
 
-The complete set of namelists options are available via wget or curl: [tar file of WRF namelists](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
+The complete set of namelists options are available via wget or curl: [tar file of WRF namelists used in the regression tests](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
 
 
 
