@@ -65,8 +65,7 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
    * Both wrf.exe and the associated pre-processor exist and have executable privilege
 
 2. Individual Simulation Run SUCCESS
-
-   a. Pre-processor print output has SUCCESS message
+   1. Pre-processor print output has SUCCESS message
    b. Pre-processor netCDF output exists
    c. WRF model print output has SUCCESS message
    d. WRF model netCDF output exists for each domain
