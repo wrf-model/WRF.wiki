@@ -8,7 +8,7 @@ The Jenkins server was developed and is maintained by [ScalaComputing](https://c
 
 The automated tests are referred to as _regression_ tests. A successful completion of the testing indicates that the source code modification has no side effects that break other WRF options. The testing _does not_ specifically verify the proposed modification. The developer is responsible for demonstrating that the new code performs as expected.
 
-The following are the 
+The following table lists the broad test areas (currently 10), and the associated 24 parallel build types across those 10 broad test areas.
 
 | Test Number  | Mnemonic      |  Type  |
 | :----------: |:------------- | :-----:|
@@ -27,6 +27,10 @@ Type refers to the requested parallel option:
 * S = Serial
 * O = OpenMP
 * M = MPI
+
+The regression tests are short. For each of the 24 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
+
+The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected).
 
 
 
