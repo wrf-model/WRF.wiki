@@ -13,7 +13,7 @@ The following are the
 | Test Number  | Mnemonic      |  Type  |
 | :----------: |:------------- | :-----:|
 |       1      | em_real       | S O M  |
-|       2      | nmm_real      | S - M  |
+|       2      | nmm_real      | S -- M  |
 |       3      | chem          | S - M  |
 |       4      | QSS           | S O M  |
 |       5      | b_wave        | S O M  |
