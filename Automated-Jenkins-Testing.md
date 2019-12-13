@@ -61,12 +61,20 @@ The complete set of namelists options are available via wget or curl: [tar file 
 
 A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on the stage of the automated testing.
 
-1. Build
-   * SUCCESS = both wrf.exe and the associated pre-processor exist and have executable privilege
+1. Build SUCCESS
+   * Both wrf.exe and the associated pre-processor exist and have executable privilege
 
-2. Individual Simulation Run
-   * SUCCESS = 
-      a. Pre-processor output has SUCCESS message
+2. Individual Simulation Run SUCCESS
+   a. Pre-processor print output has SUCCESS message
+   b. Pre-processor netCDF output exists
+   c. WRF model print output has SUCCESS message
+   d. WRF model netCDF output exists for each domain
+   e. Two time periods exist in each WRF model netCDF output file
+   f. No occurrence of "NaN" in any WRF model netCDF output file
+
+3. Parallel Comparison SUCCESS (assuming same namelist configuration)
+   a. If Serial and OpenMP types exist, compare bit-wise identical results
+   b. If Serial and MPI types exist, compare bit-wise identical results
 
 
 
