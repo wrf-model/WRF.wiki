@@ -88,4 +88,4 @@ The content of the email message lists sufficient information to determine to wh
 
 ![Jenkins email information](https://www2.mmm.ucar.edu/wrf/dave/email_info.png)
 
-
+The email contains an attachment: __wrf_output.zip__.
