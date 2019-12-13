@@ -66,16 +66,15 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
 
 2. Individual Simulation Run SUCCESS
    1. Pre-processor print output has SUCCESS message
-   b. Pre-processor netCDF output exists
-   c. WRF model print output has SUCCESS message
-   d. WRF model netCDF output exists for each domain
-   e. Two time periods exist in each WRF model netCDF output file
-   f. No occurrence of "NaN" in any WRF model netCDF output file
+   2. Pre-processor netCDF output exists
+   3. WRF model print output has SUCCESS message
+   4. WRF model netCDF output exists for each domain
+   5. Two time periods exist in each WRF model netCDF output file
+   6. No occurrence of "NaN" in any WRF model netCDF output file
 
 3. Parallel Comparison SUCCESS (assuming same namelist configuration)
-
-   a. If Serial and OpenMP types exist, compare bit-wise identical results
-   b. If Serial and MPI types exist, compare bit-wise identical results
+   1. If Serial and OpenMP types exist, compare bit-wise identical results
+   2. If Serial and MPI types exist, compare bit-wise identical results
 
 
 
