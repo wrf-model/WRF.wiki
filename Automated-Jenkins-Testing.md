@@ -76,7 +76,12 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
    1. If Serial and OpenMP types exist, compare bit-wise identical results
    2. If Serial and MPI types exist, compare bit-wise identical results
 
+## Interpretation of Test Results
 
+### Notification of Test Results
 
+After approximately an hour from the time of the PR or commit, an email arrives.
+
+![Jenkins email notification](https://www2.mmm.ucar.edu/wrf/dave/email.png)
 
 
