@@ -80,10 +80,12 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
 
 ### Notification of Test Results
 
-After approximately an hour from the time of the PR or commit, an email arrives. The user is _jenkins_, and due to the contents, many email servers identify the message as SPAM.
+After approximately an hour from the time of the PR or commit, an email arrives. The email is sent from user _jenkins_, and due to the contents, many email servers identify the message as SPAM.
 
 ![Jenkins email notification](https://www2.mmm.ucar.edu/wrf/dave/email.png)
 
+The content of the email message lists sufficient information to determine to which PR and commit the test refers, and the email also provides the github ID of the person proposing the change (usually the email recipent).
 
+![Jenkins email information](https://www2.mmm.ucar.edu/wrf/dave/email_info.png)
 
 
