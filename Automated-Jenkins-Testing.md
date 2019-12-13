@@ -89,3 +89,30 @@ The content of the email message lists sufficient information to determine to wh
 ![Jenkins email information](https://www2.mmm.ucar.edu/wrf/dave/email_info.png)
 
 The email contains an attachment: __wrf_output.zip__.
+
+### Information in Attachment
+
+1. Download the file __wrf_output.zip__.
+2. Inflate (decompress) this zip'ed file
+```
+unzip wrf_output.zip
+```
+3. A new directory is created, get into that directory
+```
+cd output_testcase
+```
+4. There are 10 files. Each file is associated with the 10 broad area tests that are conducted. For example, test 1 refers to em_real, test 2 refers to nmm_real, etc.
+```
+ls -ls
+total 3896
+472 -rw-r--r--@ 1 gill  1500  239033 Dec 12 18:57 output_1
+408 -rw-r--r--@ 1 gill  1500  206813 Dec 12 18:47 output_10
+624 -rw-r--r--@ 1 gill  1500  316727 Dec 12 18:48 output_2
+184 -rw-r--r--@ 1 gill  1500   91521 Dec 12 19:09 output_3
+624 -rw-r--r--@ 1 gill  1500  319111 Dec 12 18:54 output_4
+480 -rw-r--r--@ 1 gill  1500  244403 Dec 12 18:53 output_5
+264 -rw-r--r--@ 1 gill  1500  134162 Dec 12 18:54 output_6
+464 -rw-r--r--@ 1 gill  1500  235128 Dec 12 18:53 output_7
+128 -rw-r--r--@ 1 gill  1500   62690 Dec 12 18:49 output_8
+248 -rw-r--r--@ 1 gill  1500  126681 Dec 12 18:55 output_9
+```
