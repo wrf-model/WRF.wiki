@@ -40,7 +40,7 @@ The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/n
 
 ### Specifics of Each Test
 
-The simulation choices for each of the 24 builds are controlled by a script that assigns namelists. 
+The simulation choices for each of the 24 builds are controlled by a [script](https://github.com/davegill/wrf-coop/blob/master/build.csh) that assigns namelists. 
 
 | Test Name      | Namelists Tested |
 | :------------- | :---------------- |
