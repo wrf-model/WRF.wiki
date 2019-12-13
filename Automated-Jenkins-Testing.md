@@ -10,18 +10,18 @@ The automated tests are referred to as _regression_ tests. A successful completi
 
 The following table lists the broad test areas (currently 10), and the associated 24 parallel build types across those 10 broad test areas.
 
-| Test Number  | Mnemonic      |  Type  |
-| :----------: |:------------- | :-----:|
-|       1      | em_real       | S O M  |
-|       2      | nmm_real      | S - M  |
-|       3      | chem          | S - M  |
-|       4      | QSS           | S O M  |
-|       5      | b_wave        | S O M  |
-|       6      | em_real *8    | S O M  |
-|       7      | QSS *8        | S O M  |
-|       8      | moving nest   | - - M  |
-|       9      | fire          | S O M  |
-|      10      | hill2d_x      | S - -  |
+| Test Number  | Mnemonic      | Description           |  Type  |
+| :----------: |:------------- | :-------------        | :-----:|
+|       1      | em_real       | ARW real data         | S O M  |
+|       2      | nmm_real      | NMM real data         | S - M  |
+|       3      | em_chem       | Chemistry real        | S - M  |
+|       4      | em_quarter_ss | Ideal Supercell       | S O M  |
+|       5      | em_b_wave     | Ideal Baroclinic Wave | S O M  |
+|       6      | em_real8      | ARW real 8-byte float | S O M  |
+|       7      | em_quarter_ss8| Supercell 8-byte float| S O M  |
+|       8      | em_move       | Moving Nest           | - - M  |
+|       9      | em_fire       | Ideal Ground Fire     | S O M  |
+|      10      | em_hill2d_x   | Ideal 2d Hill         | S - -  |
 
 Type refers to the requested parallel option:
 * S = Serial
@@ -31,6 +31,8 @@ Type refers to the requested parallel option:
 The regression tests are short. For each of the 24 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
 
 The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 24 builds).
+
+
 
 
 
