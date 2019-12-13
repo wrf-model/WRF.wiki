@@ -117,21 +117,33 @@ total 3896
 248 -rw-r--r--@ 1 gill  1500  126681 Dec 12 18:55 output_9
 ```
 
-Within each file are a number of sections. They can be searched and aggregated information can be displayed.
+Within each file are a number of sections. They can be searched and aggregated information can be displayed. The `-a` option to `grep` indicates that the file should be treated as an ASCII text file, regardless of the presence of binary characters being detected.
 
 1. There should be 24 total builds that are attempted:
 ```
-grep " START" * | grep -v "CLEAN START" | wc -l
+grep -a " START" * | grep -v "CLEAN START" | wc -l
       24
 ```
 
 2. There are 43 bit-for-bit comparisons:
 ```
-grep "status = " * | wc -l
+grep -a "status = " * | wc -l
       43
 ```
 All should have status = 0 (success), so NONE should have any other status:
 ```
-grep "status = " * | grep -v "status = 0" | wc -l
+grep -a "status = " * | grep -v "status = 0" | wc -l
        0
 ```
+3. There are 71 total simulations:
+```
+grep -a " = STATUS" * | wc -l
+      71
+```
+All have status = 0, so NONE have a nonzero status:
+```
+grep -a " = STATUS" * | grep -v "0 = STATUS" | wc -l
+       1
+```
+### YIKES FIX THAT!
+
