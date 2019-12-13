@@ -30,8 +30,7 @@ Type refers to the requested parallel option:
 
 The regression tests are short. For each of the 24 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
 
-The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected).
-
+The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 24 builds).
 
 
 
