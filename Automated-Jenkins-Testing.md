@@ -13,7 +13,7 @@ The following are the
 | Test Number  | Mnemonic      |  Type  |
 | :----------: |:------------- | :-----:|
 |       1      | em_real       | S O M  |
-|       2      | nmm_real      | S -- M  |
+|       2      | nmm_real      | S - M  |
 |       3      | chem          | S - M  |
 |       4      | QSS           | S O M  |
 |       5      | b_wave        | S O M  |
@@ -22,6 +22,12 @@ The following are the
 |       8      | moving nest   | - - M  |
 |       9      | fire          | S O M  |
 |      10      | hill2d_x      | S - -  |
+
+Type refers to the requested parallel option:
+* S = Serial
+* O = OpenMP
+* M = MPI
+
 
 
 
