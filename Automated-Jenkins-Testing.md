@@ -6,4 +6,23 @@ The Jenkins server was developed and is maintained by [ScalaComputing](https://c
 
 ### Description of Tests
 
-The automated tests are referred to as _regression_ tests. A successful completion of the testing indicates that the source code modification has no side effects that break other WRF options. The testing _does not_ specifically verify the proposed modification.
+The automated tests are referred to as _regression_ tests. A successful completion of the testing indicates that the source code modification has no side effects that break other WRF options. The testing _does not_ specifically verify the proposed modification. The developer is responsible for demonstrating that the new code performs as expected.
+
+The following are the 
+
+| Test Number  | Mnemonic      |  Type  |
+| :----------: |:------------- | :-----:|
+|       1      | em_real       | S O M  |
+|       2      | nmm_real      | S - M  |
+|       3      | chem          | S - M  |
+|       4      | QSS           | S O M  |
+|       5      | b_wave        | S O M  |
+|       6      | em_real *8    | S O M  |
+|       7      | QSS *8        | S O M  |
+|       8      | moving nest   | - - M  |
+|       9      | fire          | S O M  |
+|      10      | hill2d_x      | S - -  |
+
+
+
+
