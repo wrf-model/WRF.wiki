@@ -32,7 +32,21 @@ The regression tests are short. For each of the 24 builds (for example em_real u
 
 The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 24 builds).
 
-The simulation choices for each of the 24 builds are controlled by a script that assigns namelists. The complete set of namelists options are available via wget or curl: [tar file of WRF namelists](https://www2.mmm.ucar.edu/wrf/gill/nml.tar).
+The simulation choices for each of the 24 builds are controlled by a script that assigns namelists. 
+| Test Name      | Namelists Tested |
+| :------------- | :----------------|
+| em_real        | 03FD 10 11 20NE | 
+| nmm_nest       | 01 03 04a 06 | 
+| em_chem        | 1 2 5 | 
+| em_quarter_ss  | 02NE 03 03NE 04 | 
+| em_b_wave      | 1NE 2 2NE 3 | 
+| em_real8       | 14 17AD | 
+| em_quarter_ss8 | 06 08 09 | 
+| em_move        | 01 02 | 
+| em_fire        | 01 | 
+| em_hill2d_x    | 01 |
+
+The complete set of namelists options are available via wget or curl: [tar file of WRF namelists](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
 
 
 
