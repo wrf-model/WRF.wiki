@@ -121,7 +121,7 @@ Within each file are a number of sections. They can be searched and aggregated i
 
 1. There should be 24 total builds that are attempted:
 ```
-grep -a " START" * | grep -v "CLEAN START" | wc -l
+grep -a " START" * | grep -av "CLEAN START" | wc -l
       24
 ```
 
@@ -132,7 +132,7 @@ grep -a "status = " * | wc -l
 ```
 All should have status = 0 (success), so NONE should have any other status:
 ```
-grep -a "status = " * | grep -v "status = 0" | wc -l
+grep -a "status = " * | grep -av "status = 0" | wc -l
        0
 ```
 3. There are 71 total simulations:
@@ -142,7 +142,7 @@ grep -a " = STATUS" * | wc -l
 ```
 All have status = 0, so NONE have a nonzero status:
 ```
-grep -a " = STATUS" * | grep -v "0 = STATUS" | wc -l
+grep -a " = STATUS" * | grep -av "0 = STATUS" | wc -l
        1
 ```
 ### YIKES FIX THAT MOVING NEST NML=02 PROBLEM!
