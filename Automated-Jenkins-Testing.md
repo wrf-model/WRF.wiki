@@ -31,6 +31,7 @@ Type refers to the requested parallel option:
 * S = Serial
 * O = OpenMP
 * M = MPI  
+
 Therefore "S O M" refers to a test that is built for Serial, OpenMP, and MPI. The "S - -" entry refers to a test that is only built for Serial processing.
 
 The regression tests are short. For each of the 24 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
