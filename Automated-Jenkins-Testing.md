@@ -209,3 +209,79 @@ SUCCESS_RUN_WRF_d01_em_real_32_em_real_20NE vs SUCCESS_RUN_WRF_d01_em_real_33_em
 SUCCESS_RUN_WRF_d01_em_real_32_em_real_20NE vs SUCCESS_RUN_WRF_d01_em_real_34_em_real_20NE status = 0
 Fri Dec 13 01:57:35 UTC 2019
 ```
+
+### Manually running a Docker Test on the MMM Classroom (for MMM Staff Only).
+
+Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable already completing a test run.
+
+1. Log into the classroom as "150".
+2. Get to the right location
+```
+cd /classroom/dave/wrf-coop
+```
+3. We use the SHARED directory as an anchor for the shared volume between Docker and Linux.
+```
+set SHARED = `pwd`
+```
+4. Building the Docker image takes about 3 minutes, regardless of the type of WRF run.
+```
+docker build -t wrf_regtest .
+```
+
+5. Making an instance (a Docker container) of the image takes less than 30 s. Notice that you are now IN the container (for example, your prompt has changed).
+```
+docker run -it --name test_001m -v $SHARED/OUTPUT:/wrf/wrfoutput wrf_regtest /bin/tcsh
+```
+
+The next steps build and run the WRF executable by putting data in the right places. Once the pump is primed, you'll be able to do 1-line MPI commands with WRF. Building the WRF code (step 6) takes about 3 minutes (Chemistry is about 15 minutes). Running the WRF code is quite variable, from 30 s (most cases) to 15 minutes (for Chemistry).
+
+6. Build the WRF executables
+```
+./script.csh BUILD CLEAN 34 1 em_real -d J=-j@8
+```
+7. Select the specific test to re-run
+```
+set t = 03FD
+```
+8. Run the pre-processor and the WRF model with the script to get the correct data in the right place.
+```
+./script.csh RUN em_real 34 em_real $t NP=8
+```
+9. Start the manual testing by going to the WRF run-time directory.
+```
+cd WRF/test/em_real
+```
+
+10. Now you can test with WRF repeatedly.
+```
+mpirun -np 8 -oversubscribe wrf.exe
+```
+
+11. If you exit the container, you can always get back "in" and keep working.
+```
+docker start -ai test_001m
+cd WRF/test/em_real
+mpirun -np 8 -oversubscribe wrf.exe
+```
+
+12. If you need to transfer a file to-from the container, use /wrf/wrfoutput inside the container and use /classroom/dave/wrf-coop/OUTPUT outside of the container.
+
+13. You can always remove the (docker rm) containers and (docker rmi) images. There are no side effects. Get the container name and remove it.
+```
+docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                     PORTS               NAMES
+428227e682bd        wrf_regtest         "/bin/tcsh"         17 minutes ago      Exited (0) 5 seconds ago                       test_001m
+```
+```
+docker rm test_001m
+```
+14. Get the names of the images, and remove them.
+```
+docker images
+REPOSITORY                    TAG                 IMAGE ID            CREATED             SIZE
+wrf_regtest                   latest              c182ba751eb0        23 minutes ago      4.72 GB
+docker.io/davegill/wrf-coop   fifthtry            efc665da99ef        7 months ago        4.28 GB
+```
+```
+docker rmi c182ba751eb0 efc665da99ef
+```
