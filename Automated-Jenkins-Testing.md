@@ -154,7 +154,7 @@ grep -a " = STATUS" * | grep -av "0 = STATUS" | wc -l
 1. The top part of each output file contains the print out related to creating the Docker container. This
 starts with:
 ```
-Sending build context to Docker daemon  289.3kB^M^M
+Sending build context to Docker daemon  289.3kB
 Step 1/6 : FROM davegill/wrf-coop:fifthtry
 fifthtry: Pulling from davegill/wrf-coop
 ```
@@ -228,12 +228,12 @@ set SHARED = `pwd`
 docker build -t wrf_regtest .
 ```
 
-5. Making an instance (a Docker container) of the image takes less than 30 s. Notice that you are now IN the container (for example, your prompt has changed).
+5. Making an instance (a Docker container) of the image takes less than 30 s. Notice that you are now IN the container (for example, your prompt has changed). This command depends on which build of the WRF model is to be tested, as the name of the container is explicitly used in most of the following commands. This name is available from the specific test to be re-run.
 ```
 docker run -it --name test_001m -v $SHARED/OUTPUT:/wrf/wrfoutput wrf_regtest /bin/tcsh
 ```
 
-The next steps build and run the WRF executable by putting data in the right places. Once the pump is primed, you'll be able to do 1-line MPI commands with WRF. Building the WRF code (step 6) takes about 3 minutes (Chemistry is about 15 minutes). Running the WRF code is quite variable, from 30 s (most cases) to 15 minutes (for Chemistry).
+The next steps build and run the WRF executable by putting data in the right places. Once the pump is primed, you'll be able to do 1-line MPI commands with WRF. Building the WRF code (step 6) takes about 3 minutes (Chemistry is about 15 minutes). Running the WRF code is quite variable, from 30 s (most cases) to 15 minutes (for Chemistry). As with the name of the test, the arguments for the build and run are available from the files test_0[01][0-9][som].csh. This example is from test_001m.csh.
 
 6. Build the WRF executables
 ```
@@ -252,21 +252,32 @@ set t = 03FD
 cd WRF/test/em_real
 ```
 
-10. Now you can test with WRF repeatedly.
+10. Now you can test with WRF repeatedly. 
 ```
 mpirun -np 8 -oversubscribe wrf.exe
 ```
 
-11. If you exit the container, you can always get back "in" and keep working.
+11. If the job is Serial:
+```
+./wrf.exe
+```
+
+12. If the job is OpenMP
+```
+setenv OMP_NUM_THREADS 4
+./wrf.exe
+```
+
+13. If you exit the container, you can always get back "in" and keep working.
 ```
 docker start -ai test_001m
 cd WRF/test/em_real
 mpirun -np 8 -oversubscribe wrf.exe
 ```
 
-12. If you need to transfer a file to-from the container, use /wrf/wrfoutput inside the container and use /classroom/dave/wrf-coop/OUTPUT outside of the container.
+14. If you need to transfer a file to-from the container, use /wrf/wrfoutput inside the container and use /classroom/dave/wrf-coop/OUTPUT outside of the container.
 
-13. You can always remove the (docker rm) containers and (docker rmi) images. There are no side effects. Get the container name and remove it.
+15. You can always remove the (docker rm) containers and (docker rmi) images. There are no side effects. First exit the container, then from the Linux OS, get the container name and remove it.
 ```
 docker ps -a
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                     PORTS               NAMES
@@ -275,7 +286,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 ```
 docker rm test_001m
 ```
-14. Get the names of the images, and remove them.
+16. Get the names of the images, and remove them.
 ```
 docker images
 REPOSITORY                    TAG                 IMAGE ID            CREATED             SIZE
