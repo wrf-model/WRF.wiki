@@ -210,9 +210,9 @@ SUCCESS_RUN_WRF_d01_em_real_32_em_real_20NE vs SUCCESS_RUN_WRF_d01_em_real_34_em
 Fri Dec 13 01:57:35 UTC 2019
 ```
 
-### Manually running a Docker Test on the MMM Classroom (for MMM Staff Only).
+## Manually running a Docker Test on the MMM Classroom (for MMM Staff Only).
 
-Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable already completing a test run.
+Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run (typically re-running a test case that has failed).
 
 1. Log into the classroom as "150".
 2. Get to the right location
@@ -223,7 +223,7 @@ cd /classroom/dave/wrf-coop
 ```
 set SHARED = `pwd`
 ```
-4. Building the Docker image takes about 3 minutes, regardless of the type of WRF run.
+4. Building the Docker image takes about 3 minutes, regardless of the type of WRF run. The file Dockerfile needs to point to the requested fork and branch.
 ```
 docker build -t wrf_regtest .
 ```
