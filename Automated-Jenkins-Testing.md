@@ -59,6 +59,13 @@ The simulation choices for each of the 24 builds are controlled by a [script](ht
 
 The complete set of namelists options are available via wget or curl: [tar file of WRF namelists used in the regression tests](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
 
+### GitHub Visual Cues to Testing Status
+
+Once a PR is proposed and for each subsequent commit to that PR, automated testing is performed via the Jenkins server (for security purposes, this server is not generally accessible).
+
+When the automated tests are all complete, and if the tests were successful, then multiple green checkmarks appear:
+![Jenkins green checkmark](https://www2.mmm.ucar.edu/wrf/dave/green.png)
+
 ### SUCCESS vs FAIL
 
 A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on the stage of the automated testing.
