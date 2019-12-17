@@ -63,8 +63,9 @@ The complete set of namelists options are available via wget or curl: [tar file 
 
 Once a PR is proposed and for each subsequent commit to that PR, automated testing is performed via the Jenkins server (for security purposes, this server is not generally accessible).
 
-When the automated tests are all complete, and if the tests were successful, then multiple green checkmarks appear:
+When the automated tests are all complete, and if the tests were successful, then multiple green checkmarks appear. There is a large green checkmark at the end of the conversations for the PR:
 ![Jenkins green checkmark](https://www2.mmm.ucar.edu/wrf/dave/green.png)
+Also, the list of all of the PRs includes the same green checkmark identifier.
 ![Jenkins green checkmark](https://www2.mmm.ucar.edu/wrf/dave/green2.png)
 
 ### SUCCESS vs FAIL
