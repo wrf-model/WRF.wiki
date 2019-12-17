@@ -215,14 +215,17 @@ Fri Dec 13 01:57:35 UTC 2019
 Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run (typically re-running a test case that has failed).
 
 1. Log into the classroom as "150".
+
 2. Get to the right location
 ```
 cd /classroom/dave/wrf-coop
 ```
+
 3. We use the SHARED directory as an anchor for the shared volume between Docker and Linux.
 ```
 set SHARED = `pwd`
 ```
+
 4. Building the Docker image takes about 3 minutes, regardless of the type of WRF run. The file Dockerfile needs to point to the requested fork and branch.
 ```
 docker build -t wrf_regtest .
@@ -239,20 +242,23 @@ The next steps build and run the WRF executable by putting data in the right pla
 ```
 ./script.csh BUILD CLEAN 34 1 em_real -d J=-j@8
 ```
-7. Select the specific test to re-run
+
+7. Select the specific test to re-run. This information could be from the email notification of a failure. The complete list is in the chosen test_0[01][0-9][som].csh file.
 ```
 set t = 03FD
 ```
+
 8. Run the pre-processor and the WRF model with the script to get the correct data in the right place.
 ```
 ./script.csh RUN em_real 34 em_real $t NP=8
 ```
+
 9. Start the manual testing by going to the WRF run-time directory.
 ```
 cd WRF/test/em_real
 ```
 
-10. Now you can test with WRF repeatedly. 
+10. Now you can test with WRF repeatedly. Note also, that is is where you can modify a namelist manually to conduct a specific test for a new feature.
 ```
 mpirun -np 8 -oversubscribe wrf.exe
 ```
