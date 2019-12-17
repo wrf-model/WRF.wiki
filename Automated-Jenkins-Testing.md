@@ -65,6 +65,7 @@ Once a PR is proposed and for each subsequent commit to that PR, automated testi
 
 When the automated tests are all complete, and if the tests were successful, then multiple green checkmarks appear:
 ![Jenkins green checkmark](https://www2.mmm.ucar.edu/wrf/dave/green.png)
+![Jenkins green checkmark](https://www2.mmm.ucar.edu/wrf/dave/green2.png)
 
 ### SUCCESS vs FAIL
 
