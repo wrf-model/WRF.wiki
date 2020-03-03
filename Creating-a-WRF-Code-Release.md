@@ -72,7 +72,7 @@ d) save<br>
 * Click (to turn on) the following boxes:<br>
 * * Require pull request reviews before merging
 * * Include administrators
-* * Restrict who can push to matching branches<br>
+* * Restrict who can push to matching branches (enter "wrf-model/merge" in the empty box)<br>
 * save
 * repeat for master branch
 
