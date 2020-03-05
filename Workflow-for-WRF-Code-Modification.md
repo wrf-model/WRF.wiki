@@ -28,7 +28,7 @@ which will list all the available branches on the remote.<br>
  If you see the appropriate release branch, check it out:<br>
  `git checkout <most_recent_release_bug_fix_branch>`<br>
  If not, issue the following:
- `git pull upstream`<br>
+ `git pull upstream <branch_name_you_want>`<br>
  and then check again with a `git branch -a`. You can then check it out with `git checkout <most_recent_release_bug_fix_branch>`<br><br>
 
 If you are still having troubles with the above step, then you'll create your new branch from "master", and later when you create a pull request, the development team will create the bug fix branch and make sure your modifications get targeted to it. If this is the case, and you aren't currently on the "master" branch, check it out now: `git checkout master`
