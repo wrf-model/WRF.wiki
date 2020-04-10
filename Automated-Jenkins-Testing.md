@@ -110,7 +110,7 @@ A number of indicators are reviewed to determine SUCCESS vs FAIL, depending on t
 After approximately half an hour from the time of the PR or commit, an email arrives. The email is sent from user _jenkins_, and due to the contents, many email servers identify the message as SPAM. 
 
 Here is an example of a successful commit as reported by _jenkins_. The values in the `Expected` column (the number of items anticipated to be completed successfully) match those in the `Received` column (the actual results from the tests). If there are any failures, the broken tests are listed.
-````
+```
     Test Type              | Expected  | Received |  Failed
     = = = = = = = = = = = = = = = = = = = = = = = =  = = = =
     Number of Tests        : 18           18
