@@ -18,6 +18,6 @@ _does_ work as described, and importantly that the modification _does not_ accid
 
 ### Performing code testing
 
-Please see the docker-based [README for Code Contributors] (https://github.com/davegill/wrf-coop/edit/master/README_user.md).
+Please see the docker-based [README for Code Contributors](https://github.com/davegill/wrf-coop/edit/master/README_user.md).
 
 This page describes how to use docker containers for both the positive tests (activated option must perform as expected) and negative tests (no unintended consequences) of code proposed to WRF. The document provides developers with simple instructions to allow them to more fully vet their code by providing data and configuration files for a wide variety of known working setups. Before issuing a pull request to the WRF github repository, the developer's code modification must demonstrate the continued proper functioning of these existing WRF capabilities.
