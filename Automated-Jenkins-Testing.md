@@ -128,13 +128,11 @@ Here is an example of a successful commit as reported by _jenkins_. The values i
 
 The content of the email message lists sufficient information to determine to which PR and commit the test refers, and the email also provides the github ID of the person proposing the change (usually the email recipent).
 
-![Jenkins email information](https://www2.mmm.ucar.edu/wrf/dave/email_info.png)
-
 The email contains an attachment: __wrf_output.zip__.
 
 ### Information in Attachment
 
-If you are trying to determine the cause of the failures, the attachment is a good start. If all of the tests were successful, there is no need to bother with the attachment to the eamil.
+If you are trying to determine the cause of the failures, the attachment is a good place to start. If all of the tests were successful, there is no need to bother with the attachment to the email.
 
 1. Download the file __wrf_output.zip__.
 2. Inflate (decompress) this zip'ed file
@@ -145,7 +143,7 @@ unzip wrf_output.zip
 ```
 cd output_testcase
 ```
-4. There are 18 files. Each file is associated with the 18 broad area tests that are conducted. For example, test 1 refers to em_real, test 2 refers to nmm_hwrf, etc.
+4. There are 19 files (the 18 tests plus a file called `email_01.txt`). The 18 output files are associated with the 18 broad area tests that are conducted. For example, `output_1` refers to em_real, `output_2` refers to nmm_hwrf, etc.
 ```
 ls -ls
 total 12080
@@ -196,7 +194,7 @@ grep -a " = STATUS" * | wc -l
 All have status = 0, so NONE have a nonzero status:
 ```
 grep -a " = STATUS" * | grep -av "0 = STATUS" | wc -l
-       1
+       0
 ```
 
 ### Structure of Each Output File
@@ -262,7 +260,7 @@ Thu Apr  9 00:08:58 UTC 2020
 
 ## Manually running a Docker Test on the MMM Classroom (for MMM Staff Only).
 
-Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run (typically re-running a test case that has failed).
+Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run. This testing uses 47 machines (there are 47 separate builds).
 
 1. Log into the classroom as "150".
 
@@ -271,7 +269,7 @@ Here are the steps to construct a docker container that has the directory struct
 cd /classroom/dave
 ```
 
-3. Copy the file `run_template` to `RUN`, and edit the `RUN` file.
+3. Copy the file `run_template` to `RUN`, and edit the `RUN` file. The cron job looks for this `RUN` file every 5 minutes, so give yourself time to edit the four lines.
 ```
 cp run_template RUN
 vi RUN
@@ -284,7 +282,7 @@ Repo: WRF
 Branch: release-v4.1.1
 ```
 Here are the interpreted meanings of those entries:
-*Email*: where you want the results mailed to, single person   
+*Email*: where you want the regression test results mailed, single person   
 example: weiwang@ucar.edu   
 example: dudhia@ucar.edu      
 
