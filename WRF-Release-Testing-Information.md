@@ -1,6 +1,7 @@
-# Below are pages documenting testing methods and findings for WRF major releases:
+# Below are pages documenting testing methods and findings for recent WRF major/annual releases:
 
 [WRF Version 4.0 Testing](http://www2.mmm.ucar.edu/wrf/users/wrfv4.0/testing.html)
+[WRF Version 4.2 Testing](http://www2.mmm.ucar.edu/wrf/users/wrfv4.2/testing.html)
 
 
 
