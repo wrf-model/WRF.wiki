@@ -12,7 +12,7 @@ The automated tests are referred to as _regression_ tests. A successful completi
 
 ### What is Tested
 
-The following table lists the broad test areas (currently 18), and the associated 47 parallel build types across those 18 broad test areas. Note that Tests 1, and 11 - 18 are all em-real. These are just bins for additional physics coverage. Splitting the physics into multiple and separate tests allows the testing to complete much more quickly.
+The following table lists the broad test areas (currently 18), and the associated 46 parallel build types across those 18 broad test areas. Note that Tests 1, and 11 - 18 are all em-real. These are just bins for additional physics coverage. Splitting the physics into multiple and separate tests allows the testing to complete much more quickly.
 
 | Test Number  | Mnemonic      | Description           |  Type  |
 | :----------: |:------------- | :-------------        | :-----:|
@@ -33,7 +33,7 @@ The following table lists the broad test areas (currently 18), and the associate
 |      15      | em_realE      | ARW real data         | S O M  |
 |      16      | em_realF      | ARW real data         | S O M  |
 |      17      | em_realG      | ARW real data         | S O M  |
-|      18      | em_realH      | ARW real data         | S O M  |
+|      18      | em_realH      | ARW real data         | S   M  |
 
 Type refers to the requested parallel option:
 * S = Serial
@@ -42,7 +42,7 @@ Type refers to the requested parallel option:
 
 Therefore "S O M" refers to a test that is built for Serial, OpenMP, and MPI. The "S - -" entry refers to a test that is only built for Serial processing.
 
-The regression tests are short. For each of the 47 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
+The regression tests are short. For each of the 46 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
 
 ### How is the WRF Model Test Implemented
 
@@ -114,9 +114,9 @@ Here is an example of a successful commit as reported by _jenkins_. The values i
     Test Type              | Expected  | Received |  Failed
     = = = = = = = = = = = = = = = = = = = = = = = =  = = = =
     Number of Tests        : 18           18
-    Number of Builds       : 47           47
-    Number of Simulations  : 167           167        0
-    Number of Comparisons  : 107           107        0
+    Number of Builds       : 46           46
+    Number of Simulations  : 164           164        0
+    Number of Comparisons  : 104           104        0
 
     Failed Simulations are: 
     None
@@ -170,26 +170,26 @@ total 12080
 
 Within each file are a number of sections. They can be searched and aggregated information can be displayed. The `-a` option to `grep` indicates that the file should be treated as an ASCII text file, regardless of the presence of binary characters being detected.
 
-1. There should be 47 total builds that are attempted:
+1. There should be 46 total builds that are attempted:
 ```
 grep -a " START" * | grep -av "CLEAN START" | wc -l
-      47
+      46
 ```
 
-2. There are 107 bit-for-bit comparisons:
+2. There are 104 bit-for-bit comparisons:
 ```
 grep -a "status = " * | wc -l
-      107
+      104
 ```
 All should have status = 0 (success), so NONE should have any other status:
 ```
 grep -a "status = " * | grep -av "status = 0" | wc -l
        0
 ```
-3. There are 167 total simulations:
+3. There are 164 total simulations:
 ```
 grep -a " = STATUS" * | wc -l
-      167
+      164
 ```
 All have status = 0, so NONE have a nonzero status:
 ```
@@ -235,7 +235,7 @@ or
                          MPI START
 ==============================================================
 ```
-Within each of these larger sections, the namelists are looped over (32 is the serial build for GNU):
+Within each of these larger sections, the namelists are looped over (32 is the serial build for GNU, 33 = OpenMP, 34 = MPI):
 ```
 grep "32" output_1 | grep "NML = "
 RUN WRF test_001s for em_real 32 em_real, NML = 3dtke
@@ -260,7 +260,7 @@ Thu Apr  9 00:08:58 UTC 2020
 
 ## Manually running a Docker Test on the MMM Classroom (for MMM Staff Only).
 
-Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run. This testing uses 47 machines (there are 47 separate builds).
+Here are the steps to construct a docker container that has the directory structure, data, libraries, and the executable ready for conducting a test run. This testing uses 46 machines (there are 46 separate builds, 101 through 146).
 
 1. Log into the classroom as "150".
 
