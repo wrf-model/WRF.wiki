@@ -1,5 +1,5 @@
 # Welcome to the WRF github wiki 
-## For model users and contributors
+## For WRF model Users and Contributors
 
 ### WRF User Documentation
 * [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems-&-Solutions)
