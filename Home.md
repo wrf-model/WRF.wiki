@@ -14,6 +14,8 @@
 ### Git Information for Code Contributors
 * [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
 * [WRF Branch Flow](https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow)
+* [Automated Jenkins Testing](https://github.com/wrf-model/WRF/wiki/Automated-Jenkins-Testing)
+* [Code Contributors](https://github.com/wrf-model/WRF/wiki/Code-Contributors)
 
 ### Additional Helpful Git Material
 * [Useful Git commands](https://github.com/wrf-model/WRF/wiki/Useful-Git-Commands)
