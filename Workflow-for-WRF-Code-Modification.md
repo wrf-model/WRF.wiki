@@ -1,5 +1,17 @@
 Depending on the type of modification you are making, your workflow will vary. Following these instructions will help to guide you through the process without errors. There are 2 types of workflows: 1) bug-fix, 2) development. If you are doing modifications for a bug-fix, you will want to do this from the upcoming “release-*” branch, which uses the naming convention release-vX.0.X (e.g., release-v4.0.1). If you are doing developmental work, or anything that is not a bug fix, you will do this from the “develop” branch. 
 
+## Table of Contents
+* [Creating a Fork](#Creating a Fork)
+Checking out Your Fork
+Setting up Aliases for Code Updates
+Creating a Branch
+Creating a Branch for Bug Fix Modifications
+Creating a Branch for Development Work
+Staging Changes for a Commit
+Committing Changes
+Pushing a Branch
+Creating a Pull Request
+
 # <u> Creating a Fork</u>
 In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation.
 
