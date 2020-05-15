@@ -206,8 +206,8 @@ grep -a " = STATUS" * | grep -av "0 = STATUS" | wc -l
 starts with:
 ```
 Sending build context to Docker daemon  289.3kB
-Step 1/6 : FROM davegill/wrf-coop:eighthtry
-eighthtry: Pulling from davegill/wrf-coop
+Step 1/6 : FROM davegill/wrf-coop:thirteenthtry
+thirteenthtry: Pulling from davegill/wrf-coop
 ```
 and ends with something similar to:
 ```
