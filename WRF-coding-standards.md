@@ -29,7 +29,7 @@ Contributors can propose modifications to the WRF repository at any time. Note t
    * Use the correct indexing inside of the physics routines: (i) loops should always, and only, run through the tile index bounds; (ii) 2-D/3-D arrays defined as state variables in the Registry should always, and only, be memory-dimensioned; and (iii) local arrays should be tile-dimensioned.
    * OPTIONAL data should always test with PRESENT before use.
    * Distinguish indices explicitly when passing values into the top-level physics scheme.
-	   * Tile dimension— its, ite, etc: for loop limits and local array dimensions
-           * Memory dimension— ims, ime, etc: for dimensions of WRF (registry) arrays
+      * Tile dimension— its, ite, etc: for loop limits and local array dimensions
+      * Memory dimension— ims, ime, etc: for dimensions of WRF (registry) arrays
 
 Please see the [WRF User's Page for Code Contributors](https://www2.mmm.ucar.edu/wrf/users/contrib_info.php) for the full process for getting source code into the WRF repository. 
