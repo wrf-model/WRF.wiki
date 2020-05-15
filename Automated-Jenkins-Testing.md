@@ -117,8 +117,8 @@ Here is an example of a successful commit as reported by _jenkins_. The values i
     = = = = = = = = = = = = = = = = = = = = = = = =  = = = =
     Number of Tests        : 19           19
     Number of Builds       : 48           48
-    Number of Simulations  : 164           164        0
-    Number of Comparisons  : 104           104        0
+    Number of Simulations  : 166           166        0
+    Number of Comparisons  : 105           105        0
 
     Failed Simulations are: 
     None
