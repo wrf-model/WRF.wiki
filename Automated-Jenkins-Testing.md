@@ -12,7 +12,7 @@ The automated tests are referred to as _regression_ tests. A successful completi
 
 ### What is Tested
 
-The following table lists the broad test areas (currently 18), and the associated 46 parallel build types across those 18 broad test areas. Note that Tests 1, and 11 - 18 are all em-real. These are just bins for additional physics coverage. Splitting the physics into multiple and separate tests allows the testing to complete much more quickly.
+The following table lists the broad test areas (currently 19), and the associated 48 parallel build types across those 19 broad test areas. Note that Tests 1, and 11 - 18 are all em-real. These are just bins for additional physics coverage. Splitting the physics into multiple and separate tests allows the testing to complete much more quickly.
 
 | Test Number  | Mnemonic      | Description           |  Type  |
 | :----------: |:------------- | :-------------        | :-----:|
@@ -34,6 +34,7 @@ The following table lists the broad test areas (currently 18), and the associate
 |      16      | em_realF      | ARW real data         | S O M  |
 |      17      | em_realG      | ARW real data         | S O M  |
 |      18      | em_realH      | ARW real data         | S   M  |
+|       3      | em_chem_kpp   | Chemistry KPP real    | S - M  |
 
 Type refers to the requested parallel option:
 * S = Serial
@@ -42,7 +43,7 @@ Type refers to the requested parallel option:
 
 Therefore "S O M" refers to a test that is built for Serial, OpenMP, and MPI. The "S - -" entry refers to a test that is only built for Serial processing.
 
-The regression tests are short. For each of the 46 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
+The regression tests are short. For each of the 48 builds (for example em_real using MPI), one or more simulations are performed. The simulations are approximately 10 time steps in length.
 
 ### How is the WRF Model Test Implemented
 
@@ -72,8 +73,9 @@ The simulation choices for each of the 24 builds are controlled by a [script](ht
 | em_realF       | 65DF 66FD 71 78 79 |
 | em_realG       |kiaps1NE kiaps2 |
 | em_realH       | cmt solaraNE |
+| em_chem_kpp    | 120 | 
 
-The complete set of namelists options are available via wget or curl: [tar file of WRF namelists used in the regression tests](https://www2.mmm.ucar.edu/wrf/dave/nml.tar). 
+The complete set of namelists options are available on github: [directory of WRF namelist settings](https://github.com/davegill/SCRIPTS/tree/master/Namelists). 
 
 ### GitHub Visual Cues to Testing Status
 
@@ -113,8 +115,8 @@ Here is an example of a successful commit as reported by _jenkins_. The values i
 ```
     Test Type              | Expected  | Received |  Failed
     = = = = = = = = = = = = = = = = = = = = = = = =  = = = =
-    Number of Tests        : 18           18
-    Number of Builds       : 46           46
+    Number of Tests        : 19           19
+    Number of Builds       : 48           48
     Number of Simulations  : 164           164        0
     Number of Comparisons  : 104           104        0
 
@@ -143,7 +145,7 @@ unzip wrf_output.zip
 ```
 cd output_testcase
 ```
-4. There are 19 files (the 18 tests plus a file called `email_01.txt`). The 18 output files are associated with the 18 broad area tests that are conducted. For example, `output_1` refers to em_real, `output_2` refers to nmm_hwrf, etc.
+4. There are 20 files (the 19 tests plus a file called `email_01.txt`). The 19 output files are associated with the 19 broad area tests that are conducted. For example, `output_1` refers to em_real, `output_2` refers to nmm_hwrf, etc.
 ```
 ls -ls
 total 12080
@@ -158,6 +160,7 @@ total 12080
  656 -rw-r--r--@ 1 gill  1500   333935 Apr  8 18:14 output_16
  328 -rw-r--r--@ 1 gill  1500   166776 Apr  8 18:07 output_17
  312 -rw-r--r--@ 1 gill  1500   158984 Apr  8 18:04 output_18
+ 312 -rw-r--r--@ 1 gill  1500   158984 Apr  8 18:04 output_19
  328 -rw-r--r--@ 1 gill  1500   164845 Apr  8 18:16 output_2
 4112 -rw-r--r--@ 1 gill  1500  2101787 Apr  8 18:18 output_3
  640 -rw-r--r--@ 1 gill  1500   325108 Apr  8 18:04 output_4
@@ -170,10 +173,10 @@ total 12080
 
 Within each file are a number of sections. They can be searched and aggregated information can be displayed. The `-a` option to `grep` indicates that the file should be treated as an ASCII text file, regardless of the presence of binary characters being detected.
 
-1. There should be 46 total builds that are attempted:
+1. There should be 48 total builds that are attempted:
 ```
 grep -a " START" * | grep -av "CLEAN START" | wc -l
-      46
+      48
 ```
 
 2. There are 104 bit-for-bit comparisons:
