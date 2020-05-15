@@ -1,4 +1,4 @@
-# This is a page to describe how to compile WRF-NMM. 
+**This is a page to describe how to compile WRF-NMM** 
 
 * Set the following environment variable:
 ```
