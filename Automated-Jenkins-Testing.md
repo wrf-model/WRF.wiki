@@ -47,11 +47,11 @@ The regression tests are short. For each of the 48 builds (for example em_real u
 
 ### How is the WRF Model Test Implemented
 
-The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 47 builds). The ARW builds require GNU 9, while the NMM build uses GNU 8. This is handled transparently with no user interaction.
+The WRF model requires both the [netCDF](https://www.unidata.ucar.edu/software/netcdf/) directory structure (lib, include, and bin), and an MPI implementation ([OpenMPI](https://www.open-mpi.org/) is selected). The compiler is [GNU](https://gcc.gnu.org/fortran/), using both gfortran and gcc. To keep a uniform environment for the testing, the WRF source code, test data, and built libraries are placed inside a [Docker](https://www.docker.com/) container (one container for each of the 48 builds). The ARW builds require GNU 9, while the NMM build uses GNU 8. This is handled transparently with no user interaction.
 
 ### Specifics of Each Test
 
-The simulation choices for each of the 24 builds are controlled by a [script](https://github.com/davegill/wrf-coop/blob/master/build.csh) that assigns namelists. 
+The simulation choices for each of the 48 builds are controlled by a [script](https://github.com/davegill/wrf-coop/blob/master/build.csh) that assigns namelists. 
 
 | Test Name      | Namelists Tested |
 | :------------- | :---------------- |
