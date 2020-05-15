@@ -75,7 +75,7 @@ The simulation choices for each of the 48 builds are controlled by a [script](ht
 | em_realH       | cmt solaraNE |
 | em_chem_kpp    | 120 | 
 
-The complete set of namelists options are available on github: [directory of WRF namelist settings](https://github.com/davegill/SCRIPTS/tree/master/Namelists). 
+The complete set of namelists options are available on github: [directory of WRF namelist settings](https://github.com/davegill/SCRIPTS/tree/master/Namelists/weekly). 
 
 ### GitHub Visual Cues to Testing Status
 
