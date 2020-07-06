@@ -4,7 +4,7 @@ The following are the sections in this document:
 
 ## Table of Contents  
 * Creating a Fork
-* Cloning out Your Fork
+* Cloning Your Fork
 * Setting up Aliases for Code Updates
 * Creating a Branch
    * Creating a Branch for Bug Fix Modifications
@@ -17,7 +17,7 @@ The following are the sections in this document:
 # <u> Creating a Fork</u>
 In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation.
 
-# <u>Cloning out Your Fork</u>
+# <u>Cloning Your Fork</u>
 To begin modifying code, you must create a local copy of the GitHub repository. In this step you will be obtaining your personal fork from the GitHub web interface and putting it on your local machine. From a terminal window, type:<br>
  `git clone https://github.com/<your GitHub ID>/WRF`<br><br>
 This will give you a new directory called “WRF” that will contain everything from your remote fork. If you wish to clone this directory to a name other than “WRF,” you can use the command as follows:<br>
