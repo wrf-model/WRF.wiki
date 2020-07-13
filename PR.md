@@ -64,7 +64,7 @@ Developmental modifications must be made from the “develop” branch.
 You should now be able to see the develop branch if you issue `git branch -a`
 
 2. Use the following command to ensure that the branch is up-to-date:<br>
- `git pull origin develop`<br><br>
+ `git pull origin develop`<br>
 
 3. From the current branch (develop), you can now create your new branch name, to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`<br>
@@ -81,7 +81,7 @@ You will do this for each file that you’d like to commit from the above list (
 # <u>Committing Changes</u>
 After staging your changes, and before pushing the changes to your remote fork, you will need to commit them to your local repository:<br>
  `git commit`<br><br>
-A text window will pop up for you to describe the modifications. The WRF code has a template to follow. A user can either include that template at this point (located in WRF/tools/commit_form.txt) or use the same template that is available on GitHub. Enter either a short one-line description or use the template from tools/commit_form.txt, and then save the file.
+A text window will pop up for you to describe the modifications. The WRF code has a template to follow for the structure of the commit message. A user can either include that template at this point (located in WRF/tools/commit_form.txt) or use the template that is later available on GitHub. Enter either a short one-line description or use the template from tools/commit_form.txt, and then save the file.
 
 #<u>Pushing a Branch</u>
 The next step will be to push the changes from this local branch to your remote fork of your repository: <your GitHub ID>/WRF):<br>
