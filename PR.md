@@ -38,7 +38,7 @@ This will list your working branches, with a " * " beside the branch you are cur
 
 ## Creating a Branch for Bug Fix Modifications
 Bug fix modifications must ultimately be merged into a “release-vX.X.X” branch. An easy way to determine the release branch to target is to look at the labels for the existing pull requests:<br>
-https://github.com/wrf-model/WRF/pulls
+https://github.com/wrf-model/WRF/pulls <br>
 The labels for the top several pull requests (PRs) typically identify either a specific release branch or the develop branch where these PRs are slated for. The indicated version from these release branch labels is what to select as the base branch for the modifications (and eventually where to propose the modifications).
 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
