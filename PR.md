@@ -37,15 +37,13 @@ This will list your working branches, with a " * " beside the branch you are cur
 ## Creating a Branch for Bug Fix Modifications
 Bug fix modifications must ultimately be merged into a “release-vX.0.X” branch. An easy way to determine the release branch to target is to look at the labels for the existing pull requests:<br>
 https://github.com/wrf-model/WRF/pulls
+The label for the top several pull requests (PRs) typically identifies the either a specific release branch or the develop branch. The indicated release branch is what to select as the base branch for the modifications (and eventually where to propose the modifications).
 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
  `git branch -a`<br><br>
 which will list all the available branches on the remote.<br> 
- If you see the appropriate release branch, check it out:<br>
+You will see the appropriate release branch that is identified by the PR labels, check it out:<br>
  `git checkout <most_recent_release_bug_fix_branch>`<br>
- If not, issue the following:
- `git pull origin <branch_name_you_want>`<br>
- and then check again with a `git branch -a`. You can then check it out with `git checkout <most_recent_release_bug_fix_branch>`<br><br>
 
 2. From the current branch, you can now create your new branch name, to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`
@@ -55,33 +53,35 @@ You will now automatically be on the new branch (<my_branch>, or whatever you’
 
 ## Creating a Branch for Development Work
 Developmental modifications must be made from the “develop” branch. 
-1. Use the following command to ensure that you have that branch, and that it's up-to-date:<br>
- `git pull upstream develop`<br><br>
+
+1. Checkout the develop branch:<br>
+`git checkout develop`<br>
 You should now be able to see the develop branch if you issue `git branch -a`
 
-2. Checkout the develop branch:<br>
-`git checkout develop`
+2. Use the following command to ensure that the branch is up-to-date:<br>
+ `git pull origin develop`<br><br>
 
 3. From the current branch (develop), you can now create your new branch name, to which you will begin making modifications:<br>
- `git checkout -b <my_branch>`
+ `git checkout -b <my_branch>`<br>
+Use a different name other than "release-v4.x.y" for your local branch name. Typically it is a short description that is associated with the modification that you are making: "PBL_divide_by_zero", "initialize_nml_for_FDDA", etc.
 
 You will now automatically be on the new branch (<my_branch>, or whatever you’ve name it). Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary developmental code modifications, and perform any necessary testing to your working branch. 
 
 # <u> Staging Changes for a Commit</u>
 Once you are happy with the modifications, you will need to stage the changes:<br>
- `git status`<br><br>
-This will show you all files that have been modified. The files will be highlighted in red, meaning they have not yet been staged.<br>
+ `git status -uno`<br><br>
+This will show you all files that have been modified that are under GitHub control. If you have added a new file, GitHub will not list this file yet. The files will be highlighted in red, meaning they have not yet been staged.<br>
  `git add <modified path/file name>` <br><br>
-You will do this for each file that you’d like to commit from the above list. Once you have added all the files, you can re-issue `git status` and all files that will go into the commit will be highlighted in green.
+You will do this for each file that you’d like to commit from the above list (including the list of new files, if you have any). Once you have added all the files, you can re-issue `git status -uno` and all files that will go into the commit will be highlighted in green.
 
 # <u>Committing Changes</u>
 After staging your changes, and before pushing the changes to your remote fork, you will need to commit them to your local repository:<br>
  `git commit`<br><br>
-A text window will pop up - enter a short 1-line description of the modifications and then save the file.
+A text window will pop up for you to describe the modifications. The WRF code has a template to follow. A user can either include that template at this point (located in WRF/tools/commit_form.txt) or use the same template that is available on GitHub. Enter either a short one-line description or use the template from tools/commit_form.txt, and then save the file.
 
 #<u>Pushing a Branch</u>
-The next step will be to push the changes from your current local branch to the origin (which should be the remote fork of your repository: <your GitHub ID>/WRF):<br>
-`git push origin <my_branch>`
+The next step will be to push the changes from this local branch to your remote fork of your repository: <your GitHub ID>/WRF):<br>
+`git push -u my_fork <my_branch>`
 
 #<u>Creating a Pull Request</u>
 Now that you have pushed your changes to your remote fork, you will need to go to the remote site and create a pull request (PR). This is a request to ask permission for your modifications to be merged into the main repository (either the WRF release branch, or the develop branch), that will eventually be included in the next minor/major release.
