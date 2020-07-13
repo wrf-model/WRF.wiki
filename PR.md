@@ -43,12 +43,15 @@ The labels for the top several pull requests (PRs) typically identify either a s
 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
  `git branch -a`<br>
-which will list all the available branches on the remote.<br> 
-You will see the appropriate release branch name (that was identified with the PR labels above); "check out" that branch:<br>
+which will list all the available branches on the remote. You will see the appropriate release branch name (that was identified with the PR labels above); "check out" that branch:<br>
  `git checkout <most_recent_release_bug_fix_branch>`<br>
 
-2. From the current branch, you can now create your new branch name (again, be descriptive for you own benefit), to which you will begin making modifications:<br>
- `git checkout -b <my_branch>`
+2. Use the following command to ensure that your copy of the release branch is up-to-date:<br>
+ `git pull origin <most_recent_release_bug_fix_branch>`<br><br>
+
+3. From the current branch, you can now create your new branch name (again, be descriptive for you own benefit), to which you will begin making modifications:<br>
+ `git checkout -b <my_branch>`<br>
+You want to use a different name other than "develop" for your local copy of the development branch name. Typically a short description that is associated with the modification that you are making is helpful: "PBL_divide_by_zero", "initialize_nml_for_FDDA", etc. 
 
 You will now automatically be on the new branch (<my_branch>, or whatever you’ve named it). You can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing to your working branch. 
 
@@ -65,7 +68,6 @@ You should now be able to see the develop branch if you issue `git branch -a`
 
 3. From the current branch (develop), you can now create your new branch name, to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`<br>
-Use a different name other than "release-v4.x.y" for your local branch name. Typically it is a short description that is associated with the modification that you are making: "PBL_divide_by_zero", "initialize_nml_for_FDDA", etc.
 
 You will now automatically be on the new branch (<my_branch>, or whatever you’ve name it). Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary developmental code modifications, and perform any necessary testing to your working branch. 
 
