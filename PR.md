@@ -12,7 +12,7 @@ The following are the sections in this document:
 
 ## Table of Contents  
 * Creating a Fork
-* Cloning Your Fork
+* Cloning the wrf-model Fork
 * Setting up Aliases for Code Updates
 * Creating a Branch
    * Creating a Branch for Bug Fix Modifications
