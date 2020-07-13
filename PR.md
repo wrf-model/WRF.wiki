@@ -97,12 +97,12 @@ After the code is ready to be submitted to the WRF GitHub repository, the steps 
 Once you are happy with the modifications, you will need to stage the changes:<br>
  `git status -uno`<br><br>
 This will show you all files that have been modified that are under GitHub control. If you have added a new file, GitHub will not list this file yet. The files will be highlighted in red, meaning they have not yet been staged.<br>
- `git add <modified path/file name>` <br><br>
+ `git add <modified path/file name>` <br>
 You will do this for each file that you’d like to commit from the above list (including the list of new files, if you have any). Once you have added all the files, you can re-issue `git status -uno` and all files that will go into the commit will be highlighted in green.
 
 ## Committing Changes
 After staging your changes, and before pushing the changes to your remote fork, you will need to commit them to your local repository:<br>
- `git commit`<br><br>
+ `git commit`<br>
 A text window will pop up for you to describe the modifications. The WRF code has a template to follow for the structure of the commit message. A user can either include that template at this point (located in WRF/tools/commit_form.txt) or use the template that is later available on GitHub. Enter either a short one-line description or use the template from tools/commit_form.txt, and then save the file.
 
 ## Pushing a Branch
@@ -110,20 +110,19 @@ The next step will be to push the changes from this local branch to your remote 
 `git push -u <my_fork> <my_branch>`
 
 # <u>Creating a Pull Request</u>
-Now that you have pushed your changes to your remote fork, you will need to go to the remote site and create a pull request (PR). This is a request to ask permission for your modifications to be merged into the main repository (either the WRF release branch, or the develop branch), that will eventually be included in the next minor/major release.
+Now that you have pushed your changes to your remote fork, you will need to go to the remote site and create a pull request (PR). This is a request to ask permission for your modifications to be merged into the main repository (either the WRF release branch, or the develop branch), that will eventually be included in the next minor/major release. The code merged for a bug fix will be in the next minor release, and the new features will be in the next major release. You do not have to worry about accidentally merging code in the wrong location, there are enough security precautions in place to handle these situations.
 
 1. Go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and at the top there will be a highlighted box that asks if you want to create a new pull request. Click it to do so.
 
-2.  A commit message template will automatically be in the PR text box. Fill it out appropriately if you have not already done so. At the top of the PR edit page, you will see something like:<br>
- "<your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub ID>:<my_branch>"<br>
-
-3. You might need to select "compare across forks" so that the available options switch from:
+2. You might need to select "compare across forks". Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR, or to the “develop” branch if you are submitting a development PR.
 ![original](http://www2.mmm.ucar.edu/wrf/dave/orig.png)<br>
 to:<br>
 ![develop](http://www2.mmm.ucar.edu/wrf/dave/dev.png)<br>
 or:<br>
 ![release](http://www2.mmm.ucar.edu/wrf/dave/bug.png)<br>
 
-Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR, or to the “develop” branch if you are submitting a development PR. 
+3.  A commit message template will automatically be in the PR text box. Fill it out appropriately if you have not already done so. At the top of the PR edit page, you will see something like:<br>
+ "<your GitHub ID> wants to merge 1 commit into <base:develop> from <your GitHub ID>:<my_branch>"<br>
 
-Once the development committee has approved the pull request, it will be merged into the code by a member.
+# <u>Accepting the Accolades</u>
+Once the development committee has approved the pull request, it will be merged into the code by a member. Please review other PRs to look at the text of their PR commit messages. You want the various parts of your message to be short enough to keep reviewers engaged, but long enough to adequately cover the topic. If a user looked at your PR, would they completely understand what you have done?
