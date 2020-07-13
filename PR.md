@@ -42,15 +42,15 @@ https://github.com/wrf-model/WRF/pulls <br>
 The labels for the top several pull requests (PRs) typically identify either a specific release branch or the develop branch where these PRs are slated for. The indicated version from these release branch labels is what to select as the base branch for the modifications (and eventually where to propose the modifications).
 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
- `git branch -a`<br><br>
+ `git branch -a`<br>
 which will list all the available branches on the remote.<br> 
-You will see the appropriate release branch that is identified by the PR labels, check it out:<br>
+You will see the appropriate release branch name (that was identified with the PR labels above); "check out" that branch:<br>
  `git checkout <most_recent_release_bug_fix_branch>`<br>
 
-2. From the current branch, you can now create your new branch name, to which you will begin making modifications:<br>
+2. From the current branch, you can now create your new branch name (again, be descriptive for you own benefit), to which you will begin making modifications:<br>
  `git checkout -b <my_branch>`
 
-You will now automatically be on the new branch (<my_branch>, or whatever you’ve named it). Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing to your working branch. 
+You will now automatically be on the new branch (<my_branch>, or whatever you’ve named it). You can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing to your working branch. 
 
 
 ## Creating a Branch for Development Work
