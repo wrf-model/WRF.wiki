@@ -1,6 +1,12 @@
-The purpose of this document is to provide the necessary steps for a user to issue a Pull Request (PR) to the WRF source code. A PR is the only way that new code is introduced into the WRF system. There are two types of modifications that the WRF model accepts: bug fixes (typically smaller and fairly limited in scope), or development (typically larger and usually associated with a new feature).
+## Summary
 
-Depending on the type of modification you are making, your workflow will slightly vary. Following these instructions will help to guide you through the process to create a PR. As mentioned, there are two types of workflows: 1) bug-fix, 2) development. If you are doing modifications for a bug-fix, you will want to base your modifications from the upcoming “release-*” branch, which uses the naming convention release-vX.X.X (e.g., release release-v4.2.1). If you are doing developmental work (or anything large enough that is not simply a bug fix), you will base you modifications from the “develop” branch. 
+The purpose of this document is to provide the necessary steps for a user to issue a *Pull Request* (PR) to the WRF source code. A PR is the only way that new code is introduced into the WRF system. There are two types of modifications that the WRF model accepts:  
+   * *bug fixes*: typically smaller and fairly limited in scope
+   * *development*: typically larger and usually associated with a new feature
+
+Depending on the type of modification you are making (bug fixes or new development), your workflow will slightly vary. Following these instructions will help to guide you through the process to create a PR. 
+   * If you are doing modifications for a bug-fix, you will want to base your modifications from the upcoming “release-*” branch, which uses the naming convention release-vX.X.X (e.g., release release-v4.2.1). 
+   * If you are doing developmental work (or anything large enough that is not simply a bug fix), you will base you modifications from the “develop” branch. 
 
 The following are the sections in this document:
 
