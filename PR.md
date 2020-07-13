@@ -6,7 +6,7 @@ The purpose of this document is to provide the necessary steps for a user to iss
 
 Depending on the type of modification you are making (bug fixes or new development), your workflow will slightly vary. Following these instructions will help to guide you through the process to create a PR. 
    * If you are doing modifications for a bug-fix, you will want to base your modifications from the upcoming “release-*” branch, which uses the naming convention release-vX.X.X (e.g., release release-v4.2.1). 
-   * If you are doing developmental work (or anything large enough that is not simply a bug fix), you will base you modifications from the “develop” branch. 
+   * If you are doing developmental work (or anything large enough that is not simply a bug fix), you will base your modifications from the “develop” branch. 
 
 The following are the sections in this document:
 
