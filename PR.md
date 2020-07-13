@@ -96,10 +96,10 @@ Now that you have pushed your changes to your remote fork, you will need to go t
  "<your GitHub ID> wants to merge 1 commit into <base:master> from <your GitHub ID>:<my_branch>"<br>
 
 3. You might need to select "compare across forks" so that the available options switch from:
-![original](http://www2.mmm.ucar.edu/wrf/users/dave/orig.png)<br>
+![original](http://www2.mmm.ucar.edu/wrf/dave/orig.png)<br>
 to:<br>
-![develop](http://www2.mmm.ucar.edu/wrf/users/dave/dev.png)<br>
+![develop](http://www2.mmm.ucar.edu/wrf/dave/dev.png)<br>
 or:<br>
-![release](http://www2.mmm.ucar.edu/wrf/users/dave/bug.png)<br>
+![release](http://www2.mmm.ucar.edu/wrf/dave/bug.png)<br>
 
 Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR (if it does not exist yet, you can leave the base as "master" for now, and the development team will create a new branch and correct the target), or to the “develop” branch if you are submitting a development PR. Once the development committee has approved the pull request, it will either be merged into the code by a member, or you will get a message that says that it’s ready to be merged. At that point, you can follow the link to the page, from your email, and click on the green "merge" button.
