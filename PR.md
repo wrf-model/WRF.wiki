@@ -22,6 +22,7 @@ The following are the sections in this document:
    * Committing Changes
    * Pushing a Branch
 * Creating a Pull Request
+* Accepting the Accolades
 
 # <u> Creating a Fork</u>
 In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. 
