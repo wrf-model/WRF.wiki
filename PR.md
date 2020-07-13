@@ -25,44 +25,54 @@ The following are the sections in this document:
 # <u> Creating a Fork</u>
 In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. 
 
-_You only need to "create a fork step" a single time._
+_You only need to "create a fork" a single time._
 
 # <u>Cloning the wrf-model Fork</u>
-To begin the process of creating a PR, you must create a local copy of the WRF repository. In this step you will be obtaining the wrf-model fork from the GitHub, and putting that entire repository on your local machine. From a terminal window, type:<br>
+To begin the process of creating a PR, you must create a local copy of the WRF repository. In this step you will be obtaining the wrf-model fork from the GitHub site, and putting that entire repository on your local machine. 
+
+From a terminal window, type:<br>
  `git clone https://github.com/wrf-model/WRF`<br><br>
-This will give you a new directory called “WRF” that will contain everything from the wrf-model remote fork. If you wish to clone this repository to a directory name other than “WRF” (which is recommended), you can use the command as follows:<br>
+This will give you a new directory called “WRF” that will contain every branch from the wrf-model remote fork. If you wish to clone this repository to a directory name other than “WRF” (which is recommended), you can use the command as follows:<br>
 `git clone https://github.com/wrf-model/WRF WRF_NAME_OF_YOUR_CHOICE`
 
 # <u>Setting up Aliases for Code Updates</u>
-Go into your local copy of the WRF repository (from above, it would be `cd WRF_NAME_OF_YOUT_CHOICE`). When you cloned this wrf-model fork, the `clone` command set up an alias named “origin.” The origin identifier points to the the wrf-model GitHub fork. You also need to set your a remote to _your_ fork, which is later used as the location when your new modifications are "pushed" to GitHub. <br>
- `git remote add my_fork https://github.com/<My GitHub ID>/WRF`<br><br>
-You can check that these point to the correct locations with:<br>
- `git remote -v`<br><br>
+For much of the process of updating the local and the remote repositories, the user is required to fill in the remote repository URL. It is convenient to have an alias set up to minimize repeatedly typing the large GitHub URL. This section walks through setting up those aliases.
+
+Go into your local copy of the WRF repository (using the example from above, it would be `cd WRF_NAME_OF_YOUT_CHOICE`). When you cloned this wrf-model fork, the `clone` command automatically set up an alias named “origin.” The origin identifier points to the the wrf-model GitHub fork. You also want to set your a remote to _your_ fork, which is later used as the location where your new modifications will be "pushed" to GitHub. <br>
+`git remote add <my_fork> https://github.com/<My GitHub ID>/WRF`<br>
+A user can make <my_fork> the same as their first name, just to help keep track of the forks involved. The `git remote add` command just sets up an alias to a remote repository, it does not do anything with that repository.
+
+You can check that the aliases "origin" and <my_fork> point to the correct locations with:<br>
+`git remote -v`<br><br>
 
 # <u>Creating a Branch</u>
 If you have not previously made any changes in your local WRF repository, by default you are on the “master” branch. If interested, you can verify this:<br>
- `git branch`<br><br>
-This will list your working branches, with a " * " beside the branch you are currently on. When choosing your new working branch names, **it is important to create descriptive and useful branch names** to help remind yourself what these modifications are for. It is also important to branch off of the correct place: the most recent release branch (specifically for bug fixes) or the develop branch (specifically for new features or extensive restructuring).
+`git branch`<br>
+
+This `git branch` command will list your working branches, with an " * " beside your current active branch. 
+
+For your work with either a bug fix or new development, you will make a new branch. When choosing your new working branch names, **it is important to create descriptive and useful branch names** to help remind yourself what those modifications are for. It is also important to branch off of the correct place: the most recent release branch (specifically for bug fixes) or the develop branch (specifically for new features or extensive restructuring).
 
 ## Creating a Branch for Bug Fix Modifications
-Bug fix modifications must ultimately be merged into a “release-vX.X.X” branch. An easy way to determine the release branch to target is to look at the labels for the existing pull requests:<br>
+Not infrequently, users find incorrect code within the WRF model. This can be an incorrect syntax in a Makefile, an initialized variable, a missing packaged variable in the Registry, or even just wrong instructions in an example file. For these small changes, a bug fix is applied to the WRF repository. As can be seen in our [https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow](WRF Branch Flow), this bug fix will also be merged into the develop branch.
+
+Bug fix modifications must be merged into a “release-vX.X.X” branch. An easy way for a user to determine the release branch to target is to look at the labels for the existing pull requests:<br>
 https://github.com/wrf-model/WRF/pulls <br>
-The labels for the top several pull requests (PRs) typically identify either a specific release branch or the develop branch where these PRs are slated for. The indicated version from these release branch labels is what to select as the base branch for the modifications (and eventually where to propose the modifications).
+The labels for the top several pull requests (PRs) typically identify either a specific release branch or the develop branch where these PRs are slated. The indicated version from these release branch labels is what to select as the base branch for the modifications (and eventually where to propose the modifications).
 
 1. Use the following command to determine whether the appropriate release branch exists:<br>
- `git branch -a`<br>
+`git branch -a`<br>
 which will list all the available branches on the remote. You will see the appropriate release branch name (that was identified with the PR labels above); "check out" that branch:<br>
- `git checkout <most_recent_release_bug_fix_branch>`<br>
+`git checkout <most_recent_release_bug_fix_branch>`<br>
 
 2. Use the following command to ensure that your copy of the release branch is up-to-date:<br>
- `git pull origin <most_recent_release_bug_fix_branch>`<br><br>
+ `git pull origin <most_recent_release_bug_fix_branch>`<br>
 
 3. From the current branch, you can now create your new branch name (again, be descriptive for you own benefit), to which you will begin making modifications:<br>
- `git checkout -b <my_branch>`<br>
-You want to use a different name other than "develop" for your local copy of the development branch name. Typically a short description that is associated with the modification that you are making is helpful: "PBL_divide_by_zero", "initialize_nml_for_FDDA", etc. 
+`git checkout -b <my_branch>`<br>
+You want to use a different name other than "release-v4.2.1" (for example) for your local copy of the release branch name. Typically a branch name that is a short description that is associated with the modification that you are making is helpful: "PBL_divide_by_zero", "initialize_nml_for_FDDA", etc. 
 
-You will now automatically be on the new branch (<my_branch>, or whatever you’ve named it). You can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing to your working branch. 
-
+After the `git checkout -b` command, you will now automatically be on the new branch (<my_branch>, whatever you’ve named it). You can use the `git branch` command to verify your current branch. At this point you are ready to make all the necessary bug-fix code modifications, and perform any necessary testing on your working branch. 
 
 ## Creating a Branch for Development Work
 Developmental modifications must be made from the “develop” branch. 
@@ -71,13 +81,13 @@ Developmental modifications must be made from the “develop” branch.
 `git checkout develop`<br>
 You should now be able to see the develop branch if you issue `git branch -a`
 
-2. Use the following command to ensure that the branch is up-to-date:<br>
- `git pull origin develop`<br>
+2. Use the following command to ensure that your develop branch is up-to-date with the wrf-model fork:<br>
+`git pull origin develop`<br>
 
 3. From the current branch (develop), you can now create your new branch name, to which you will begin making modifications:<br>
- `git checkout -b <my_branch>`<br>
+`git checkout -b <my_branch>`<br>
 
-You will now automatically be on the new branch (<my_branch>, or whatever you’ve name it). Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary developmental code modifications, and perform any necessary testing to your working branch. 
+You will now automatically be on the new branch. Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary developmental code modifications, and perform any necessary testing to your working branch. 
 
 # <u> Staging Changes for a Commit</u>
 Once you are happy with the modifications, you will need to stage the changes:<br>
