@@ -125,4 +125,6 @@ or:<br>
  "<your GitHub ID> wants to merge 1 commit into <base:develop> from <your GitHub ID>:<my_branch>"<br>
 
 # <u>Accepting the Accolades</u>
-Once the development committee has approved the pull request, it will be merged into the code by a member. Please review other PRs to look at the text of their PR commit messages. You want the various parts of your message to be short enough to keep reviewers engaged, but long enough to adequately cover the topic. If a user looked at your PR, would they completely understand what you have done?
+Once the development committee has approved the pull request, it will be merged into the code by a member. 
+
+Please review other PRs to look at the text of their PR commit messages. You want the various parts of your message to be short enough to keep reviewers engaged, but long enough to adequately cover the topic. If a user looked at your PR, would they completely understand what you have done? For some hints and pointers, take a look at our wiki article on [https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message](Making a good pull request message).
