@@ -19,14 +19,14 @@ The following are the sections in this document:
 # <u> Creating a Fork</u>
 In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. You only need to do the "create a fork step" a single time.
 
-# <u>Cloning Your Fork</u>
-To begin the process of creating a PR, you must create a local copy of the GitHub repository. In this step you will be obtaining the wrf-model fork from the GitHub web interface and putting it on your local machine. From a terminal window, type:<br>
+# <u>Cloning the wrf-model Fork</u>
+To begin the process of creating a PR, you must create a local copy of the WRF repository. In this step you will be obtaining the wrf-model fork from the GitHub, and putting that entire repository on your local machine. From a terminal window, type:<br>
  `git clone https://github.com/wrf-model/WRF`<br><br>
-This will give you a new directory called “WRF” that will contain everything from your remote fork. If you wish to clone this directory to a name other than “WRF” (which is recommeded), you can use the command as follows:<br>
+This will give you a new directory called “WRF” that will contain everything from the wrf-model remote fork. If you wish to clone this repository to a directory name other than “WRF” (which is recommended), you can use the command as follows:<br>
 `git clone https://github.com/wrf-model/WRF WRF_NAME_OF_YOUR_CHOICE`
 
 # <u>Setting up Aliases for Code Updates</u>
-Go into your local directory of WRF (from above, it would be WRF_NAME_OF_YOUT_CHOICE). When you cloned this wrf-model fork, the `clone` command set up an alias named “origin.” Origin points to the the wrf-model GitHub fork. You also need to set your a remote to _your_ fork, which is later used to issue a pull request <br>
+Go into your local copy of the WRF repository (from above, it would be `cd WRF_NAME_OF_YOUT_CHOICE`). When you cloned this wrf-model fork, the `clone` command set up an alias named “origin.” The origin identifier points to the the wrf-model GitHub fork. You also need to set your a remote to _your_ fork, which is later used as the location when your new modifications are "pushed" to GitHub. <br>
  `git remote add my_fork https://github.com/<My GitHub ID>/WRF`<br><br>
 You can check that these point to the correct locations with:<br>
  `git remote -v`<br><br>
@@ -34,10 +34,10 @@ You can check that these point to the correct locations with:<br>
 # <u>Creating a Branch</u>
 If you have not previously made any changes in your local WRF repository, by default you are on the “master” branch. If interested, you can verify this:<br>
  `git branch`<br><br>
-This will list your working branches, with a " * " beside the branch you are currently on. When you choose your new working branch names, **it is important to create descriptive and useful branch names** to help remind yourself what these modifications are for. It is also important to branch off of the correct place: the most recent release branch (specifically for bug fixes) or the develop branch (specifically for new features or extensive restructuring).
+This will list your working branches, with a " * " beside the branch you are currently on. When choosing your new working branch names, **it is important to create descriptive and useful branch names** to help remind yourself what these modifications are for. It is also important to branch off of the correct place: the most recent release branch (specifically for bug fixes) or the develop branch (specifically for new features or extensive restructuring).
 
 ## Creating a Branch for Bug Fix Modifications
-Bug fix modifications must ultimately be merged into a “release-vX.0.X” branch. An easy way to determine the release branch to target is to look at the labels for the existing pull requests:<br>
+Bug fix modifications must ultimately be merged into a “release-vX.X.X” branch. An easy way to determine the release branch to target is to look at the labels for the existing pull requests:<br>
 https://github.com/wrf-model/WRF/pulls
 The labels for the top several pull requests (PRs) typically identify either a specific release branch or the develop branch where these PRs are slated for. The indicated version from these release branch labels is what to select as the base branch for the modifications (and eventually where to propose the modifications).
 
