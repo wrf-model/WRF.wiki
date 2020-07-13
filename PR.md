@@ -23,7 +23,9 @@ The following are the sections in this document:
 * Creating a Pull Request
 
 # <u> Creating a Fork</u>
-In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. You only need to do the "create a fork step" a single time.
+In order to be able to make changes to the code, you will need to first go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and create your own fork from the main remote wrf-model repository. At the top right-hand corner of the page, click “Fork,” which will allow GitHub to create a copy of the original repository, and then fork it to your own account. This automatically gives you read/write/administer permissions over your personal fork. The fork will contain all branches that existed in the original repository at the time of creation. 
+
+_You only need to "create a fork step" a single time._
 
 # <u>Cloning the wrf-model Fork</u>
 To begin the process of creating a PR, you must create a local copy of the WRF repository. In this step you will be obtaining the wrf-model fork from the GitHub, and putting that entire repository on your local machine. From a terminal window, type:<br>
