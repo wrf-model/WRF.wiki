@@ -17,9 +17,10 @@ The following are the sections in this document:
 * Creating a Branch
    * Creating a Branch for Bug Fix Modifications
    * Creating a Branch for Development Work
-* Staging Changes for a Commit
-* Committing Changes
-* Pushing a Branch
+* After Editing and Testing
+   * Staging Changes for a Commit
+   * Committing Changes
+   * Pushing a Branch
 * Creating a Pull Request
 
 # <u> Creating a Fork</u>
@@ -89,23 +90,26 @@ You should now be able to see the develop branch if you issue `git branch -a`
 
 You will now automatically be on the new branch. Again, you can use the `git branch` command to see your current branch. At this point you are ready to make all the necessary developmental code modifications, and perform any necessary testing to your working branch. 
 
-# <u> Staging Changes for a Commit</u>
+# <u> After Editing and Testing
+After the code is ready to be submitted to the WRF GitHub repository, the steps are to stage the source code to the local branch, commit those changes to the local branch, and push those changes to the GitHub repository. These steps are all performed in a terminal window on the local machine.
+
+## Staging Changes for a Commit
 Once you are happy with the modifications, you will need to stage the changes:<br>
  `git status -uno`<br><br>
 This will show you all files that have been modified that are under GitHub control. If you have added a new file, GitHub will not list this file yet. The files will be highlighted in red, meaning they have not yet been staged.<br>
  `git add <modified path/file name>` <br><br>
 You will do this for each file that you’d like to commit from the above list (including the list of new files, if you have any). Once you have added all the files, you can re-issue `git status -uno` and all files that will go into the commit will be highlighted in green.
 
-# <u>Committing Changes</u>
+## Committing Changes
 After staging your changes, and before pushing the changes to your remote fork, you will need to commit them to your local repository:<br>
  `git commit`<br><br>
 A text window will pop up for you to describe the modifications. The WRF code has a template to follow for the structure of the commit message. A user can either include that template at this point (located in WRF/tools/commit_form.txt) or use the template that is later available on GitHub. Enter either a short one-line description or use the template from tools/commit_form.txt, and then save the file.
 
-#<u>Pushing a Branch</u>
-The next step will be to push the changes from this local branch to your remote fork of your repository: <your GitHub ID>/WRF):<br>
-`git push -u my_fork <my_branch>`
+## Pushing a Branch
+The next step will be to push the changes from this local branch to your remote fork of your repository: <your GitHub ID>/WRF) with the alias that we set up previously:<br>
+`git push -u <my_fork> <my_branch>`
 
-#<u>Creating a Pull Request</u>
+# <u>Creating a Pull Request</u>
 Now that you have pushed your changes to your remote fork, you will need to go to the remote site and create a pull request (PR). This is a request to ask permission for your modifications to be merged into the main repository (either the WRF release branch, or the develop branch), that will eventually be included in the next minor/major release.
 
 1. Go to the [wrf-model/WRF GitHub home page](https://github.com/wrf-model/WRF) and at the top there will be a highlighted box that asks if you want to create a new pull request. Click it to do so.
