@@ -102,4 +102,6 @@ to:<br>
 or:<br>
 ![release](http://www2.mmm.ucar.edu/wrf/dave/bug.png)<br>
 
-Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR (if it does not exist yet, you can leave the base as "master" for now, and the development team will create a new branch and correct the target), or to the “develop” branch if you are submitting a development PR. Once the development committee has approved the pull request, it will either be merged into the code by a member, or you will get a message that says that it’s ready to be merged. At that point, you can follow the link to the page, from your email, and click on the green "merge" button.
+Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.0.1), if you are submitting a bug fix PR, or to the “develop” branch if you are submitting a development PR. 
+
+Once the development committee has approved the pull request, it will be merged into the code by a member.
