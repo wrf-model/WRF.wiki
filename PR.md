@@ -117,9 +117,9 @@ Now that you have pushed your changes to your remote fork, you will need to go t
 
 2. You might need to select "compare across forks". Using the drop-down box, you will need to modify the "base" in that sentence to the newest release branch (e.g., base:release-v4.2.1), if you are submitting a bug fix PR, or to the “develop” branch if you are submitting a PR for a new feature or enhancement.
 ![original](http://www2.mmm.ucar.edu/wrf/dave/orig.png)<br>
-to:<br>
+to do a PR to the "develop" branch:<br>
 ![develop](http://www2.mmm.ucar.edu/wrf/dave/dev.png)<br>
-or:<br>
+or to do a bug-fix PR, in this example to the "release-v4.2.1" branch:<br>
 ![release](http://www2.mmm.ucar.edu/wrf/dave/bug.png)<br>
 
 3.  A commit message template will automatically be in the PR text box. Fill it out appropriately if you have not already done so. At the top of the PR edit page, you will see something like:<br>
