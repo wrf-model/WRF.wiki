@@ -1,6 +1,8 @@
 # Welcome to the WRF github wiki 
 ## For WRF model Users and Contributors
 
+### [WRF Code Releases](https://github.com/wrf-model/WRF/releases)
+
 ### WRF User Documentation
 * [WRF Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-Known-Problems-&-Solutions)
 * [WRF Testing Information](https://github.com/wrf-model/WRF/wiki/WRF-Release-Testing-Information)
