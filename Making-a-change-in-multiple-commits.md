@@ -1,8 +1,6 @@
-Often, we make complicated changes to the code. One major benefit of Git over Subversion is that commits can be made locally: we do not need to bother with committing our changes to the "main" repository as we did with Subversion.
-
 # Phase 1: Create a branch, make some commits
 
-The first stage in making changes should *always* be to create a new branch. I already have a clone of the repository on my local machine, so I don't have to make a new one: I can just create a new branch from my existing repository clone! (making sure I'm on the master first). In this case, the existing clone is a clone of my own Github fork of the repository (https://github.com/mkavulich/WRF instead of https://github.com/wrf-model/WRF), but this will only become important at the pull request stage.
+The first stage in making changes should *always* be to create a new branch. I already have a clone of the repository on my local machine, so I don't have to make a new one: I can just create a new branch from my existing repository clone! (making sure I'm on the master, develop, or the next release branch, depending which I need to modify). In this case, the existing clone is a clone of my own Github fork of the repository (https://github.com/mkavulich/WRF instead of https://github.com/wrf-model/WRF), but this will only become important at the pull request stage.
 
     /Users/kavulich/WRFDA_REGTEST/WORKDIR/WRF/var/da/da_main>git checkout master
     Switched to branch 'master'
@@ -32,7 +30,7 @@ I made some changes to fix some long-standing typos in the WRFDA code. I added t
 
 This time I didn't specify a commit message, so git opened a text editor for me (in my case, vim). 
 
-![Entering a commit message in vim](http://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/vim_commit_message.png)
+![Entering a commit message in vim](https://www2.mmm.ucar.edu/wrf/users/wrfda/images/github/vim_commit_message.png)
 
 I entered a commit message there, saved the file, and exited, finalizing the commit:
 
