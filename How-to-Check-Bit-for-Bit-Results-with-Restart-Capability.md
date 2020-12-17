@@ -6,7 +6,9 @@ Below is a sample settings of &time_control in namelist.input:
 
 &time_control
  run_days                       = 0,
+
  run_hours                      = 1,
+
  run_minutes                    = 0,
  start_year                     = 2017, 2017,
  start_month                    = 02,   02,
