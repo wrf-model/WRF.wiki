@@ -4,7 +4,7 @@ One essential requirement for any new physical schemes and packages of WRF is th
 
 Below is a sample settings of &time_control in namelist.input:
 
-'&time_control
+`&time_control
 
  run_days                       = 0,
 
@@ -36,7 +36,7 @@ Below is a sample settings of &time_control in namelist.input:
 
  restart                        = .false.,
 
- restart_interval               = 30,'
+ restart_interval               = 30,`
 
 Using the above settings, the model is initialized at 2017-02-01_00 and run for 1-hour period. History output file wrfout_d01_2017-02-01_01:00:00 and restart files wrfrst_d01_2017-02-01_30:00:00 and wrfrst_d01_2017-02-01_00:00:00 will be produced. Rename the wrfout file as wrfout_d01_2017-02-01_01:00:00.initial_run
 
