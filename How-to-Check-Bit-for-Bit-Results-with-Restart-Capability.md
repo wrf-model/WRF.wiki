@@ -6,21 +6,21 @@ Below is a sample settings of &time_control in namelist.input:
 
 ` &time_control`<br>
 ` run_days                       = 0,`<br>
-` run_hours                      = 1,`
-` run_minutes                    = 0,`
-` start_year                     = 2017, 2017,`
-` start_month                    = 02,   02,`
-` start_day                      = 01,   01,`
-` start_hour                     = 00,   00,`
-` start_minutes                  = 00,   00,`
-` end_year                       = 2017, 2017,`
-` end_month                      = 02,   02,`
-` end_day                        = 01,   01,`
-` end_hour                       = 01,   01,`
-` history_interval               = 60,   60,`
-` frames_per_outfile.            = 1,    1,`
-` restart                        = .false.,`
-` restart_interval               = 30,`
+` run_hours                      = 1,`<br>
+` run_minutes                    = 0,`<br>
+` start_year                     = 2017, 2017,`<br>
+` start_month                    = 02,   02,`<br>
+` start_day                      = 01,   01,`<br>
+` start_hour                     = 00,   00,`<br>
+` start_minutes                  = 00,   00,`<br>
+` end_year                       = 2017, 2017,`<br>
+` end_month                      = 02,   02,`<br>
+` end_day                        = 01,   01,`<br>
+` end_hour                       = 01,   01,`<br>
+` history_interval               = 60,   60,`<br>
+` frames_per_outfile.            = 1,    1,`<br>
+` restart                        = .false.,`<br>
+` restart_interval               = 30,`<br>
 
 
 Using the above settings, the model is initialized at 2017-02-01_00 and run for 1-hour period. History output file wrfout_d01_2017-02-01_01:00:00 and restart files wrfrst_d01_2017-02-01_30:00:00 and wrfrst_d01_2017-02-01_00:00:00 will be produced. Rename the wrfout file as wrfout_d01_2017-02-01_01:00:00.initial_run
