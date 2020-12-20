@@ -29,28 +29,25 @@ Using the above settings, the model is initialized at 2017-02-01_00 and run for 
 
 Modify the above &time_control as below:
 
-` &time_control`
-
- `run_days                       = 0,`
-
- `run_hours                      = 0,`
-
- `run_minutes                    = 30,`
- `run_seconds                    = 0,`
- `start_year                     = 2017, 2017,`
- `start_month                    = 02,   02,`
- `start_day                      = 01,   01,`
- `start_hour                     = 00,   00,`
- `start_minute                   = 30,   30,`
- `end_year                       = 2017, 2017,`
- `end_month                      = 02,   02,`
- `end_day                        = 01,   01,`
- `end_hour                       = 01,   01,`
- `end_minute                     = 00,   00,`
- `history_interval               = 60,   60,`
- `frames_per_outfile             = 1,    1,`
- `restart                        = .true.,`
- `restart_interval               = 30,`
+` &time_control`<br>
+ `run_days                       = 0,`<br>
+ `run_hours                      = 0,`<br>
+ `run_minutes                    = 30,`<br>
+ `run_seconds                    = 0,`<br>
+ `start_year                     = 2017, 2017,`<br>
+ `start_month                    = 02,   02,`<br>
+ `start_day                      = 01,   01,`<br>
+ `start_hour                     = 00,   00,`<br>
+ `start_minute                   = 30,   30,`<br>
+ `end_year                       = 2017, 2017,`<br>
+ `end_month                      = 02,   02,`<br>
+ `end_day                        = 01,   01,`<br>
+ `end_hour                       = 01,   01,`<br>
+ `end_minute                     = 00,   00,`<br>
+ `history_interval               = 60,   60,`<br>
+ `frames_per_outfile             = 1,    1,`<br>
+ `restart                        = .true.,`<br>
+ `restart_interval               = 30,`<br>
 
 Then rerun the case to produce wrfout_d01_2017-02-01_01:00:00 again, which can be renamed as wrfout_d01_2017-02-01_01:00:00.restart.
 
