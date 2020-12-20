@@ -4,8 +4,8 @@ One essential requirement for any new physical schemes and packages of WRF is th
 
 Below is a sample settings of &time_control in namelist.input:
 
-` &time_control`
-` run_days                       = 0,`
+` &time_control`<br>
+` run_days                       = 0,`<br>
 ` run_hours                      = 1,`
 ` run_minutes                    = 0,`
 ` start_year                     = 2017, 2017,`
