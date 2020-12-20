@@ -1,6 +1,6 @@
 One essential requirement for any new physical schemes and packages of WRF is that the results of a restart run with the new packages must be bit-wise identical to that of a single run starting from the model initial time. The method to verify the bit-for-bit results are described as follows.
 
-### * Conduct a single run that covers at least 1-hour integration period starting from the model initial time and write restart files at 30 min interval.
+## Conduct a single run that covers at least 1-hour integration period starting from the model initial time and write restart files at 30 min interval.
 
 Below is a sample settings of &time_control in namelist.input:
 
