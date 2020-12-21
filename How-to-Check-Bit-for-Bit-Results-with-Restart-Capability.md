@@ -55,7 +55,7 @@ Then rerun the case to produce `wrfout_d01_2017-02-01_01:00:00` again, which can
 
 This is done by using utility `diffwrf` created in `WRF/external/io_netcdf/` directory when WRF is compiled:<br>  `path-to-above-dir/diffwrf wrfout_ d01_2017-02-01_01:00:00.initial_run wrfout_ d01_2017-02-01_01:00:00.restart`
 
-This command should yield the following output:
+This command should yield the following output if no difference is found between the two output files:
 
 `Just plot F`<br>
 `Diffing wrfout_d01_2017-02-01_01:00:00.initial_run wrfout_d01_2017-02-01_01:00:00.restart`<br>
