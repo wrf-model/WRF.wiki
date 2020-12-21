@@ -49,18 +49,18 @@ Modify the above &time_control as below:
  `restart                        = .true.,`<br>
  `restart_interval               = 30,`<br>
 
-Then rerun the case to produce wrfout_d01_2017-02-01_01:00:00 again, which can be renamed as wrfout_d01_2017-02-01_01:00:00.restart.
+Then rerun the case to produce `wrfout_d01_2017-02-01_01:00:00` again, which can be renamed as `wrfout_d01_2017-02-01_01:00:00.restart`.
 
 ### Verify bit-wise identical results
 
-This is done using utility diffwrf created in WRF/external/io_netcdf/ directory when WRF is compiled:  path-to-above-dir/diffwrf wrfout_ d01_2017-02-01_01:00:00.initial_run wrfout_ d01_2017-02-01_01:00:00.restart
+This is done by using utility `diffwrf` created in `WRF/external/io_netcdf/` directory when WRF is compiled:  `path-to-above-dir/diffwrf wrfout_ d01_2017-02-01_01:00:00.initial_run wrfout_ d01_2017-02-01_01:00:00.restart`
 
 This command should yield the following output:
 
-Just plot F
-Diffing wrfout_d01_2017-02-01_01:00:00.initial_run wrfout_d01_2017-02-01_01:00:00.restart
- Next Time 2017-02-01_01:00:00
-     Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max
+`Just plot F`
+`Diffing wrfout_d01_2017-02-01_01:00:00.initial_run wrfout_d01_2017-02-01_01:00:00.restart`
+ `Next Time 2017-02-01_01:00:00`
+     `Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max`
 
 This result confirms that the two files are bit-wise identical.
 
