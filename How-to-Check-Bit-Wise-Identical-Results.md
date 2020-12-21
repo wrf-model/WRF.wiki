@@ -20,17 +20,17 @@ WRF provides a utility for bit-wise check, which is created once WRF is compiled
 
 The above two commands should yield the messages below:
 
-Just plot F
-Diffing wrfout_serial wrfout_mpi
-Next Time 2017-02-01_01:00:00
-     Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max
+`Just plot F`<br>
+`Diffing wrfout_serial wrfout_mpi`<br>
+`Next Time 2017-02-01_01:00:00`<br>
+     `Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max`<br>
 
 And
 
-Just plot F
-Diffing wrfout_serial wrfout_openMP
-Next Time 2017-02-01_01:00:00
-     Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max
+`Just plot F`<br>
+`Diffing wrfout_serial wrfout_openMP`<br>
+`Next Time 2017-02-01_01:00:00`<br>
+     `Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max`<br>
 
 ### What to do if the results are not bit-wise identical
 
