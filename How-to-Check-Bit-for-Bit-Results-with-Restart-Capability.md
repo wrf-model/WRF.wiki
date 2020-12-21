@@ -57,10 +57,10 @@ This is done by using utility `diffwrf` created in `WRF/external/io_netcdf/` dir
 
 This command should yield the following output:
 
-`Just plot F`
-`Diffing wrfout_d01_2017-02-01_01:00:00.initial_run wrfout_d01_2017-02-01_01:00:00.restart`
- `Next Time 2017-02-01_01:00:00`
-     `Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max`
+`Just plot F`<br>
+`Diffing wrfout_d01_2017-02-01_01:00:00.initial_run wrfout_d01_2017-02-01_01:00:00.restart`<br>
+ `Next Time 2017-02-01_01:00:00`<br>
+     `Field   Ndifs    Dims       RMS (1)            RMS (2)     DIGITS    RMSE     pntwise max`<br>
 
 This result confirms that the two files are bit-wise identical.
 
