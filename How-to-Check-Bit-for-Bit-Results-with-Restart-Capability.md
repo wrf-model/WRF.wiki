@@ -53,7 +53,7 @@ Then rerun the case to produce `wrfout_d01_2017-02-01_01:00:00` again, which can
 
 ### Verify bit-wise identical results
 
-This is done by using utility `diffwrf` created in `WRF/external/io_netcdf/` directory when WRF is compiled:  `path-to-above-dir/diffwrf wrfout_ d01_2017-02-01_01:00:00.initial_run wrfout_ d01_2017-02-01_01:00:00.restart`
+This is done by using utility `diffwrf` created in `WRF/external/io_netcdf/` directory when WRF is compiled:<br>  `path-to-above-dir/diffwrf wrfout_ d01_2017-02-01_01:00:00.initial_run wrfout_ d01_2017-02-01_01:00:00.restart`
 
 This command should yield the following output:
 
