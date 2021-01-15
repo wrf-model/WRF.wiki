@@ -51,7 +51,7 @@ Note: If you **want** to keep your email private, add a second email (a public e
 
 ### Allow emails
 
-Next on this page, select `Receive all emails, except for those I unsubscribe from`.
+Next on this page, select `Receive all emails, except those I unsubscribe from`.
 
 ![receive](https://www2.mmm.ucar.edu/people/gill/files/wiki/05_receive.png)
 
