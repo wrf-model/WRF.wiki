@@ -22,3 +22,16 @@ From the list, select `Settings`. On the left hand side of this page is a table 
 
 ![](http://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
 
+Scroll down until you see `Keep my email addresses private`, and make sure that this is not checked.
+
+![](http://www2.mmm.ucar.edu/people/gill/files/wiki/04_private.png)
+
+Next on this page, select `Receive all emails, except for those I unsubscribe from`.
+
+![](http://www2.mmm.ucar.edu/people/gill/files/wiki/05_receive.png)
+
+Finally, click `Save email preferences` at the bottom of this page.
+
+
+
+
