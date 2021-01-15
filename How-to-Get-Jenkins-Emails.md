@@ -25,7 +25,7 @@ There are two places on github that deal with settings. In the upper right hand 
 
 ### Choose the correct Settings
 
-From the list, select `Settings`. 
+From **this** list, select `Settings`. 
 
 ![](https://www2.mmm.ucar.edu/people/gill/files/wiki/02b_settings.png)
 
