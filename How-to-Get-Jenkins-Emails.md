@@ -14,21 +14,31 @@ Go to your personal github account for the WRF model. Do not attempt this from t
 
 ## Step 2: Make your email setting public
 
+### Get to the right account
+
 There are two places on github that deal with settings. In the upper right hand corner is either a small circular picture that you have chosen, or alternatively there is a 5x5 pixel identicon. Click that button. 
 
 ![icon](https://www2.mmm.ucar.edu/people/gill/files/wiki/02_icon.png)
+
+### Choose the correct Settings
 
 From the list, select `Settings`. 
 
 ![](https://www2.mmm.ucar.edu/people/gill/files/wiki/02b_settings.png)
 
+### Select Email Settings
+
 On the left hand side of this `Public Profile` page is a table of options for your `Personal settings`. Select `Emails`.
 
 ![personal](https://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
 
+### Email is public
+
 Scroll down until you see `Keep my email addresses private`, and make sure that this is not checked.
 
 ![private](https://www2.mmm.ucar.edu/people/gill/files/wiki/04_private.png)
+
+Note: If you **want** to keep your email private, add a second email (a public email address). This can be set up following these [github second public email address instructions](https://docs.github.com/en/free-pro-team@latest/github/setting-up-and-managing-your-github-user-account/setting-your-commit-email-address).
 
 Next on this page, select `Receive all emails, except for those I unsubscribe from`.
 
