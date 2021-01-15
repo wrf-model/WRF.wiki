@@ -16,19 +16,19 @@ Go to your personal github account for the WRF model. Do not attempt this from t
 
 There are two places on github that deal with settings. In the upper right hand corner is either a small circular picture that you have chosen, or alternatively there is a 5x5 pixel identicon. Click that button. 
 
-![](http://www2.mmm.ucar.edu/people/gill/files/wiki/02_icon.png)
+![icon](https://www2.mmm.ucar.edu/people/gill/files/wiki/02_icon.png)
 
 From the list, select `Settings`. On the left hand side of this page is a table of options for your `Personal settings`. Select `Emails`.
 
-![](http://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
+![personal](https://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
 
 Scroll down until you see `Keep my email addresses private`, and make sure that this is not checked.
 
-![](http://www2.mmm.ucar.edu/people/gill/files/wiki/04_private.png)
+![private](https://www2.mmm.ucar.edu/people/gill/files/wiki/04_private.png)
 
 Next on this page, select `Receive all emails, except for those I unsubscribe from`.
 
-![](http://www2.mmm.ucar.edu/people/gill/files/wiki/05_receive.png)
+![receive](https://www2.mmm.ucar.edu/people/gill/files/wiki/05_receive.png)
 
 Finally, click `Save email preferences` at the bottom of this page.
 
