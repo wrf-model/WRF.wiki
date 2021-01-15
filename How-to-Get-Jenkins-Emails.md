@@ -11,7 +11,7 @@ There are a few branches that the WRF team keeps under tight control: `master`, 
 Go to your personal github account for the WRF model. Do not attempt this from the `wrf-model` github organization. In this case, note that I am using the `davegill` github account.
 
 
-[[http://www2.mmm.ucar.edu/people/gill/files/01_account.png|alt=account]]
+[[http://www2.mmm.ucar.edu/people/gill/files/wiki/01_account.png|alt=account]]
 
 ## Step 2: Make your email setting public
 
