@@ -14,7 +14,7 @@ Go to your personal github account for the WRF model. Do not attempt this from t
 ![account](https://www2.mmm.ucar.edu/people/gill/files/wiki/01_account.png)
 
 
-## Step 2: Make your email setting public
+## Step 2: Fix your email settings
 
 ### Locate your personal settings
 
