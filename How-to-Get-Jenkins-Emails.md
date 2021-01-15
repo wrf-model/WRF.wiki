@@ -18,7 +18,11 @@ There are two places on github that deal with settings. In the upper right hand 
 
 ![icon](https://www2.mmm.ucar.edu/people/gill/files/wiki/02_icon.png)
 
-From the list, select `Settings`. On the left hand side of this page is a table of options for your `Personal settings`. Select `Emails`.
+From the list, select `Settings`. 
+
+![](https://www2.mmm.ucar.edu/people/gill/files/wiki/02b_settings.png)
+
+On the left hand side of this `Public Profile` page is a table of options for your `Personal settings`. Select `Emails`.
 
 ![personal](https://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
 
