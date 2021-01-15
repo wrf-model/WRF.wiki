@@ -16,47 +16,47 @@ Go to your personal github account for the WRF model. Do not attempt this from t
 
 ## Step 2: Fix your email settings
 
-### Locate your personal settings
+### _Locate your personal settings_
 
 There are two places on github that deal with settings. In the upper right hand corner is either a small circular picture that you have chosen, or alternatively there is a 5x5 pixel identicon. Click that button. 
 
 ![icon](https://www2.mmm.ucar.edu/people/gill/files/wiki/02_icon.png)
 
 
-### Choose the correct Settings
+### _Choose the correct Settings_
 
 From **this** list, select `Settings`. 
 
 ![](https://www2.mmm.ucar.edu/people/gill/files/wiki/02b_settings.png)
 
 
-### Select Email Settings
+### _Select email settings_
 
 On the left hand side of this `Public Profile` page is a table of options for your `Personal settings`. Select `Emails`.
 
 ![personal](https://www2.mmm.ucar.edu/people/gill/files/wiki/03_personal.png)
 
 
-### Make your mail public
+### _Make your mail public_
 
 Scroll down until you see `Keep my email addresses private`, and make sure that this is not checked.
 
 ![private](https://www2.mmm.ucar.edu/people/gill/files/wiki/04_private.png)
 
 
-### But if I don't want it public ...
+### _But if I don't want it public ..._
 
 Note: If you **want** to keep your email private, add a second email (a public email address). This can be set up following these [github second public email address instructions](https://docs.github.com/en/free-pro-team@latest/github/setting-up-and-managing-your-github-user-account/setting-your-commit-email-address).
 
 
-### Allow emails
+### _Allow receiving emails_
 
 Next on this page, select `Receive all emails, except those I unsubscribe from`.
 
 ![receive](https://www2.mmm.ucar.edu/people/gill/files/wiki/05_receive.png)
 
 
-### Last step
+### _Last step_
 
 Finally, click `Save email preferences` at the bottom of this page.
 
