@@ -14,6 +14,10 @@
 * [WRF Tutorial Lectures](http://www2.mmm.ucar.edu/wrf/users/supports/tutorial.html)
 * [WRF Technical Note](http://www2.mmm.ucar.edu/wrf/users/docs/technote/contents.html)
 
+### WRF User Support Information
+* [WRF User Support Information](https://www2.mmm.ucar.edu/wrf/users/support.html)
+* [WRF User Support Forum](https://forum.mmm.ucar.edu/)
+
 ### Git Information for Code Contributors
 * [Workflow for WRF Code Development and Bug-fixes](https://github.com/wrf-model/WRF/wiki/Workflow-for-WRF-Code-Modification)
 * [WRF Branch Flow](https://github.com/wrf-model/WRF/wiki/WRF-Branch-Flow)
