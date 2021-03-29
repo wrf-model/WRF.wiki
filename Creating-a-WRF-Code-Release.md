@@ -95,5 +95,5 @@ The release branch should be branched off of the most recent (or relevant) 'mast
 2. Push the release branch to origin.
 * `git push origin release-v4.0.1`
 
-Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
+There is no need to create a PR for the newly-created branch. Once the branch has been pushed to 'origin,' it should be ready to use. Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
 
