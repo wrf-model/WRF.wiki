@@ -66,7 +66,7 @@ This result confirms that the two files are bit-wise identical.
 
 ### What to do if restart output is not bit-wise identical to the original run?
 
-The first thing to check is to make sure if any new variables added need to be in the restart file. If this doesn’t fix the problem, the next thing to do is to rerun the restart exercise to produce model output at every model time step. When comparing model outputs one time-step after the restart, it can narrow down the variables that first appears different which in turn may provide some clue to the problem. To output model at every time step just after the first restart time in the above example, one can set the following to reduce model output, assuming model time step is 1 min or 60 sec:
+The first thing to check is to make sure if any new state variables added need to be in the restart file. Also make sure that variables should not be initialized at the time of restart. If this doesn’t fix the problem, the next thing to do is to rerun the restart exercise to produce model output at every model time step. When comparing model outputs one time-step after the restart, it can narrow down the variables that first appears different which in turn may provide some clue to the problem. To output model at every time step just after the first restart time in the above example, one can set the following to reduce model output, assuming model time step is 1 min or 60 sec:
 
 `history_interval               = 1,   1,`<br>
 `history_begin_m                = 30,   30,`<br>
