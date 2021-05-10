@@ -1,4 +1,4 @@
-* The following applications are known to NOT give bit for bit identical answers with a restart:
+**The following applications are known to NOT give bit for bit identical answers with a restart.**
         SKEBS
 	adaptive time-stepping (when using nested feedback)
 	Eta-Ferrier microphysics
@@ -8,7 +8,7 @@
         LCZ Wudapt with Urban option 3
 	
        
-* The following applications are known to be problematic and may not run to completion:
+**The following applications are known to be problematic and may not run to completion.**
 	Lightning Option 3
 	SSiB LSM (when using restart option)
         NSSL option 22 microphysics 
