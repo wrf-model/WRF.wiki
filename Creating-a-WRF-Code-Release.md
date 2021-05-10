@@ -54,6 +54,8 @@ a) go to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF)<br>
 b) click on settings -> branches -> 'edit' master<br>
 c) remove protections from all checked boxes<br>
 d) save<br>
+
+Then from your local terminal window, issue
 * `git push origin master v4.X`
 
 7. Merge master into develop. You will need to modify permissions for the develop branch on GitHub. To do so, follow these steps:<br>
@@ -72,6 +74,7 @@ d) save<br>
 * click on settings -> branches -> 'edit' develop<br>
 * Click (to turn on) the following boxes:<br>
 * * Require pull request reviews before merging
+* * Dismiss stale pull request approvals when new commits are pushed
 * * Include administrators
 * * Restrict who can push to matching branches <br>
 *** **MAKE SURE TO ENTER "wrf-model/merge" in the empty box!** <br>
