@@ -33,21 +33,20 @@ You should see (**This is important, or below commands will not work**):
 3. Locally merge the release branch into master (fetch to ensure your local repository is up to date).
 * `git checkout master`
 * `git merge --no-ff origin/release-v4.X`
-You should then have the option to add a comment, such as:<br>
+You should then have the option to add a comment, such as:<br><br>
 `Finalize WRFV4.X by merging development and bug fixes from release-v4.X branch onto master.`<br>
 `See the annotation of the v4.X tag for full release notes (git show v4.X).`<br>
 
 4. Tag the release on master as an annotated tag
 * `git tag -a v4.X`<br>
-The tag annotation should be in the below format (optionally, you can add release notes to the annotation):<br>
-`WRF Model Version 4.X Release`<br>
 
-`This major release of WRF introduces several new options, in`<br>
+The tag annotation should be in the below format (optionally, you can add release notes to the annotation):<br>
+<br>`WRF Model Version 4.X Release`<br>
+<br>`This major release of WRF introduces several new options, in`<br>
 `addition to many improvements and bug fixes for physics schemes,`<br>
 `dynamics, and miscellaneous features. This release includes`<br>
 `updates to WRFDA and WRF-Chem, and an updated version of WRF-Hydro.`<br>
-<br>
-`See https://github.com/wrf-model/WRF/releases/tag/v4.X for detailed`<br>
+<br>`See https://github.com/wrf-model/WRF/releases/tag/v4.X for detailed`<br>
 `release notes.`<br>
 
 5. Carefully inspect `git log` to make sure the history is as expected. The following example shows that the last release was the v4.2.2 bug fix release:<br>
