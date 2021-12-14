@@ -80,7 +80,8 @@ Then from your local terminal window, issue
 * click on settings -> branches -> 'edit' develop<br>
 * Click (to turn on) the following boxes:<br>
 * * Require pull request reviews before merging
-* * Dismiss stale pull request approvals when new commits are pushed
+* * * Required number of approvals before merging: 2
+* * * Dismiss stale pull request approvals when new commits are pushed
 * * Include administrators
 * * Restrict who can push to matching branches <br>
 *** **MAKE SURE TO ENTER "wrf-model/merge" in the empty box!** <br>
