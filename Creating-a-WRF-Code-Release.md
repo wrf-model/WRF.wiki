@@ -17,7 +17,7 @@ d) save<br>
 Double-check your modified files, and then you can approve and squash/merge your modifications.
 
 2. Go back to your terminal window and clone the main wrf-model/WRF repository as a new directory.
-* `git clone git@github.com:wrf-model/WRF.git WRF_RELEASE_PREP`
+* `git clone git@github.com:/wrf-model/WRF.git WRF_RELEASE_PREP`
 
 <strong>NOTE:</strong>If you don't have your ssh keys set up for GitHub, you will need to use this syntax:
 *  `git clone https://github.com:/wrf-model/WRF.git WRF_RELEASE_BRANCH`
