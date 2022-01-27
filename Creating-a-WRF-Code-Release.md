@@ -84,7 +84,7 @@ Then from your local terminal window, issue
 * * * Dismiss stale pull request approvals when new commits are pushed
 * * Include administrators
 * * Restrict who can push to matching branches <br>
-*** **MAKE SURE TO ENTER "wrf-model/merge" in the empty box!** <br>
+*** <span style="color:red">**MAKE SURE TO ENTER "wrf-model/merge" in the empty box!**</span> <br>
 * save
 * repeat for master branch
 
