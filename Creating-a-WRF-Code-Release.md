@@ -92,7 +92,7 @@ Go up a directory and clone the new master branch to include submodules.
 * `rm -rf .git`
 * `cd ..`
 * `tar -cf WRF-X.X.tar WRF-X.X`
-* `gzip WRF-X.X.tar`
+* `gzip WRF-X.X.tar`<br>
 You will then need to tar the file again because gzip takes over the previous tar file. We want both versions.
 * `tar -cf WRF-X.X.tar WRF-X.X`
 
