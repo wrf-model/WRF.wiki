@@ -87,21 +87,19 @@ Then from your local terminal window, issue
 
 9. Create tar files to attach to the release - for the purpose of those without access to git. 
 Go up a directory and clone the new master branch to include submodules.
-* `git clone --recursive-submodules https://github.com/wrf-model/WRF.git WRF-X.X`
-* `cd WRF-X.X`
+* `git clone --recursive-submodules https://github.com/wrf-model/WRF.git vX.X`
+* `cd vX.X`
 * `rm -rf .git`
 * `cd ..`
-* `tar -cf WRF-X.X.tar WRF-X.X`
-* `gzip WRF-X.X.tar`<br>
-You will then need to tar the file again because gzip takes over the previous tar file. We want both versions.
-* `tar -cf WRF-X.X.tar WRF-X.X`
+* `tar -cf vX.X.tar vX.X`
+* `zip vX.X.zip vX.X.tar`
 
 10. Go to the GitHub release page to finalize the process. <a href="https://github.com/wrf-model/WRF/releases" target="_blank">https://github.com/wrf-model/WRF/releases</a>.
 * Click "Draft a new release" (top right)
 * Click "Choose a tag" and choose the tag that was just created vX.X
 * For "Release title," enter "WRF Version X.X" or if it's a bug fix release, "WRF Version X.X.X (Bug-fix Release)"
 * Add release notes to the "Describe this release." You may have to make formatting modifications to make it look okay - see previous releases (click edit to see how formatting was done for those).
-* Click the box that says "Attach binaries by dropping...." and choose the WRF-X.X.tar and WRF-X.X.tar.gz files. It takes a few minutes to upload both.
+* Click the box that says "Attach binaries by dropping...." and choose the WRF-X.X.tar and WRF-X.X.tar.gz files. It takes a few minutes to upload both. Note, this will not prevent GitHub from automatically creating its own files, as well. GitHub's files will be called "Source code." No worries - we have a note in the WRF downloads page to instruct users to choose the correct file(s).
 * Use the "Preview" tab to ensure the release notes look okay.
 * Once satisfied, click "Publish release."
 
