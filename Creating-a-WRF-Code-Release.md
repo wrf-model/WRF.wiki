@@ -35,7 +35,6 @@ You should see (**This is important, or below commands will not work**):
 * `git merge --no-ff origin/release-v4.X`<br>
 <br>You should then have the option to add a comment, such as:<br><br>
 `Finalize WRFV4.X by merging development and bug fixes from release-v4.X branch onto master.`<br>
-`See the annotation of the v4.X tag for full release notes (git show v4.X).`<br>
 
 4. Tag the release on master as an annotated tag
 * `git tag -a v4.X`<br>
@@ -73,9 +72,7 @@ Then from your local terminal window, issue
 * `git merge --no-ff origin/master`
 * `git push origin develop`
 
-8. Draft and save the release description at: <a href="https://github.com/wrf-model/WRF/releases" target="_blank">https://github.com/wrf-model/WRF/releases</a>.
-
-9. Change permissions back to 'protected' for the master and develop branches.
+10. Change permissions back to 'protected' for the master and develop branches.
 * go to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF)<br>
 * click on settings -> branches -> 'edit' develop<br>
 * Click (to turn on) the following boxes:<br>
@@ -87,6 +84,26 @@ Then from your local terminal window, issue
 *** **MAKE SURE TO ENTER "wrf-model/merge" in the empty box!** <br>
 * save
 * repeat for master branch
+
+9. Create tar files to attach to the release - for the purpose of those without access to git. 
+Go up a directory and clone the new master branch to include submodules.
+`git clone --recursive-submodules https://github.com/wrf-model/WRF.git WRF-X.X`
+`cd WRF-X.X`
+`rm -rf .git`
+`cd ..`
+`tar -cf WRF-X.X.tar WRF-X.X`
+`gzip WRF-X.X.tar`
+You will then need to tar the file again because gzip takes over the previous tar file. We want both versions.
+`tar -cf WRF-X.X.tar WRF-X.X`
+
+10. Go to the GitHub release page to finalize the process. <a href="https://github.com/wrf-model/WRF/releases" target="_blank">https://github.com/wrf-model/WRF/releases</a>.
+* Click "Draft a new release" (top right)
+* Click "Choose a tag" and choose the tag that was just created vX.X
+* For "Release title," enter "WRF Version X.X" or if it's a bug fix release, "WRF Version X.X.X (Bug-fix Release)"
+* Add release notes to the "Describe this release." You may have to make formatting modifications to make it look okay - see previous releases (click edit to see how formatting was done for those).
+* Click the box that says "Attach binaries by dropping...." and choose the WRF-X.X.tar and WRF-X.X.tar.gz files. It takes a few minutes to upload both.
+* Use the "Preview" tab to ensure the release notes look okay.
+* Once satisfied, click "Publish release."
 
 ## After the release is complete, create a new release branch for the next possible release version.
 
