@@ -1,5 +1,7 @@
 Below are pages documenting known issues for tagged release versions of WRF:
 
+[WRF V4.4 Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-V4.4-Known-Problems)<br>
+
 [WRF V4.3 Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-V4.3-Known-Problems)<br>
 
 [WRF V4.2 Known Problems](https://github.com/wrf-model/WRF/wiki/WRF-V4.2-Known-Problems)<br>
