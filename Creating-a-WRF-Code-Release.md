@@ -87,12 +87,13 @@ Then from your local terminal window, issue
 
 9. Create tar files to attach to the release - for the purpose of those without access to git. 
 Go up a directory and clone the new master branch to include submodules.
-* `git clone --recursive-submodules https://github.com/wrf-model/WRF.git vX.X`
-* `cd vX.X`
+* `git clone --recursive-submodules https://github.com/wrf-model/WRF.git WRFVX.X`
+* `cd WRFVX.X`
 * `rm -rf .git`
 * `cd ..`
-* `tar -cf vX.X.tar vX.X`
+* `tar -cf vX.X.tar WRFVX.X`
 * `zip vX.X.zip vX.X.tar`
+* `gzip vX.X.tar`
 
 10. Go to the GitHub release page to finalize the process. <a href="https://github.com/wrf-model/WRF/releases" target="_blank">https://github.com/wrf-model/WRF/releases</a>.
 * Click "Draft a new release" (top right)
