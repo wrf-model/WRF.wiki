@@ -110,23 +110,30 @@ Go to the [GitHub release page](https://github.com/wrf-model/WRF/releases) to fi
 
 
 ## After the release is complete, create a new release branch for the next possible release version.
+<br>
 
 **STEP 1** <br>
 Create the release branch locally from the correct branch.<br><br>
+
 **Major Release**<br>
 The release branch should be branched off of the 'develop' branch and named appropriately (e.g., release-v4.1).  <br>
 * Locally, create a release branch from the develop branch:
 * `git checkout develop`
-* `git checkout -b release-v4.X`<br><br>
+* `git checkout -b release-v4.X`<br>
+
 **Minor Release**<br>
 The release branch should be branched off of the most recent (or relevant) 'master' branch (which should only contain released/tagged code), and named appropriately (e.g., release-v4.0.1). <br>
 * Locally, create a release branch from the master branch:
 * `git checkout master`<br>
 * ensure that the state of the code is from that of the intended tag (e.g., the new release you just created) 
 * `git checkout -b release-v4.0.X`<br>
+<br>
 
-2. Push the release branch to origin.
+**STEP 2** <br>
+Push the release branch to origin.
 * `git push origin release-v4.X`
 
 There is no need to create a PR for the newly-created branch. Once the branch has been pushed to 'origin,' it should be ready to use. Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
+<br><br>
+
 
