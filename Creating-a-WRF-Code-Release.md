@@ -4,6 +4,7 @@ There are 2 types of releases:
 1) Major release (e.g. V4.0, V4.1): These releases include all new/approved development, along with bug fixes.
 2) Minor release (e.g., V4.0.1, V4.0.2): These releases ONLY include bug fixes.
 
+<strong>NOTE: You must have your [SSH key set up on GitHub](https://github.com/wrf-model/WRF/wiki/Setting-up-SSH-Permissions) to be able to proceed.</strong>
 
 ## Creating the release
 
@@ -11,16 +12,16 @@ When all testing is complete and the release committee agrees, the release can b
 1. Create a pull request to update the top-level README file, and the inc/version_decl file with the correct version and release date. If no one is around to approve this quickly, you will need to modify permissions for the release branch on GitHub. To do so, follow these steps:<br>
 a) go to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF)<br>
 b) click on settings -> branches -> 'edit' release-v4*<br>
-c) remove protections from all checked boxes<br>
+c) uncheck the box beside "Require a pull request before merging." Nothing else needs to be unchecked.<br>
 d) save<br>
-
-Double-check your modified files, and then you can approve and squash/merge your modifications.
+e) double-check your modified files, and then you can approve and squash/merge your modifications.
+f) Go back to [GitHub.com/wrf-model/WRF](https://github.com/wrf-model/WRF) and re-set the release branch permissions. 
+       * Check - Require a pull request before merging.
+       * Check - Require approvals and set Required number of approvals before merging: 2
+       * Check - Dismiss stale pull request approvals when new commits are pushed
 
 2. Go back to your terminal window and clone the main wrf-model/WRF repository as a new directory.
-* `git clone git@github.com:/wrf-model/WRF.git WRF_RELEASE_PREP`
-
-<strong>NOTE:</strong>If you don't have your ssh keys set up for GitHub, you will need to use this syntax:
-*  `git clone https://github.com:/wrf-model/WRF.git WRF_RELEASE_BRANCH`
+    `git clone --recurse-submodule https://github.com/wrf-model/WRF.git WRF_RELEASE_PREP`
 and then 'cd' into that new directory.
 
 Ensure that origin points to the main wrf-model/WRF repository:
