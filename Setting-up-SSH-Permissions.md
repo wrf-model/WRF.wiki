@@ -1,13 +1,13 @@
 To be able to push/pull to/from repositories, the SSH keys must be set for each local machine (e.g., your Cheyenne account and your work laptop). To set this up, follow these instructions:
 
-** On your local machine
+## On your local machine
 1. Go to ~/.ssh and type the command 
     `ls -a` to see if you have a file named "id_rsa.pub" If so, skip to the "On GitHub" section below.
 2. If you do not have a public SSH key, you'll need to create one. Type the command `ssh-keygen -t rsa`
 3. In the prompt, enter a path and file name to which you'll save your SSH key (typically _/your-home-directory/_.ssh/id_rsa). 
 4. Hit "enter" twice to bypass the passphrase option. You should now have files called, for e.g., id_rsa and id_rsa.pub.
 
-** On GitHub
+## On GitHub
 1. Log into your account.
 2. Click on your profile icon in the top right of the page.
 3. Choose 'Settings.'
