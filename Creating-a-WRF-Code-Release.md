@@ -69,16 +69,20 @@ Check the log to make sure the history is as expected. The following example sho
    
 
 **STEP 7** <br>
-Push master (which includes the release tag) to wrf-model/WRF. You must modify permissions for the **master** branch on the GitHub website. To do so, follow the instructions in **step 1**, but make sure to edit settings for the **master** branch. Then from your local terminal window, issue
+Push master (which includes the release tag) to wrf-model/WRF. You must modify permissions for the **master** branch on the GitHub website. To do so, follow the instructions in **step 1** for editing the **master** branch. Then from your local terminal window, issue
 * `git push origin master v4.X`
+<br>
+**Afterward, MAKE SURE TO RESET THE PERMISSIONS, AS IS DESCRIBED IN step 1**
 <br>
 
 
 **STEP 8** <br>
-Merge master into develop. You will need to modify permissions for the **develop** branch on GitHub. To do so, again follow the instructions in **step 1**, making sure to edit settings for the **develop** branch this time. Then from your local terminal window, issue
+Merge master into develop. You will need to modify permissions for the **develop** branch on GitHub. To do so, again follow the instructions in **step 1** for editing the **develop** branch. Then from your local terminal window, issue
 * `git checkout develop`
 * `git merge --no-ff origin/master`
 * `git push origin develop`
+<br>
+**Afterward, MAKE SURE TO RESET THE PERMISSIONS, AS IS DESCRIBED IN step 1**
 <br>
 
 
@@ -136,4 +140,8 @@ Push the release branch to origin.
 There is no need to create a PR for the newly-created branch. Once the branch has been pushed to 'origin,' it should be ready to use. Once the release branch is created, the only modifications should be bug fixes. Core maintainers can merge approved pull requests to the release branch while the branch is still active.
 <br><br>
 
+## Non-GitHub Updates
+* Compile new code on Cheyenne.
+* Send a message to wrf-news about release.
+* Post a message on forum in Announcement section.
 
