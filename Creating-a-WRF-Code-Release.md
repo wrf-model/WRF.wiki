@@ -48,8 +48,8 @@ Ensure that origin points to the main wrf-model/WRF repository:
 Locally merge the release branch into master.
 * `git checkout master`
 * `git merge --no-ff origin/release-v4.X`<br>
-<br>You should then have the option to add a comment, such as:
-> > **Finalize WRFV4.X by merging development and bug fixes from release-v4.X branch onto master.**
+<br>You should then have the option to add a comment, but the default is fine:
+> > **Merge remote-tracking branch 'origin/release-vX.x.x**
 <br>
 
 
@@ -64,7 +64,7 @@ Tag the release on master as an annotated tag.
 **STEP 6** <br>
 Check the log to make sure the history is as expected. The following example shows that the last release was the v4.2.2 bug fix release:
 * `git log`
-> > **<br>Merge remote-tracking branch 'origin/release-v4.2.2'**
+> > **<br>Merge remote-tracking branch 'origin/release-vX.x.x'**
 <br>
    
 
@@ -73,7 +73,7 @@ Push master (which includes the release tag) to wrf-model/WRF. You must modify p
 * `git push origin master v4.X`
 <br>
 **Afterward, MAKE SURE TO RESET THE PERMISSIONS, AS IS DESCRIBED IN step 1**
-<br>
+<br><br>
 
 
 **STEP 8** <br>
@@ -83,14 +83,14 @@ Merge master into develop. You will need to modify permissions for the **develop
 * `git push origin develop`
 <br>
 **Afterward, MAKE SURE TO RESET THE PERMISSIONS, AS IS DESCRIBED IN step 1**
-<br>
+<br><br>
 
 
 **STEP 9** <br>
 Create tar files to attach to the release - for the purpose of those without access to git. 
 Go up a directory and clone the new master branch to include submodules.
 * `cd ..`
-* `git clone --recursive-submodules https://github.com/wrf-model/WRF.git WRFVX.X`
+* `git clone --recurse-submodule https://github.com/wrf-model/WRF.git WRFVX.X`
 * `cd WRFVX.X`
 * `rm -rf .git`
 * `cd ..`
