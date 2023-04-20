@@ -106,7 +106,7 @@ Go to the [GitHub release page](https://github.com/wrf-model/WRF/releases) to fi
 * Click "Choose a tag" and choose the tag that was just created vX.X
 * For "Release title," enter "WRF Version X.X" or if it's a bug fix release, "WRF Version X.X.X (Bug-fix Release)"
 * Add release notes to the "Describe this release." You may have to make formatting modifications to make it look okay - see previous releases (click edit to see how formatting was done for those). _Make sure to include a section at the bottom to tell users which files to download, since GitHub will still create their own files (that will not include NoahMP submodule). _
-* Click the box that says "Attach binaries by dropping...." and choose the WRF-X.X.tar and WRF-X.X.tar.gz files. It takes a few minutes to upload both. _It may say the file size is too large, but it will upload it anyway, so this can be ignored._ Note, this will not prevent GitHub from automatically creating its own files, as well. GitHub's files will be called "Source code." No worries - we have a note in the WRF downloads page to instruct users to choose the correct file(s).
+* Click the box that says "Attach binaries by dropping...." and choose the WRF-X.X.tar and WRF-X.X.tar.gz files (It may be necessary to upload these one at a time). It takes a few minutes to upload both. _It may say the file size is too large, but it will upload it anyway, so this can be ignored._ Note, this will not prevent GitHub from automatically creating its own files, as well. GitHub's files will be called "Source code." No worries - we have a note in the WRF downloads page to instruct users to choose the correct file(s).
 * Use the "Preview" tab to ensure the release notes look okay.
 * Once satisfied, click "Publish release."
 <br>
