@@ -15,7 +15,7 @@
 * [WRF Technical Note](http://www2.mmm.ucar.edu/wrf/users/docs/technote/contents.html)
 
 ### WRF User Support Information
-* [WRF User Support Information](https://www2.mmm.ucar.edu/wrf/users/support/supports.html)
+* [WRF User Support Information](https://www2.mmm.ucar.edu/wrf/users/supports/support.html)
 * [WRF User Support Forum](https://forum.mmm.ucar.edu/)
 
 ### Git Information for Code Contributors
