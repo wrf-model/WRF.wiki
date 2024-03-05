@@ -1,6 +1,6 @@
 The following describes the flow for the various WRF branches, and tagged released code. <br>
 <br>
-**MASTER** branch: contains the tagged releases<br>
+**MAIN** branch: contains the tagged releases<br>
 **DEVELOP** branch: for ongoing code development<br>
 **RELEASE** branches: These are created when it is agreed that a release is imminent, and from that point on, only bug fixes will be allowed to be added to this branch. <br><br>
 
