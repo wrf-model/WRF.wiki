@@ -23,7 +23,7 @@ Below is a sample settings of &time_control in namelist.input:
 ` restart_interval               = 30,`<br>
 
 
-Using the above settings, the model is initialized at 2017-02-01_00 and run for 1-hour period. History output file `wrfout_d01_2017-02-01_01:00:00` and restart files `wrfrst_d01_2017-02-01_30:00:00` and `wrfrst_d01_2017-02-01_00:00:00` will be produced. Rename the wrfout file as `wrfout_d01_2017-02-01_01:00:00.initial_run`
+Using the above settings, the model is initialized at 2017-02-01_00 and run for 1-hour period. History output file `wrfout_d01_2017-02-01_01:00:00` and restart files `wrfrst_d01_2017-02-01_00:30:00` and `wrfrst_d01_2017-02-01_01:00:00` will be produced. Rename the wrfout file as `wrfout_d01_2017-02-01_01:00:00.initial_run`
 
 ### Conduct a restart run from the first restart time to produce history output file at the same time as in the initial run:
 
